@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="CINEXA Demo: Small Hours">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="90" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="640" height="360" fill="url(#sky)"/><ellipse cx="413.6" cy="39.3" rx="524.3" ry="471.9" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="8.2" width="18.7" height="297.2" fill="#c3d7e8" opacity="0.15"/><rect x="71.1" y="11.2" width="36.1" height="271.6" fill="#43617f" opacity="0.15"/><rect x="142.2" y="16.9" width="23.2" height="242.6" fill="#43617f" opacity="0.13"/><rect x="213.3" y="49.0" width="34.5" height="221.1" fill="#c3d7e8" opacity="0.26"/><rect x="284.4" y="0.6" width="16.3" height="282.1" fill="#43617f" opacity="0.22"/><rect x="355.6" y="55.7" width="16.1" height="214.8" fill="#43617f" opacity="0.32"/><rect x="426.7" y="4.5" width="38.7" height="288.4" fill="#c3d7e8" opacity="0.21"/><rect x="497.8" y="45.4" width="35.3" height="308.2" fill="#43617f" opacity="0.13"/><rect x="568.9" y="49.2" width="20.6" height="283.2" fill="#43617f" opacity="0.26"/></g><rect width="640" height="360" fill="url(#vignette)"/><rect width="640" height="360" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><rect x="0" y="274" width="640" height="86" fill="#000000" opacity="0.55"/><text x="22" y="326" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#ffffff">S1E4</text><text x="22" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#c3d7e8" opacity="0.9">Open All Night</text></svg>

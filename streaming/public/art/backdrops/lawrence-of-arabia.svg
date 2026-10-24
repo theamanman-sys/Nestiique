@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Lawrence of Arabia">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#22400f"/>
+      <stop offset="0.55" stop-color="#0d1408"/>
+      <stop offset="1" stop-color="#0d1408"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d6f07a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#5f9c2a" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#5f9c2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="643" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1600" height="900" fill="url(#sky)"/><ellipse cx="1258.1" cy="256.0" rx="1359.5" ry="1223.5" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="2.9" width="77.1" height="737.4" fill="#d6f07a" opacity="0.23"/><rect x="145.5" y="32.2" width="55.7" height="777.0" fill="#5f9c2a" opacity="0.21"/><rect x="290.9" y="95.0" width="90.8" height="599.2" fill="#5f9c2a" opacity="0.15"/><rect x="436.4" y="75.9" width="73.0" height="773.7" fill="#d6f07a" opacity="0.25"/><rect x="581.8" y="114.6" width="64.8" height="649.4" fill="#5f9c2a" opacity="0.18"/><rect x="727.3" y="50.8" width="39.6" height="597.5" fill="#5f9c2a" opacity="0.10"/><rect x="872.7" y="71.8" width="78.8" height="688.5" fill="#d6f07a" opacity="0.23"/><rect x="1018.2" y="85.8" width="47.2" height="751.4" fill="#5f9c2a" opacity="0.19"/><rect x="1163.6" y="133.8" width="37.5" height="720.9" fill="#5f9c2a" opacity="0.19"/><rect x="1309.1" y="81.1" width="48.9" height="655.6" fill="#d6f07a" opacity="0.19"/><rect x="1454.5" y="99.1" width="55.7" height="549.6" fill="#5f9c2a" opacity="0.09"/></g><rect width="1600" height="900" fill="url(#vignette)"/><rect width="1600" height="900" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/></svg>

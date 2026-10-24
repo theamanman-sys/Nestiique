@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Pans Labyrinth">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#331059"/>
+      <stop offset="0.55" stop-color="#0d0618"/>
+      <stop offset="1" stop-color="#0d0618"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e3c2ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d3fd1" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d3fd1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="762.5" cy="447.9" rx="1099.6" ry="989.6" fill="url(#glow)" opacity="0.75"/><g><path d="M0,216.0 L192.0,239.3 L384.0,245.0 L576.0,228.7 L768.0,202.8 L960.0,186.9 L1152.0,193.0 L1344.0,216.5 L1536.0,239.6 L1728.0,244.9 L1920.0,228.3" fill="none" stroke="#e3c2ff" stroke-width="2.0" opacity="0.43"/><path d="M0,297.0 L192.0,334.5 L384.0,319.4 L576.0,287.4 L768.0,262.7 L960.0,263.9 L1152.0,290.2 L1344.0,321.6 L1536.0,334.4 L1728.0,318.9 L1920.0,286.8" fill="none" stroke="#7d3fd1" stroke-width="2.3" opacity="0.37"/><path d="M0,378.0 L192.0,404.4 L384.0,375.9 L576.0,349.0 L768.0,344.0 L960.0,364.8 L1152.0,395.5 L1344.0,413.0 L1536.0,404.0 L1728.0,375.3 L1920.0,348.7" fill="none" stroke="#7d3fd1" stroke-width="2.7" opacity="0.37"/><path d="M0,459.0 L192.0,461.8 L384.0,445.2 L576.0,439.1 L768.0,448.0 L960.0,465.2 L1152.0,477.8 L1344.0,476.1 L1536.0,461.5 L1728.0,445.0 L1920.0,439.1" fill="none" stroke="#e3c2ff" stroke-width="3.0" opacity="0.41"/><path d="M0,540.0 L192.0,519.2 L384.0,500.9 L576.0,512.3 L768.0,544.6 L960.0,573.4 L1152.0,577.0 L1344.0,552.5 L1536.0,518.6 L1728.0,500.9 L1920.0,512.7" fill="none" stroke="#7d3fd1" stroke-width="2.4" opacity="0.22"/><path d="M0,621.0 L192.0,587.5 L384.0,591.7 L576.0,618.1 L768.0,646.6 L960.0,655.8 L1152.0,638.6 L1344.0,608.1 L1536.0,587.4 L1728.0,592.1 L1920.0,618.7" fill="none" stroke="#7d3fd1" stroke-width="3.2" opacity="0.40"/><path d="M0,702.0 L192.0,678.1 L384.0,694.8 L576.0,716.9 L768.0,727.7 L960.0,719.1 L1152.0,697.5 L1344.0,679.3 L1536.0,678.3 L1728.0,695.2 L1920.0,717.3" fill="none" stroke="#e3c2ff" stroke-width="2.1" opacity="0.38"/><path d="M0,783.0 L192.0,767.2 L384.0,796.8 L576.0,816.0 L768.0,810.2 L960.0,783.8 L1152.0,756.8 L1344.0,749.6 L1536.0,767.7 L1728.0,797.3 L1920.0,816.1" fill="none" stroke="#7d3fd1" stroke-width="1.8" opacity="0.15"/><path d="M0,864.0 L192.0,872.4 L384.0,899.3 L576.0,899.4 L768.0,872.7 L960.0,839.5 L1152.0,824.7 L1344.0,839.7 L1536.0,873.1 L1728.0,899.6 L1920.0,899.1" fill="none" stroke="#7d3fd1" stroke-width="1.5" opacity="0.38"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">PANS LABYRINTH</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#e3c2ff" opacity="0.9">2006  ·  FANTASY</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Attack on Titan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d1a7a"/>
+      <stop offset="0.55" stop-color="#12062a"/>
+      <stop offset="1" stop-color="#12062a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c8ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8b4ae0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b4ae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="982" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="108.0" cy="117.0" rx="254.7" ry="229.3" fill="url(#glow)" opacity="0.75"/><g><circle cx="348.1" cy="237.8" r="59.1" fill="url(#glow)"/><path d="M0.0,387.3 L55.6,327.9 L111.1,375.4 L166.7,338.1 L222.2,345.0 L277.8,357.9 L333.3,328.3 L388.9,387.5 L444.4,336.0 L500.0,345.2 L500,750 L0,750 Z" fill="#3d1a7a" opacity="0.95"/><path d="M0.0,402.4 L55.6,430.6 L111.1,383.4 L166.7,462.5 L222.2,384.7 L277.8,433.3 L333.3,409.6 L388.9,392.2 L444.4,454.0 L500.0,383.1 L500,750 L0,750 Z" fill="#12062a" opacity="0.83"/><path d="M0.0,487.9 L55.6,524.7 L111.1,513.5 L166.7,496.7 L222.2,533.9 L277.8,483.5 L333.3,517.1 L388.9,490.4 L444.4,494.9 L500.0,538.1 L500,750 L0,750 Z" fill="#12062a" opacity="0.71"/><path d="M0.0,635.9 L55.6,567.0 L111.1,615.2 L166.7,573.9 L222.2,576.8 L277.8,606.3 L333.3,571.1 L388.9,635.5 L444.4,568.2 L500.0,591.0 L500,750 L0,750 Z" fill="#12062a" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">ATTACK ON</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">TITAN</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#f0c8ff" opacity="0.92">2013  ·  ANIMATION</text><rect x="44" y="524.3" width="58" height="3" fill="#f0c8ff" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>

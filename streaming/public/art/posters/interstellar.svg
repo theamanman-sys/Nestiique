@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Interstellar">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="470" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="264.1" cy="213.6" rx="243.6" ry="219.3" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(-27.9 250 0)"><rect x="50.0" y="-150.0" width="35.3" height="1050.0" fill="#2f6bd8" opacity="0.06"/><rect x="170.0" y="-150.0" width="53.3" height="1050.0" fill="#8fd4ff" opacity="0.11"/><rect x="290.0" y="-150.0" width="46.3" height="1050.0" fill="#2f6bd8" opacity="0.17"/><rect x="410.0" y="-150.0" width="34.1" height="1050.0" fill="#8fd4ff" opacity="0.15"/></g><circle cx="207.4" cy="377.7" r="2.5" fill="#8fd4ff" opacity="0.28"/><circle cx="145.8" cy="484.6" r="2.7" fill="#8fd4ff" opacity="0.35"/><circle cx="311.9" cy="169.2" r="1.0" fill="#8fd4ff" opacity="0.56"/><circle cx="30.4" cy="276.6" r="1.6" fill="#8fd4ff" opacity="0.50"/><circle cx="483.8" cy="296.7" r="1.8" fill="#8fd4ff" opacity="0.38"/><circle cx="104.3" cy="510.3" r="3.2" fill="#8fd4ff" opacity="0.48"/><circle cx="63.0" cy="462.6" r="3.0" fill="#8fd4ff" opacity="0.42"/><circle cx="219.3" cy="324.8" r="2.8" fill="#8fd4ff" opacity="0.56"/><circle cx="289.8" cy="227.6" r="1.3" fill="#8fd4ff" opacity="0.19"/><circle cx="177.4" cy="84.6" r="1.5" fill="#8fd4ff" opacity="0.17"/><circle cx="389.5" cy="296.2" r="1.8" fill="#8fd4ff" opacity="0.19"/><circle cx="413.1" cy="198.6" r="1.8" fill="#8fd4ff" opacity="0.28"/><circle cx="327.7" cy="205.5" r="0.9" fill="#8fd4ff" opacity="0.21"/><circle cx="244.4" cy="163.7" r="2.6" fill="#8fd4ff" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="693.0" font-size="54" font-weight="800" letter-spacing="-0.5">INTERSTELLAR</text></g><text x="44" y="622.8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#8fd4ff" opacity="0.92">2014  ·  SCIENCE FICTION</text><rect x="44" y="602.8" width="58" height="3" fill="#8fd4ff" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Free Solo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2d3018"/>
+      <stop offset="0.55" stop-color="#0b0b07"/>
+      <stop offset="1" stop-color="#0b0b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e2ecab" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d8434" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d8434" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="389" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="370.7" cy="233.6" rx="422.1" ry="379.9" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="106.0" width="19.7" height="559.6" fill="#e2ecab" opacity="0.27"/><rect x="35.7" y="13.0" width="19.8" height="722.2" fill="#7d8434" opacity="0.09"/><rect x="71.4" y="47.1" width="16.9" height="652.9" fill="#7d8434" opacity="0.21"/><rect x="107.1" y="82.8" width="9.0" height="535.5" fill="#e2ecab" opacity="0.13"/><rect x="142.9" y="50.4" width="14.1" height="505.7" fill="#7d8434" opacity="0.15"/><rect x="178.6" y="24.1" width="10.2" height="583.8" fill="#7d8434" opacity="0.24"/><rect x="214.3" y="101.1" width="13.5" height="595.9" fill="#e2ecab" opacity="0.17"/><rect x="250.0" y="106.8" width="13.9" height="474.5" fill="#7d8434" opacity="0.19"/><rect x="285.7" y="2.3" width="16.5" height="564.3" fill="#7d8434" opacity="0.28"/><rect x="321.4" y="27.3" width="10.7" height="715.3" fill="#e2ecab" opacity="0.25"/><rect x="357.1" y="37.1" width="12.8" height="689.4" fill="#7d8434" opacity="0.21"/><rect x="392.9" y="79.4" width="9.5" height="498.5" fill="#7d8434" opacity="0.27"/><rect x="428.6" y="63.8" width="9.9" height="637.5" fill="#e2ecab" opacity="0.30"/><rect x="464.3" y="57.7" width="13.8" height="644.0" fill="#7d8434" opacity="0.17"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">FREE SOLO</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e2ecab" opacity="0.92">2018  ·  DOCUMENTARY</text><rect x="44" y="592.2" width="58" height="3" fill="#e2ecab" opacity="0.9"/></svg>

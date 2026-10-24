@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="The Bear">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#5c3a06"/>
+      <stop offset="0.55" stop-color="#1a1204"/>
+      <stop offset="1" stop-color="#1a1204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd88a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#e08a1e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e08a1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="409" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="406.3" cy="288.6" rx="276.0" ry="248.4" fill="url(#glow)" opacity="0.75"/><g><path d="M0,150.0 L50.0,159.9 L100.0,162.3 L150.0,155.4 L200.0,144.4 L250.0,137.7 L300.0,140.3 L350.0,150.2 L400.0,160.0 L450.0,162.2 L500.0,155.2" fill="none" stroke="#ffd88a" stroke-width="2.5" opacity="0.18"/><path d="M0,206.3 L50.0,218.9 L100.0,213.8 L150.0,203.0 L200.0,194.7 L250.0,195.1 L300.0,204.0 L350.0,214.5 L400.0,218.9 L450.0,213.6 L500.0,202.8" fill="none" stroke="#e08a1e" stroke-width="3.1" opacity="0.37"/><path d="M0,262.5 L50.0,276.9 L100.0,261.4 L150.0,246.7 L200.0,244.0 L250.0,255.3 L300.0,272.0 L350.0,281.6 L400.0,276.7 L450.0,261.0 L500.0,246.5" fill="none" stroke="#e08a1e" stroke-width="1.4" opacity="0.20"/><path d="M0,318.8 L50.0,322.7 L100.0,299.5 L150.0,290.8 L200.0,303.3 L250.0,327.5 L300.0,345.1 L350.0,342.7 L400.0,322.2 L450.0,299.1 L500.0,290.8" fill="none" stroke="#ffd88a" stroke-width="1.1" opacity="0.20"/><path d="M0,375.0 L50.0,366.3 L100.0,358.7 L150.0,363.4 L200.0,376.9 L250.0,389.0 L300.0,390.4 L350.0,380.2 L400.0,366.1 L450.0,358.7 L500.0,363.6" fill="none" stroke="#e08a1e" stroke-width="1.5" opacity="0.15"/><path d="M0,431.2 L50.0,401.6 L100.0,405.3 L150.0,428.7 L200.0,453.9 L250.0,462.1 L300.0,446.8 L350.0,419.8 L400.0,401.5 L450.0,405.6 L500.0,429.2" fill="none" stroke="#e08a1e" stroke-width="1.9" opacity="0.37"/><path d="M0,487.5 L50.0,473.8 L100.0,483.4 L150.0,496.0 L200.0,502.2 L250.0,497.3 L300.0,484.9 L350.0,474.5 L400.0,473.9 L450.0,483.6 L500.0,496.2" fill="none" stroke="#ffd88a" stroke-width="2.3" opacity="0.33"/><path d="M0,543.8 L50.0,538.1 L100.0,548.6 L150.0,555.4 L200.0,553.4 L250.0,544.0 L300.0,534.5 L350.0,531.9 L400.0,538.3 L450.0,548.8 L500.0,555.5" fill="none" stroke="#e08a1e" stroke-width="2.6" opacity="0.42"/><path d="M0,600.0 L50.0,606.7 L100.0,628.0 L150.0,628.1 L200.0,606.9 L250.0,580.5 L300.0,568.9 L350.0,580.8 L400.0,607.2 L450.0,628.2 L500.0,627.8" fill="none" stroke="#e08a1e" stroke-width="1.9" opacity="0.37"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">THE BEAR</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#ffd88a" opacity="0.92">2022  ·  COMEDY</text><rect x="44" y="592.2" width="58" height="3" fill="#ffd88a" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>

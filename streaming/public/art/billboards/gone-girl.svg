@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Gone Girl">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0d2b33"/>
+      <stop offset="0.55" stop-color="#04090c"/>
+      <stop offset="1" stop-color="#04090c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8ff0f0" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#1f7a80" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#1f7a80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="199" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1389.6" cy="439.8" rx="1287.5" ry="1158.7" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="0.8" width="48.5" height="1078.1" fill="#8ff0f0" opacity="0.18"/><rect x="192.0" y="137.7" width="117.0" height="677.9" fill="#1f7a80" opacity="0.17"/><rect x="384.0" y="138.4" width="121.7" height="905.5" fill="#1f7a80" opacity="0.24"/><rect x="576.0" y="78.9" width="112.4" height="870.1" fill="#8ff0f0" opacity="0.10"/><rect x="768.0" y="115.4" width="120.2" height="802.7" fill="#1f7a80" opacity="0.14"/><rect x="960.0" y="41.5" width="88.5" height="937.4" fill="#1f7a80" opacity="0.27"/><rect x="1152.0" y="101.7" width="49.2" height="814.6" fill="#8ff0f0" opacity="0.22"/><rect x="1344.0" y="126.5" width="99.6" height="878.6" fill="#1f7a80" opacity="0.21"/><rect x="1536.0" y="150.2" width="94.3" height="705.2" fill="#1f7a80" opacity="0.11"/><rect x="1728.0" y="81.2" width="51.4" height="724.2" fill="#8ff0f0" opacity="0.30"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">GONE GIRL</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#8ff0f0" opacity="0.9">2014  ·  MYSTERY</text></svg>

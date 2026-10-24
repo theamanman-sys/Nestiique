@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Raging Bull">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="411" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="208.2" cy="130.5" rx="275.3" ry="247.8" fill="url(#glow)" opacity="0.75"/><g><circle cx="360.8" cy="237.3" r="59.2" fill="url(#glow)"/><path d="M0.0,387.7 L55.6,282.6 L111.1,338.3 L166.7,291.6 L222.2,297.4 L277.8,351.1 L333.3,282.2 L388.9,385.7 L444.4,297.6 L500.0,330.8 L500,750 L0,750 Z" fill="#1b2431" opacity="0.95"/><path d="M0.0,430.0 L55.6,455.9 L111.1,412.9 L166.7,462.4 L222.2,419.1 L277.8,446.7 L333.3,439.4 L388.9,415.7 L444.4,468.6 L500.0,413.0 L500,750 L0,750 Z" fill="#07090d" opacity="0.83"/><path d="M0.0,464.3 L55.6,499.5 L111.1,495.6 L166.7,466.6 L222.2,549.8 L277.8,463.6 L333.3,529.7 L388.9,485.4 L444.4,476.0 L500.0,534.6 L500,750 L0,750 Z" fill="#07090d" opacity="0.71"/><path d="M0.0,617.2 L55.6,527.7 L111.1,618.7 L166.7,552.1 L222.2,544.2 L277.8,603.1 L333.3,534.4 L388.9,634.6 L444.4,544.3 L500.0,589.7 L500,750 L0,750 Z" fill="#07090d" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">RAGING</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">BULL</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">1980  ·  DRAMA</text><rect x="44" y="524.3" width="58" height="3" fill="#c3d7e8" opacity="0.9"/></svg>

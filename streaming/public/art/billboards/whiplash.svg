@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Whiplash">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="719" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1083.2" cy="168.4" rx="1261.1" ry="1135.0" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(17.4 960 0)"><rect x="192.0" y="-216.0" width="148.9" height="1512.0" fill="#43617f" opacity="0.10"/><rect x="652.8" y="-216.0" width="135.9" height="1512.0" fill="#c3d7e8" opacity="0.09"/><rect x="1113.6" y="-216.0" width="114.9" height="1512.0" fill="#43617f" opacity="0.14"/><rect x="1574.4" y="-216.0" width="94.6" height="1512.0" fill="#c3d7e8" opacity="0.13"/></g><circle cx="425.9" cy="37.1" r="2.9" fill="#c3d7e8" opacity="0.52"/><circle cx="582.1" cy="695.0" r="2.4" fill="#c3d7e8" opacity="0.20"/><circle cx="34.3" cy="227.7" r="3.0" fill="#c3d7e8" opacity="0.54"/><circle cx="921.9" cy="219.0" r="3.2" fill="#c3d7e8" opacity="0.33"/><circle cx="644.8" cy="585.9" r="3.0" fill="#c3d7e8" opacity="0.25"/><circle cx="496.7" cy="643.3" r="2.5" fill="#c3d7e8" opacity="0.32"/><circle cx="1701.2" cy="179.9" r="2.3" fill="#c3d7e8" opacity="0.55"/><circle cx="1530.2" cy="340.6" r="1.0" fill="#c3d7e8" opacity="0.17"/><circle cx="37.4" cy="416.7" r="2.5" fill="#c3d7e8" opacity="0.25"/><circle cx="888.5" cy="669.8" r="1.1" fill="#c3d7e8" opacity="0.47"/><circle cx="1103.4" cy="230.4" r="1.7" fill="#c3d7e8" opacity="0.56"/><circle cx="650.8" cy="745.4" r="3.0" fill="#c3d7e8" opacity="0.39"/><circle cx="5.6" cy="176.7" r="2.9" fill="#c3d7e8" opacity="0.24"/><circle cx="250.4" cy="750.8" r="1.1" fill="#c3d7e8" opacity="0.37"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">WHIPLASH</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#c3d7e8" opacity="0.9">2014  ·  DRAMA</text></svg>

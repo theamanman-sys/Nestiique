@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="CINEXA Demo: The Quiet Signal">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="293" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="640" height="360" fill="url(#sky)"/><ellipse cx="473.7" cy="69.2" rx="388.8" ry="349.9" fill="url(#glow)" opacity="0.75"/><g><circle cx="225.0" cy="159.9" r="82.6" fill="none" stroke="#2f6bd8" stroke-width="5.4" opacity="0.54"/><circle cx="225.0" cy="159.9" r="127.7" fill="none" stroke="#8fd4ff" stroke-width="5.9" opacity="0.49"/><circle cx="225.0" cy="159.9" r="175.7" fill="none" stroke="#2f6bd8" stroke-width="6.8" opacity="0.20"/><circle cx="225.0" cy="159.9" r="223.7" fill="none" stroke="#8fd4ff" stroke-width="5.4" opacity="0.52"/><circle cx="225.0" cy="159.9" r="271.3" fill="none" stroke="#2f6bd8" stroke-width="3.4" opacity="0.42"/><circle cx="225.0" cy="159.9" r="320.0" fill="none" stroke="#8fd4ff" stroke-width="3.5" opacity="0.55"/><circle cx="225.0" cy="159.9" r="370.9" fill="none" stroke="#2f6bd8" stroke-width="2.6" opacity="0.48"/><circle cx="225.0" cy="159.9" r="44.8" fill="url(#glow)"/></g><rect width="640" height="360" fill="url(#vignette)"/><rect width="640" height="360" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><rect x="0" y="274" width="640" height="86" fill="#000000" opacity="0.55"/><text x="22" y="326" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#ffffff">S2E2</text><text x="22" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#8fd4ff" opacity="0.9">Return Path</text></svg>

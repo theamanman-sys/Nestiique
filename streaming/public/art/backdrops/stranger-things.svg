@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Stranger Things">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="215" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1600" height="900" fill="url(#sky)"/><ellipse cx="1022.4" cy="372.9" rx="975.6" ry="878.0" fill="url(#glow)" opacity="0.75"/><g><circle cx="1139.7" cy="180.0" r="112.0" fill="url(#glow)"/><path d="M0,900 L0,522.0 L360.3,195.4 L626.9,522.0 L751.9,352.7 L1018.5,522.0 L1252.0,283.1 L1518.6,522.0 L1600,900 Z" fill="#0b1f45" opacity="0.96"/><path d="M0,900 L0,648.0 L476.1,499.5 L876.1,648.0 L1235.2,453.4 L1635.2,648.0 L1600,900 Z" fill="#050b1a" opacity="0.88"/><path d="M0,900 L0,774.0 L132.2,449.5 L332.2,774.0 L692.6,463.7 L892.6,774.0 L912.3,461.7 L1112.3,774.0 L1451.1,614.8 L1651.1,774.0 L1600,900 Z" fill="#050b1a" opacity="0.80"/></g><rect width="1600" height="900" fill="url(#vignette)"/><rect width="1600" height="900" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/></svg>

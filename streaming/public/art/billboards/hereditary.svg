@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Hereditary">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2a0710"/>
+      <stop offset="0.55" stop-color="#0a0407"/>
+      <stop offset="1" stop-color="#0a0407"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6b7f" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8c1027" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8c1027" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="566" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1461.0" cy="126.7" rx="1462.9" ry="1316.6" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(-9.6 960 0)"><rect x="192.0" y="-216.0" width="179.0" height="1512.0" fill="#8c1027" opacity="0.10"/><rect x="652.8" y="-216.0" width="209.8" height="1512.0" fill="#ff6b7f" opacity="0.11"/><rect x="1113.6" y="-216.0" width="205.4" height="1512.0" fill="#8c1027" opacity="0.09"/><rect x="1574.4" y="-216.0" width="145.0" height="1512.0" fill="#ff6b7f" opacity="0.09"/></g><circle cx="880.2" cy="691.4" r="1.6" fill="#ff6b7f" opacity="0.38"/><circle cx="1384.0" cy="461.9" r="2.6" fill="#ff6b7f" opacity="0.22"/><circle cx="329.6" cy="373.9" r="1.2" fill="#ff6b7f" opacity="0.49"/><circle cx="206.2" cy="2.8" r="1.4" fill="#ff6b7f" opacity="0.34"/><circle cx="1388.1" cy="144.1" r="2.0" fill="#ff6b7f" opacity="0.30"/><circle cx="29.8" cy="39.2" r="1.7" fill="#ff6b7f" opacity="0.59"/><circle cx="375.9" cy="204.5" r="3.3" fill="#ff6b7f" opacity="0.31"/><circle cx="473.7" cy="601.1" r="2.9" fill="#ff6b7f" opacity="0.44"/><circle cx="1410.8" cy="434.6" r="1.7" fill="#ff6b7f" opacity="0.43"/><circle cx="1753.4" cy="325.0" r="2.4" fill="#ff6b7f" opacity="0.32"/><circle cx="1366.5" cy="334.8" r="2.7" fill="#ff6b7f" opacity="0.40"/><circle cx="1272.5" cy="553.3" r="1.2" fill="#ff6b7f" opacity="0.28"/><circle cx="1177.0" cy="345.0" r="1.7" fill="#ff6b7f" opacity="0.16"/><circle cx="1352.9" cy="392.5" r="3.0" fill="#ff6b7f" opacity="0.60"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">HEREDITARY</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ff6b7f" opacity="0.9">2018  ·  HORROR</text></svg>

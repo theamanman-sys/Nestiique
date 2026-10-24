@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Psycho">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2a0710"/>
+      <stop offset="0.55" stop-color="#0a0407"/>
+      <stop offset="1" stop-color="#0a0407"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6b7f" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8c1027" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8c1027" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="769" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="899.2" cy="245.2" rx="1568.5" ry="1411.6" fill="url(#glow)" opacity="0.75"/><g><circle cx="1402.4" cy="216.0" r="134.4" fill="url(#glow)"/><path d="M0,1080 L0,626.4 L148.1,299.2 L388.1,626.4 L651.1,241.2 L891.1,626.4 L1099.3,456.5 L1339.3,626.4 L1589.9,338.6 L1829.9,626.4 L1920,1080 Z" fill="#2a0710" opacity="0.96"/><path d="M0,1080 L0,777.6 L512.7,409.7 L992.7,777.6 L1391.7,616.8 L1871.7,777.6 L1920,1080 Z" fill="#0a0407" opacity="0.88"/><path d="M0,1080 L0,928.8 L128.4,776.6 L368.4,928.8 L757.2,579.9 L997.2,928.8 L1086.1,534.0 L1326.1,928.8 L1569.3,691.2 L1809.3,928.8 L1920,1080 Z" fill="#0a0407" opacity="0.80"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">PSYCHO</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ff6b7f" opacity="0.9">1960  ·  HORROR</text></svg>

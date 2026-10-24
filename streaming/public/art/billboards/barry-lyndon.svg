@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Barry Lyndon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="894" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1103.2" cy="301.7" rx="1256.8" ry="1131.1" fill="url(#glow)" opacity="0.75"/><g><path d="M0,216.0 L192.0,237.5 L384.0,242.7 L576.0,227.7 L768.0,203.9 L960.0,189.2 L1152.0,194.8 L1344.0,216.5 L1536.0,237.7 L1728.0,242.6 L1920.0,227.3" fill="none" stroke="#c3d7e8" stroke-width="3.3" opacity="0.25"/><path d="M0,297.0 L192.0,332.2 L384.0,318.1 L576.0,288.0 L768.0,264.8 L960.0,265.9 L1152.0,290.6 L1344.0,320.1 L1536.0,332.1 L1728.0,317.6 L1920.0,287.4" fill="none" stroke="#43617f" stroke-width="1.1" opacity="0.46"/><path d="M0,378.0 L192.0,388.9 L384.0,377.1 L576.0,366.1 L768.0,364.0 L960.0,372.5 L1152.0,385.2 L1344.0,392.4 L1536.0,388.7 L1728.0,376.9 L1920.0,365.9" fill="none" stroke="#43617f" stroke-width="2.5" opacity="0.15"/><path d="M0,459.0 L192.0,461.6 L384.0,446.5 L576.0,440.9 L768.0,449.0 L960.0,464.6 L1152.0,476.0 L1344.0,474.5 L1536.0,461.3 L1728.0,446.3 L1920.0,441.0" fill="none" stroke="#c3d7e8" stroke-width="2.3" opacity="0.29"/><path d="M0,540.0 L192.0,517.1 L384.0,497.1 L576.0,509.5 L768.0,545.0 L960.0,576.8 L1152.0,580.7 L1344.0,553.8 L1536.0,516.5 L1728.0,497.0 L1920.0,510.0" fill="none" stroke="#43617f" stroke-width="2.6" opacity="0.20"/><path d="M0,621.0 L192.0,606.7 L384.0,608.5 L576.0,619.7 L768.0,632.0 L960.0,635.9 L1152.0,628.6 L1344.0,615.5 L1536.0,606.6 L1728.0,608.6 L1920.0,620.0" fill="none" stroke="#43617f" stroke-width="2.9" opacity="0.16"/><path d="M0,702.0 L192.0,671.5 L384.0,692.8 L576.0,721.0 L768.0,734.9 L960.0,723.8 L1152.0,696.3 L1344.0,673.0 L1536.0,671.7 L1728.0,693.3 L1920.0,721.5" fill="none" stroke="#c3d7e8" stroke-width="2.7" opacity="0.16"/><path d="M0,783.0 L192.0,770.5 L384.0,793.9 L576.0,809.1 L768.0,804.6 L960.0,783.7 L1152.0,762.3 L1344.0,756.6 L1536.0,770.9 L1728.0,794.3 L1920.0,809.2" fill="none" stroke="#43617f" stroke-width="3.1" opacity="0.40"/><path d="M0,864.0 L192.0,871.5 L384.0,895.2 L576.0,895.3 L768.0,871.7 L960.0,842.3 L1152.0,829.3 L1344.0,842.5 L1536.0,872.0 L1728.0,895.5 L1920.0,895.1" fill="none" stroke="#43617f" stroke-width="1.0" opacity="0.47"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">BARRY LYNDON</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#c3d7e8" opacity="0.9">1975  ·  DRAMA</text></svg>

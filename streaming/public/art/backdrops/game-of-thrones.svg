@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Game of Thrones">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#331059"/>
+      <stop offset="0.55" stop-color="#0d0618"/>
+      <stop offset="1" stop-color="#0d0618"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e3c2ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d3fd1" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d3fd1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="813" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1600" height="900" fill="url(#sky)"/><ellipse cx="569.1" cy="119.2" rx="1341.1" ry="1207.0" fill="url(#glow)" opacity="0.75"/><g><circle cx="696.8" cy="212.5" r="210.3" fill="url(#glow)"/><path d="M0.0,466.9 L177.8,406.8 L355.6,442.2 L533.3,413.6 L711.1,415.7 L888.9,451.0 L1066.7,406.7 L1244.4,463.2 L1422.2,410.6 L1600.0,437.6 L1600,900 L0,900 Z" fill="#331059" opacity="0.95"/><path d="M0.0,523.4 L177.8,531.9 L355.6,505.0 L533.3,559.8 L711.1,513.3 L888.9,524.1 L1066.7,529.1 L1244.4,510.5 L1422.2,562.6 L1600.0,505.1 L1600,900 L0,900 Z" fill="#0d0618" opacity="0.83"/><path d="M0.0,591.8 L177.8,636.0 L355.6,626.0 L533.3,603.3 L711.1,641.5 L888.9,590.4 L1066.7,646.4 L1244.4,608.0 L1422.2,608.3 L1600.0,634.4 L1600,900 L0,900 Z" fill="#0d0618" opacity="0.71"/><path d="M0.0,742.5 L177.8,653.5 L355.6,743.4 L533.3,679.5 L711.1,684.8 L888.9,707.5 L1066.7,653.2 L1244.4,761.7 L1422.2,660.1 L1600.0,682.5 L1600,900 L0,900 Z" fill="#0d0618" opacity="0.59"/></g><rect width="1600" height="900" fill="url(#vignette)"/><rect width="1600" height="900" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/></svg>

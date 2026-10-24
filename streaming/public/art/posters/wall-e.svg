@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="WALL-E">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d1a7a"/>
+      <stop offset="0.55" stop-color="#12062a"/>
+      <stop offset="1" stop-color="#12062a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c8ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8b4ae0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b4ae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="591" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="285.9" cy="242.8" rx="355.1" ry="319.6" fill="url(#glow)" opacity="0.75"/><g><circle cx="344.5" cy="284.3" r="63.5" fill="url(#glow)"/><path d="M0.0,368.6 L55.6,311.6 L111.1,369.3 L166.7,329.5 L222.2,321.2 L277.8,369.5 L333.3,309.5 L388.9,366.0 L444.4,315.7 L500.0,341.4 L500,750 L0,750 Z" fill="#3d1a7a" opacity="0.95"/><path d="M0.0,389.4 L55.6,417.6 L111.1,372.8 L166.7,466.3 L222.2,376.0 L277.8,404.1 L333.3,400.6 L388.9,375.4 L444.4,467.2 L500.0,372.8 L500,750 L0,750 Z" fill="#12062a" opacity="0.83"/><path d="M0.0,497.5 L55.6,510.6 L111.1,512.5 L166.7,496.2 L222.2,536.9 L277.8,492.6 L333.3,533.0 L388.9,497.0 L444.4,512.5 L500.0,523.3 L500,750 L0,750 Z" fill="#12062a" opacity="0.71"/><path d="M0.0,613.7 L55.6,571.7 L111.1,623.3 L166.7,586.4 L222.2,579.9 L277.8,607.7 L333.3,572.2 L388.9,627.6 L444.4,573.5 L500.0,602.6 L500,750 L0,750 Z" fill="#12062a" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">WALL-E</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#f0c8ff" opacity="0.92">2008  ·  ANIMATION</text><rect x="44" y="592.2" width="58" height="3" fill="#f0c8ff" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Ford v Ferrari">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="947" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1055.9" cy="265.2" rx="1347.8" ry="1213.1" fill="url(#glow)" opacity="0.75"/><g><circle cx="1022.6" cy="524.3" r="249.6" fill="url(#glow)"/><ellipse cx="1022.6" cy="524.3" rx="384.0" ry="156.6" fill="none" stroke="#c3d7e8" stroke-width="1.6" opacity="0.45" transform="rotate(17.8 1022.6 524.3)"/><ellipse cx="1022.6" cy="524.3" rx="633.6" ry="222.6" fill="none" stroke="#c3d7e8" stroke-width="1.6" opacity="0.27" transform="rotate(-12.4 1022.6 524.3)"/><ellipse cx="1022.6" cy="524.3" rx="883.2" ry="206.4" fill="none" stroke="#c3d7e8" stroke-width="1.6" opacity="0.40" transform="rotate(-16.5 1022.6 524.3)"/><circle cx="1693.6" cy="542.3" r="3.1" fill="#c3d7e8" opacity="0.74"/><circle cx="1521.6" cy="270.5" r="2.4" fill="#c3d7e8" opacity="0.46"/><circle cx="521.1" cy="500.8" r="4.9" fill="#c3d7e8" opacity="0.61"/><circle cx="868.7" cy="700.3" r="2.0" fill="#c3d7e8" opacity="0.61"/><circle cx="1237.5" cy="845.4" r="3.9" fill="#c3d7e8" opacity="0.63"/><circle cx="482.5" cy="571.5" r="3.6" fill="#c3d7e8" opacity="0.43"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">FORD V FERRARI</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#c3d7e8" opacity="0.9">2019  ·  DRAMA</text></svg>

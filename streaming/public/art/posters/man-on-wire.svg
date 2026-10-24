@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Man on Wire">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2d3018"/>
+      <stop offset="0.55" stop-color="#0b0b07"/>
+      <stop offset="1" stop-color="#0b0b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e2ecab" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d8434" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d8434" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="923" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="102.1" cy="244.5" rx="313.2" ry="281.9" fill="url(#glow)" opacity="0.75"/><g><circle cx="310.7" cy="150.0" r="35.0" fill="url(#glow)"/><path d="M0,750 L0,435.0 L78.3,267.0 L140.8,435.0 L163.5,300.8 L226.0,435.0 L282.5,322.8 L345.0,435.0 L444.2,244.3 L506.7,435.0 L500,750 Z" fill="#2d3018" opacity="0.96"/><path d="M0,750 L0,540.0 L95.6,332.7 L179.0,540.0 L224.6,317.3 L307.9,540.0 L441.4,278.1 L524.7,540.0 L500,750 Z" fill="#0b0b07" opacity="0.88"/><path d="M0,750 L0,645.0 L64.9,368.0 L127.4,645.0 L174.9,505.0 L237.4,645.0 L333.5,407.0 L396.0,645.0 L414.6,545.7 L477.1,645.0 L500,750 Z" fill="#0b0b07" opacity="0.80"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">MAN ON</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">WIRE</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e2ecab" opacity="0.92">2008  ·  DOCUMENTARY</text><rect x="44" y="524.3" width="58" height="3" fill="#e2ecab" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="The Lion King">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d1a7a"/>
+      <stop offset="0.55" stop-color="#12062a"/>
+      <stop offset="1" stop-color="#12062a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c8ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8b4ae0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b4ae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="775" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="218.6" cy="312.9" rx="342.1" ry="307.9" fill="url(#glow)" opacity="0.75"/><g><circle cx="387.4" cy="150.0" r="35.0" fill="url(#glow)"/><path d="M0,750 L0,435.0 L81.8,344.1 L165.2,435.0 L244.9,271.2 L328.3,435.0 L420.8,248.5 L504.2,435.0 L500,750 Z" fill="#3d1a7a" opacity="0.96"/><path d="M0,750 L0,540.0 L66.7,374.6 L150.0,540.0 L252.7,402.7 L336.0,540.0 L387.5,379.6 L470.8,540.0 L500,750 Z" fill="#12062a" opacity="0.88"/><path d="M0,750 L0,645.0 L75.6,494.9 L138.1,645.0 L186.0,403.7 L248.5,645.0 L314.2,524.2 L376.7,645.0 L424.2,504.5 L486.7,645.0 L500,750 Z" fill="#12062a" opacity="0.80"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">THE LION</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">KING</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#f0c8ff" opacity="0.92">1994  ·  ANIMATION</text><rect x="44" y="524.3" width="58" height="3" fill="#f0c8ff" opacity="0.9"/></svg>

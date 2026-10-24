@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Demon Slayer: Kimetsu no Yaiba">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d1a7a"/>
+      <stop offset="0.55" stop-color="#12062a"/>
+      <stop offset="1" stop-color="#12062a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c8ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8b4ae0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b4ae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="745" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="181.1" cy="253.2" rx="414.5" ry="373.0" fill="url(#glow)" opacity="0.75"/><g><circle cx="205.2" cy="204.8" r="82.8" fill="url(#glow)"/><path d="M0.0,375.6 L55.6,342.4 L111.1,371.0 L166.7,347.3 L222.2,347.0 L277.8,375.2 L333.3,340.7 L388.9,389.8 L444.4,342.1 L500.0,359.5 L500,750 L0,750 Z" fill="#3d1a7a" opacity="0.95"/><path d="M0.0,431.4 L55.6,456.0 L111.1,423.6 L166.7,458.0 L222.2,422.1 L277.8,443.8 L333.3,445.2 L388.9,422.0 L444.4,472.2 L500.0,421.9 L500,750 L0,750 Z" fill="#12062a" opacity="0.83"/><path d="M0.0,489.5 L55.6,520.2 L111.1,506.8 L166.7,500.1 L222.2,545.1 L277.8,487.5 L333.3,534.2 L388.9,498.1 L444.4,499.1 L500.0,518.2 L500,750 L0,750 Z" fill="#12062a" opacity="0.71"/><path d="M0.0,601.2 L55.6,538.5 L111.1,609.6 L166.7,546.3 L222.2,553.9 L277.8,601.6 L333.3,537.7 L388.9,625.8 L444.4,545.8 L500.0,567.5 L500,750 L0,750 Z" fill="#12062a" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="487.1" font-size="64" font-weight="800" letter-spacing="-0.5">DEMON</text><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">SLAYER:</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">KIMETSU</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">NO YAIBA</text></g><text x="44" y="408.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#f0c8ff" opacity="0.92">2019  ·  ANIMATION</text><rect x="44" y="388.6" width="58" height="3" fill="#f0c8ff" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>

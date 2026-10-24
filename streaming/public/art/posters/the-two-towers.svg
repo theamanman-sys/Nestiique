@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="The Lord of the Rings: The Two Towers">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#331059"/>
+      <stop offset="0.55" stop-color="#0d0618"/>
+      <stop offset="1" stop-color="#0d0618"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e3c2ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d3fd1" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d3fd1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="52" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="325.8" cy="111.3" rx="328.6" ry="295.8" fill="url(#glow)" opacity="0.75"/><g><circle cx="219.5" cy="288.8" r="65.0" fill="url(#glow)"/><ellipse cx="219.5" cy="288.8" rx="100.0" ry="24.4" fill="none" stroke="#e3c2ff" stroke-width="1.6" opacity="0.24" transform="rotate(8.8 219.5 288.8)"/><ellipse cx="219.5" cy="288.8" rx="165.0" ry="47.0" fill="none" stroke="#e3c2ff" stroke-width="1.6" opacity="0.35" transform="rotate(9.1 219.5 288.8)"/><ellipse cx="219.5" cy="288.8" rx="230.0" ry="60.3" fill="none" stroke="#e3c2ff" stroke-width="1.6" opacity="0.38" transform="rotate(-8.8 219.5 288.8)"/><circle cx="323.6" cy="206.1" r="2.3" fill="#e3c2ff" opacity="0.54"/><circle cx="147.5" cy="237.2" r="3.6" fill="#e3c2ff" opacity="0.46"/><circle cx="161.5" cy="238.7" r="2.4" fill="#e3c2ff" opacity="0.30"/><circle cx="249.0" cy="234.2" r="2.3" fill="#e3c2ff" opacity="0.58"/><circle cx="268.6" cy="329.2" r="1.6" fill="#e3c2ff" opacity="0.77"/><circle cx="299.9" cy="368.3" r="3.2" fill="#e3c2ff" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="487.1" font-size="64" font-weight="800" letter-spacing="-0.5">THE LORD</text><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">OF THE</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">RINGS: THE</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">TWO</text></g><text x="44" y="408.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e3c2ff" opacity="0.92">2002  ·  FANTASY</text><rect x="44" y="388.6" width="58" height="3" fill="#e3c2ff" opacity="0.9"/></svg>

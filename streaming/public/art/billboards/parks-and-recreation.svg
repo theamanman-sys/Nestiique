@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Parks and Recreation">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#5c3a06"/>
+      <stop offset="0.55" stop-color="#1a1204"/>
+      <stop offset="1" stop-color="#1a1204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd88a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#e08a1e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e08a1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="697" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="389.9" cy="336.4" rx="1178.9" ry="1061.0" fill="url(#glow)" opacity="0.75"/><g><circle cx="788.2" cy="445.7" r="249.6" fill="url(#glow)"/><ellipse cx="788.2" cy="445.7" rx="384.0" ry="98.5" fill="none" stroke="#ffd88a" stroke-width="1.6" opacity="0.38" transform="rotate(-7.0 788.2 445.7)"/><ellipse cx="788.2" cy="445.7" rx="633.6" ry="180.9" fill="none" stroke="#ffd88a" stroke-width="1.6" opacity="0.43" transform="rotate(-10.9 788.2 445.7)"/><ellipse cx="788.2" cy="445.7" rx="883.2" ry="233.6" fill="none" stroke="#ffd88a" stroke-width="1.6" opacity="0.33" transform="rotate(-10.6 788.2 445.7)"/><circle cx="714.5" cy="640.9" r="1.6" fill="#ffd88a" opacity="0.79"/><circle cx="1399.9" cy="740.8" r="3.0" fill="#ffd88a" opacity="0.77"/><circle cx="1054.9" cy="661.7" r="4.8" fill="#ffd88a" opacity="0.67"/><circle cx="1621.2" cy="497.3" r="4.7" fill="#ffd88a" opacity="0.36"/><circle cx="520.5" cy="143.2" r="3.7" fill="#ffd88a" opacity="0.57"/><circle cx="726.1" cy="703.0" r="4.1" fill="#ffd88a" opacity="0.56"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">PARKS AND RECREATION</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ffd88a" opacity="0.9">2009  ·  COMEDY</text></svg>

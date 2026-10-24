@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="The Queens Gambit">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="713" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="181.1" cy="312.8" rx="314.1" ry="282.7" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="65.1" width="23.6" height="638.6" fill="#c3d7e8" opacity="0.26"/><rect x="50.0" y="26.4" width="22.6" height="617.9" fill="#43617f" opacity="0.25"/><rect x="100.0" y="17.5" width="21.7" height="669.9" fill="#43617f" opacity="0.10"/><rect x="150.0" y="32.7" width="31.9" height="574.6" fill="#c3d7e8" opacity="0.23"/><rect x="200.0" y="103.2" width="19.9" height="505.0" fill="#43617f" opacity="0.19"/><rect x="250.0" y="89.0" width="12.2" height="492.7" fill="#43617f" opacity="0.28"/><rect x="300.0" y="0.5" width="29.3" height="632.8" fill="#c3d7e8" opacity="0.29"/><rect x="350.0" y="61.0" width="27.9" height="517.6" fill="#43617f" opacity="0.10"/><rect x="400.0" y="24.4" width="19.9" height="536.6" fill="#43617f" opacity="0.29"/><rect x="450.0" y="78.9" width="29.6" height="517.8" fill="#c3d7e8" opacity="0.09"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">THE</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">QUEENS</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">GAMBIT</text></g><text x="44" y="476.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">2020  ·  DRAMA</text><rect x="44" y="456.5" width="58" height="3" fill="#c3d7e8" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>

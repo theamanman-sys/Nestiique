@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Schindler List">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="961" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="277.6" cy="138.7" rx="294.2" ry="264.7" fill="url(#glow)" opacity="0.75"/><g><path d="M0,150.0 L50.0,168.0 L100.0,172.3 L150.0,159.8 L200.0,139.8 L250.0,127.6 L300.0,132.3 L350.0,150.4 L400.0,168.2 L450.0,172.3 L500.0,159.5" fill="none" stroke="#c3d7e8" stroke-width="1.0" opacity="0.28"/><path d="M0,206.3 L50.0,222.6 L100.0,216.0 L150.0,202.1 L200.0,191.3 L250.0,191.8 L300.0,203.3 L350.0,217.0 L400.0,222.6 L450.0,215.8 L500.0,201.8" fill="none" stroke="#43617f" stroke-width="1.1" opacity="0.30"/><path d="M0,262.5 L50.0,284.6 L100.0,260.8 L150.0,238.2 L200.0,234.0 L250.0,251.4 L300.0,277.2 L350.0,291.8 L400.0,284.3 L450.0,260.3 L500.0,237.9" fill="none" stroke="#43617f" stroke-width="2.4" opacity="0.34"/><path d="M0,318.8 L50.0,321.1 L100.0,307.1 L150.0,301.8 L200.0,309.4 L250.0,324.0 L300.0,334.7 L350.0,333.3 L400.0,320.9 L450.0,306.9 L500.0,301.9" fill="none" stroke="#c3d7e8" stroke-width="3.0" opacity="0.30"/><path d="M0,375.0 L50.0,363.1 L100.0,352.6 L150.0,359.1 L200.0,377.6 L250.0,394.2 L300.0,396.2 L350.0,382.2 L400.0,362.7 L450.0,352.6 L500.0,359.4" fill="none" stroke="#43617f" stroke-width="2.2" opacity="0.47"/><path d="M0,431.2 L50.0,406.1 L100.0,409.2 L150.0,429.1 L200.0,450.5 L250.0,457.4 L300.0,444.5 L350.0,421.5 L400.0,405.9 L450.0,409.5 L500.0,429.5" fill="none" stroke="#43617f" stroke-width="2.5" opacity="0.32"/><path d="M0,487.5 L50.0,478.8 L100.0,484.9 L150.0,492.9 L200.0,496.9 L250.0,493.7 L300.0,485.9 L350.0,479.3 L400.0,478.9 L450.0,485.0 L500.0,493.0" fill="none" stroke="#c3d7e8" stroke-width="1.2" opacity="0.25"/><path d="M0,543.8 L50.0,530.2 L100.0,555.6 L150.0,572.1 L200.0,567.1 L250.0,544.5 L300.0,521.3 L350.0,515.1 L400.0,530.6 L450.0,556.0 L500.0,572.2" fill="none" stroke="#43617f" stroke-width="3.3" opacity="0.31"/><path d="M0,600.0 L50.0,606.5 L100.0,627.4 L150.0,627.5 L200.0,606.8 L250.0,581.0 L300.0,569.6 L350.0,581.2 L400.0,607.0 L450.0,627.6 L500.0,627.2" fill="none" stroke="#43617f" stroke-width="1.4" opacity="0.35"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">SCHINDLER</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">LIST</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">1993  ·  DRAMA</text><rect x="44" y="524.3" width="58" height="3" fill="#c3d7e8" opacity="0.9"/></svg>

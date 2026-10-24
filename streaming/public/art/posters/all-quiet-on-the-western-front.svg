@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="All Quiet on the Western Front">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="770" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="274.6" cy="106.2" rx="268.7" ry="241.8" fill="url(#glow)" opacity="0.75"/><g><path d="M0,150.0 L50.0,160.3 L100.0,162.9 L150.0,155.6 L200.0,144.2 L250.0,137.1 L300.0,139.8 L350.0,150.2 L400.0,160.5 L450.0,162.8 L500.0,155.4" fill="none" stroke="#c3d7e8" stroke-width="1.4" opacity="0.16"/><path d="M0,206.3 L50.0,221.7 L100.0,215.5 L150.0,202.3 L200.0,192.1 L250.0,192.6 L300.0,203.4 L350.0,216.4 L400.0,221.7 L450.0,215.3 L500.0,202.0" fill="none" stroke="#43617f" stroke-width="3.1" opacity="0.19"/><path d="M0,262.5 L50.0,276.2 L100.0,261.4 L150.0,247.5 L200.0,244.9 L250.0,255.6 L300.0,271.6 L350.0,280.6 L400.0,276.0 L450.0,261.1 L500.0,247.3" fill="none" stroke="#43617f" stroke-width="1.8" opacity="0.31"/><path d="M0,318.8 L50.0,322.7 L100.0,299.4 L150.0,290.7 L200.0,303.2 L250.0,327.5 L300.0,345.2 L350.0,342.8 L400.0,322.3 L450.0,299.1 L500.0,290.8" fill="none" stroke="#c3d7e8" stroke-width="3.0" opacity="0.38"/><path d="M0,375.0 L50.0,364.2 L100.0,354.8 L150.0,360.7 L200.0,377.4 L250.0,392.3 L300.0,394.1 L350.0,381.5 L400.0,364.0 L450.0,354.8 L500.0,360.9" fill="none" stroke="#43617f" stroke-width="1.1" opacity="0.35"/><path d="M0,431.2 L50.0,421.6 L100.0,422.8 L150.0,430.4 L200.0,438.6 L250.0,441.3 L300.0,436.3 L350.0,427.5 L400.0,421.5 L450.0,422.9 L500.0,430.6" fill="none" stroke="#43617f" stroke-width="3.1" opacity="0.24"/><path d="M0,487.5 L50.0,474.9 L100.0,483.7 L150.0,495.3 L200.0,501.0 L250.0,496.5 L300.0,485.1 L350.0,475.6 L400.0,475.0 L450.0,483.9 L500.0,495.5" fill="none" stroke="#c3d7e8" stroke-width="1.1" opacity="0.43"/><path d="M0,543.8 L50.0,534.2 L100.0,552.1 L150.0,563.6 L200.0,560.1 L250.0,544.3 L300.0,528.0 L350.0,523.7 L400.0,534.5 L450.0,552.4 L500.0,563.7" fill="none" stroke="#43617f" stroke-width="1.0" opacity="0.18"/><path d="M0,600.0 L50.0,602.9 L100.0,612.3 L150.0,612.3 L200.0,603.0 L250.0,591.5 L300.0,586.3 L350.0,591.6 L400.0,603.2 L450.0,612.4 L500.0,612.2" fill="none" stroke="#43617f" stroke-width="2.3" opacity="0.23"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="487.1" font-size="64" font-weight="800" letter-spacing="-0.5">ALL QUIET</text><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">ON THE</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">WESTERN</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">FRONT</text></g><text x="44" y="408.6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">2022  ·  DRAMA</text><rect x="44" y="388.6" width="58" height="3" fill="#c3d7e8" opacity="0.9"/></svg>

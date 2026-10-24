@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Oppenheimer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="143" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="539.6" cy="357.2" rx="1429.6" ry="1286.6" fill="url(#glow)" opacity="0.75"/><g><path d="M0,216.0 L192.0,234.4 L384.0,238.8 L576.0,226.0 L768.0,205.6 L960.0,193.1 L1152.0,197.9 L1344.0,216.4 L1536.0,234.6 L1728.0,238.7 L1920.0,225.7" fill="none" stroke="#c3d7e8" stroke-width="2.2" opacity="0.18"/><path d="M0,297.0 L192.0,316.3 L384.0,308.5 L576.0,292.1 L768.0,279.3 L960.0,280.0 L1152.0,293.5 L1344.0,309.7 L1536.0,316.3 L1728.0,308.3 L1920.0,291.8" fill="none" stroke="#43617f" stroke-width="2.1" opacity="0.41"/><path d="M0,378.0 L192.0,400.2 L384.0,376.3 L576.0,353.7 L768.0,349.5 L960.0,366.9 L1152.0,392.7 L1344.0,407.4 L1536.0,399.8 L1728.0,375.8 L1920.0,353.4" fill="none" stroke="#43617f" stroke-width="3.2" opacity="0.48"/><path d="M0,459.0 L192.0,463.0 L384.0,439.6 L576.0,430.9 L768.0,443.5 L960.0,467.8 L1152.0,485.4 L1344.0,483.1 L1536.0,462.5 L1728.0,439.3 L1920.0,431.0" fill="none" stroke="#c3d7e8" stroke-width="1.7" opacity="0.21"/><path d="M0,540.0 L192.0,532.7 L384.0,526.3 L576.0,530.2 L768.0,541.6 L960.0,551.8 L1152.0,553.0 L1344.0,544.4 L1536.0,532.5 L1728.0,526.2 L1920.0,530.4" fill="none" stroke="#43617f" stroke-width="2.2" opacity="0.36"/><path d="M0,621.0 L192.0,594.1 L384.0,597.5 L576.0,618.7 L768.0,641.6 L960.0,649.0 L1152.0,635.2 L1344.0,610.6 L1536.0,594.0 L1728.0,597.8 L1920.0,619.1" fill="none" stroke="#43617f" stroke-width="1.2" opacity="0.22"/><path d="M0,702.0 L192.0,685.5 L384.0,697.0 L576.0,712.3 L768.0,719.8 L960.0,713.8 L1152.0,698.9 L1344.0,686.3 L1536.0,685.6 L1728.0,697.3 L1920.0,712.6" fill="none" stroke="#c3d7e8" stroke-width="2.8" opacity="0.43"/><path d="M0,783.0 L192.0,771.5 L384.0,793.0 L576.0,807.0 L768.0,802.8 L960.0,783.6 L1152.0,764.0 L1344.0,758.8 L1536.0,771.9 L1728.0,793.4 L1920.0,807.1" fill="none" stroke="#43617f" stroke-width="2.8" opacity="0.35"/><path d="M0,864.0 L192.0,873.6 L384.0,904.1 L576.0,904.3 L768.0,873.9 L960.0,836.1 L1152.0,819.4 L1344.0,836.4 L1536.0,874.3 L1728.0,904.4 L1920.0,903.9" fill="none" stroke="#43617f" stroke-width="2.8" opacity="0.24"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">OPPENHEIMER</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#c3d7e8" opacity="0.9">2023  ·  DRAMA</text></svg>

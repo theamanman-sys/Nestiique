@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Gravity">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="533" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="218.8" cy="238.2" rx="347.7" ry="313.0" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="32.7" width="19.0" height="613.7" fill="#8fd4ff" opacity="0.29"/><rect x="41.7" y="80.4" width="24.9" height="516.9" fill="#2f6bd8" opacity="0.28"/><rect x="83.3" y="50.7" width="23.4" height="648.8" fill="#2f6bd8" opacity="0.12"/><rect x="125.0" y="27.2" width="17.2" height="694.0" fill="#8fd4ff" opacity="0.13"/><rect x="166.7" y="47.3" width="11.4" height="530.3" fill="#2f6bd8" opacity="0.24"/><rect x="208.3" y="96.0" width="12.3" height="525.7" fill="#2f6bd8" opacity="0.13"/><rect x="250.0" y="12.8" width="9.8" height="736.8" fill="#8fd4ff" opacity="0.24"/><rect x="291.7" y="10.5" width="19.9" height="699.1" fill="#2f6bd8" opacity="0.24"/><rect x="333.3" y="11.3" width="20.8" height="630.5" fill="#2f6bd8" opacity="0.22"/><rect x="375.0" y="6.1" width="21.0" height="570.8" fill="#8fd4ff" opacity="0.32"/><rect x="416.7" y="44.6" width="9.7" height="635.0" fill="#2f6bd8" opacity="0.15"/><rect x="458.3" y="94.3" width="16.2" height="573.2" fill="#2f6bd8" opacity="0.20"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">GRAVITY</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#8fd4ff" opacity="0.92">2013  ·  SCIENCE FICTION</text><rect x="44" y="592.2" width="58" height="3" fill="#8fd4ff" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Titanic">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#46122f"/>
+      <stop offset="0.55" stop-color="#15060f"/>
+      <stop offset="1" stop-color="#15060f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb6d5" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#b23a72" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#b23a72" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="713" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1337.8" cy="301.4" rx="1383.7" ry="1245.3" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="3.4" width="54.8" height="868.0" fill="#ffb6d5" opacity="0.22"/><rect x="160.0" y="23.0" width="52.4" height="915.9" fill="#b23a72" opacity="0.25"/><rect x="320.0" y="31.4" width="101.4" height="935.9" fill="#b23a72" opacity="0.15"/><rect x="480.0" y="89.8" width="50.6" height="842.0" fill="#ffb6d5" opacity="0.28"/><rect x="640.0" y="33.7" width="71.1" height="971.4" fill="#b23a72" opacity="0.31"/><rect x="800.0" y="117.6" width="87.8" height="722.4" fill="#b23a72" opacity="0.30"/><rect x="960.0" y="127.1" width="86.5" height="848.0" fill="#ffb6d5" opacity="0.29"/><rect x="1120.0" y="145.8" width="43.8" height="878.0" fill="#b23a72" opacity="0.29"/><rect x="1280.0" y="47.1" width="62.1" height="746.5" fill="#b23a72" opacity="0.13"/><rect x="1440.0" y="104.6" width="95.6" height="856.4" fill="#ffb6d5" opacity="0.23"/><rect x="1600.0" y="124.9" width="77.4" height="900.0" fill="#b23a72" opacity="0.10"/><rect x="1760.0" y="94.2" width="96.7" height="751.1" fill="#b23a72" opacity="0.30"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">TITANIC</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ffb6d5" opacity="0.9">1997  ·  ROMANCE</text></svg>

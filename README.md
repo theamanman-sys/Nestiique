@@ -18,6 +18,26 @@ There is nothing to compile.
 
 ---
 
+## The streaming server
+
+A separate application lives in [`streaming/`](streaming/) — **CINEXA**, a
+cinematic streaming platform built with Next.js 16, TypeScript and Tailwind CSS
+v4. It is not part of the café site and does not touch its files.
+
+```bash
+cd streaming
+npm install
+npm run dev      # http://localhost:3000
+```
+
+Sign in with `demo@cinexa.stream` / `cinexa` (bootstrap admin), press **Sign in as Guest**, or
+register an account.
+
+It has its own documentation: [`streaming/README.md`](streaming/README.md) and
+[`streaming/docs/SERVER.md`](streaming/docs/SERVER.md).
+
+---
+
 ## Pages
 
 | File | Page | Theme |

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Planet Earth II">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2d3018"/>
+      <stop offset="0.55" stop-color="#0b0b07"/>
+      <stop offset="1" stop-color="#0b0b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e2ecab" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d8434" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d8434" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="819" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1242.2" cy="221.0" rx="1436.3" ry="1292.7" fill="url(#glow)" opacity="0.75"/><g><circle cx="1132.9" cy="423.5" r="249.6" fill="url(#glow)"/><ellipse cx="1132.9" cy="423.5" rx="384.0" ry="100.0" fill="none" stroke="#e2ecab" stroke-width="1.6" opacity="0.39" transform="rotate(12.1 1132.9 423.5)"/><ellipse cx="1132.9" cy="423.5" rx="633.6" ry="225.1" fill="none" stroke="#e2ecab" stroke-width="1.6" opacity="0.22" transform="rotate(4.2 1132.9 423.5)"/><ellipse cx="1132.9" cy="423.5" rx="883.2" ry="216.1" fill="none" stroke="#e2ecab" stroke-width="1.6" opacity="0.44" transform="rotate(6.0 1132.9 423.5)"/><circle cx="1379.9" cy="253.2" r="1.6" fill="#e2ecab" opacity="0.47"/><circle cx="1509.7" cy="202.2" r="2.5" fill="#e2ecab" opacity="0.47"/><circle cx="587.8" cy="416.4" r="2.3" fill="#e2ecab" opacity="0.60"/><circle cx="1536.7" cy="563.0" r="3.3" fill="#e2ecab" opacity="0.73"/><circle cx="876.6" cy="559.7" r="4.2" fill="#e2ecab" opacity="0.73"/><circle cx="1548.9" cy="468.2" r="4.0" fill="#e2ecab" opacity="0.39"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">PLANET EARTH II</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#e2ecab" opacity="0.9">2016  ·  DOCUMENTARY</text></svg>

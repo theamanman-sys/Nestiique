@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Grave of the Fireflies">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d1a7a"/>
+      <stop offset="0.55" stop-color="#12062a"/>
+      <stop offset="1" stop-color="#12062a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0c8ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8b4ae0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b4ae0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="606" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="112.4" cy="241.6" rx="400.4" ry="360.3" fill="url(#glow)" opacity="0.75"/><g><circle cx="398.4" cy="150.0" r="35.0" fill="url(#glow)"/><path d="M0,750 L0,435.0 L79.3,272.8 L162.6,435.0 L275.9,287.3 L359.2,435.0 L411.9,209.0 L495.2,435.0 L500,750 Z" fill="#3d1a7a" opacity="0.96"/><path d="M0,750 L0,540.0 L70.6,445.4 L133.1,540.0 L183.9,281.4 L246.4,540.0 L297.6,256.3 L360.1,540.0 L439.5,401.0 L502.0,540.0 L500,750 Z" fill="#12062a" opacity="0.88"/><path d="M0,750 L0,645.0 L66.2,537.8 L149.6,645.0 L248.9,415.8 L332.2,645.0 L409.3,516.7 L492.6,645.0 L500,750 Z" fill="#12062a" opacity="0.80"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">GRAVE OF</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">THE</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">FIREFLIES</text></g><text x="44" y="476.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#f0c8ff" opacity="0.92">1988  ·  ANIMATION</text><rect x="44" y="456.5" width="58" height="3" fill="#f0c8ff" opacity="0.9"/></svg>

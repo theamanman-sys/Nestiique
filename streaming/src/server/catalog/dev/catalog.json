@@ -1,0 +1,2428 @@
+{
+  "version": 1,
+  "note": "Bundled sample catalog. Used when no metadata provider is configured. Not an authoritative catalog: it carries no ratings, popularity scores or review counts, and real titles carry no invented episodes. The two titles prefixed CINEXA Demo are authored demo productions for this deployment.",
+  "titles": [
+    {
+      "slug": "big-buck-bunny",
+      "kind": "movie",
+      "title": "Big Buck Bunny",
+      "year": 2008,
+      "releaseDate": "2008-05-20",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "A gentle giant rabbit is pushed to his limit by three woodland bullies in the Blender Foundation open movie."
+    },
+    {
+      "slug": "sintel",
+      "kind": "movie",
+      "title": "Sintel",
+      "year": 2010,
+      "releaseDate": "2010-09-27",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "overview": "A lone warrior crosses a hostile world in search of the dragon she once raised."
+    },
+    {
+      "slug": "test-pattern",
+      "kind": "movie",
+      "title": "Cinexa Test Pattern",
+      "year": 2024,
+      "releaseDate": "2024-01-01",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Documentary"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "overview": "Apple multi-bitrate test pattern, bundled so playback, quality switching and buffering can be verified without licensed content."
+    },
+    {
+      "slug": "the-matrix",
+      "kind": "movie",
+      "title": "The Matrix",
+      "year": 1999,
+      "releaseDate": "1999-03-30",
+      "runtimeMinutes": 136,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "categories": [],
+      "overview": "A hacker discovers the world he lives in is a simulation, and joins a rebellion against its makers."
+    },
+    {
+      "slug": "inception",
+      "kind": "movie",
+      "title": "Inception",
+      "year": 2010,
+      "releaseDate": "2010-07-15",
+      "runtimeMinutes": 148,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A thief who steals secrets from dreams is offered a way home if he can plant an idea instead."
+    },
+    {
+      "slug": "interstellar",
+      "kind": "movie",
+      "title": "Interstellar",
+      "year": 2014,
+      "releaseDate": "2014-11-05",
+      "runtimeMinutes": 169,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "With Earth dying, a former pilot leads an expedition through a wormhole to find humanity a new home."
+    },
+    {
+      "slug": "blade-runner-2049",
+      "kind": "movie",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "releaseDate": "2017-10-04",
+      "runtimeMinutes": 164,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A replicant blade runner uncovers a secret capable of ending the fragile peace between humans and machines."
+    },
+    {
+      "slug": "arrival",
+      "kind": "movie",
+      "title": "Arrival",
+      "year": 2016,
+      "releaseDate": "2016-11-11",
+      "runtimeMinutes": 116,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A linguist is recruited to communicate with newly arrived alien visitors and begins to perceive time differently."
+    },
+    {
+      "slug": "dune",
+      "kind": "movie",
+      "title": "Dune",
+      "year": 2021,
+      "releaseDate": "2021-10-15",
+      "runtimeMinutes": 155,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "categories": [],
+      "overview": "A noble family is drawn into the struggle for control of the desert planet Arrakis and its spice."
+    },
+    {
+      "slug": "dune-part-two",
+      "kind": "movie",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "releaseDate": "2024-02-27",
+      "runtimeMinutes": 167,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "Paul Atreides joins the Fremen and walks the desert toward a revenge that will cost everything."
+    },
+    {
+      "slug": "2001-a-space-odyssey",
+      "kind": "movie",
+      "title": "2001: A Space Odyssey",
+      "year": 1968,
+      "releaseDate": "1968-04-02",
+      "runtimeMinutes": 149,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "From a prehistoric dawn to the edge of Jupiter, humanity follows a signal left behind by something intelligent."
+    },
+    {
+      "slug": "blade-runner",
+      "kind": "movie",
+      "title": "Blade Runner",
+      "year": 1982,
+      "releaseDate": "1982-06-25",
+      "runtimeMinutes": 117,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A burned-out detective hunts four synthetic humans in a rain-soaked future Los Angeles."
+    },
+    {
+      "slug": "minority-report",
+      "kind": "movie",
+      "title": "Minority Report",
+      "year": 2002,
+      "releaseDate": "2002-06-21",
+      "runtimeMinutes": 129,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Crime"
+      ],
+      "categories": [],
+      "overview": "A pre-crime officer is accused of a future murder and runs from the system that trained him."
+    },
+    {
+      "slug": "the-prestige",
+      "kind": "movie",
+      "title": "The Prestige",
+      "year": 2006,
+      "releaseDate": "2006-10-19",
+      "runtimeMinutes": 130,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "Two rival magicians destroy each other in a competition over a single impossible trick."
+    },
+    {
+      "slug": "gravity",
+      "kind": "movie",
+      "title": "Gravity",
+      "year": 2013,
+      "releaseDate": "2013-10-03",
+      "runtimeMinutes": 91,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "Two astronauts are left adrift after debris destroys their shuttle."
+    },
+    {
+      "slug": "mad-max-fury-road",
+      "kind": "movie",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "releaseDate": "2015-05-13",
+      "runtimeMinutes": 120,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "categories": [],
+      "overview": "In a scorched wasteland, a drifter and a renegade war captain flee a tyrant across the desert."
+    },
+    {
+      "slug": "john-wick",
+      "kind": "movie",
+      "title": "John Wick",
+      "year": 2014,
+      "releaseDate": "2014-10-24",
+      "runtimeMinutes": 101,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "categories": [],
+      "overview": "A retired hitman returns to the criminal underworld he tried to leave behind."
+    },
+    {
+      "slug": "mission-impossible-fallout",
+      "kind": "movie",
+      "title": "Mission: Impossible Fallout",
+      "year": 2018,
+      "releaseDate": "2018-07-25",
+      "runtimeMinutes": 147,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "An agent has 48 hours to stop a global conspiracy after a mission goes catastrophically wrong."
+    },
+    {
+      "slug": "die-hard",
+      "kind": "movie",
+      "title": "Die Hard",
+      "year": 1988,
+      "releaseDate": "1988-07-15",
+      "runtimeMinutes": 114,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "An off-duty officer takes on a gang of terrorists holding a Los Angeles tower hostage."
+    },
+    {
+      "slug": "top-gun-maverick",
+      "kind": "movie",
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "releaseDate": "2022-05-24",
+      "runtimeMinutes": 130,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "After thirty years, a test pilot is called back to train a detachment for a near-impossible mission."
+    },
+    {
+      "slug": "the-batman",
+      "kind": "movie",
+      "title": "The Batman",
+      "year": 2022,
+      "releaseDate": "2022-03-01",
+      "runtimeMinutes": 176,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "In his second year of crime-fighting, Batman follows a serial killer riddles into city corruption."
+    },
+    {
+      "slug": "raiders-of-the-lost-ark",
+      "kind": "movie",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981,
+      "releaseDate": "1981-06-12",
+      "runtimeMinutes": 115,
+      "language": "en",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "categories": [],
+      "overview": "An archaeologist races the Nazis to find the Ark of the Covenant."
+    },
+    {
+      "slug": "gladiator",
+      "kind": "movie",
+      "title": "Gladiator",
+      "year": 2000,
+      "releaseDate": "2000-05-04",
+      "runtimeMinutes": 155,
+      "language": "en",
+      "genres": [
+        "Action",
+        "Drama",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "A betrayed Roman general is sold into slavery and fights his way back to the emperor."
+    },
+    {
+      "slug": "spirited-away",
+      "kind": "movie",
+      "title": "Spirited Away",
+      "year": 2001,
+      "releaseDate": "2001-07-20",
+      "runtimeMinutes": 125,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "categories": [
+        "anime",
+        "animation",
+        "kids"
+      ],
+      "overview": "A sullen ten-year-old wanders into a spirit world and must work in a bathhouse to free her parents."
+    },
+    {
+      "slug": "my-neighbour-totoro",
+      "kind": "movie",
+      "title": "My Neighbour Totoro",
+      "year": 1988,
+      "releaseDate": "1988-04-16",
+      "runtimeMinutes": 86,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "categories": [
+        "anime",
+        "animation",
+        "kids"
+      ],
+      "overview": "Two sisters move to the countryside and befriend the gentlest creatures in the forest."
+    },
+    {
+      "slug": "princess-mononoke",
+      "kind": "movie",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "releaseDate": "1997-07-19",
+      "runtimeMinutes": 134,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A cursed prince walks into a war between an iron-working settlement and the gods of the forest."
+    },
+    {
+      "slug": "your-name",
+      "kind": "movie",
+      "title": "Your Name",
+      "year": 2016,
+      "releaseDate": "2016-08-26",
+      "runtimeMinutes": 106,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Fantasy"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "Two teenagers who have never met begin swapping bodies across distance and time."
+    },
+    {
+      "slug": "akira",
+      "kind": "movie",
+      "title": "Akira",
+      "year": 1988,
+      "releaseDate": "1988-07-16",
+      "runtimeMinutes": 124,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Action"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A biker gang member with psychic powers races a military programme trying to contain him."
+    },
+    {
+      "slug": "grave-of-the-fireflies",
+      "kind": "movie",
+      "title": "Grave of the Fireflies",
+      "year": 1988,
+      "releaseDate": "1988-04-16",
+      "runtimeMinutes": 89,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Drama",
+        "War"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A teenage boy and his young sister try to survive the final months of the war in Japan."
+    },
+    {
+      "slug": "the-boy-and-the-heron",
+      "kind": "movie",
+      "title": "The Boy and the Heron",
+      "year": 2023,
+      "releaseDate": "2023-12-08",
+      "runtimeMinutes": 124,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A grieving boy enters a world of gods and spirits in search of his dead mother."
+    },
+    {
+      "slug": "into-the-spider-verse",
+      "kind": "movie",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "releaseDate": "2018-12-06",
+      "runtimeMinutes": 117,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "A Brooklyn teenager meets Spider-People from other dimensions and has to become the hero his city needs."
+    },
+    {
+      "slug": "toy-story",
+      "kind": "movie",
+      "title": "Toy Story",
+      "year": 1995,
+      "releaseDate": "1995-11-22",
+      "runtimeMinutes": 81,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "Toys come alive when their owner leaves, and a cowboy doll faces losing his place."
+    },
+    {
+      "slug": "the-lion-king",
+      "kind": "movie",
+      "title": "The Lion King",
+      "year": 1994,
+      "releaseDate": "1994-06-24",
+      "runtimeMinutes": 88,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Family",
+        "Drama"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "A lion cub flees his home after his father death and must return to claim it."
+    },
+    {
+      "slug": "finding-nemo",
+      "kind": "movie",
+      "title": "Finding Nemo",
+      "year": 2003,
+      "releaseDate": "2003-05-30",
+      "runtimeMinutes": 103,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "A clownfish searches the whole ocean for his son, who is captured by a marine fisherman."
+    },
+    {
+      "slug": "wall-e",
+      "kind": "movie",
+      "title": "WALL-E",
+      "year": 2008,
+      "releaseDate": "2008-06-27",
+      "runtimeMinutes": 98,
+      "language": "en",
+      "genres": [
+        "Animation",
+        "Family",
+        "Science Fiction"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "A lonely waste-compacting robot on an abandoned Earth leaves his planet to follow his curiosity."
+    },
+    {
+      "slug": "coco",
+      "kind": "movie",
+      "title": "Coco",
+      "year": 2017,
+      "releaseDate": "2017-11-22",
+      "runtimeMinutes": 105,
+      "language": "es",
+      "genres": [
+        "Animation",
+        "Family",
+        "Music"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "overview": "A boy from a music-obsessed family is pulled into the Land of the Dead on Dia de Muertos."
+    },
+    {
+      "slug": "paddington-2",
+      "kind": "movie",
+      "title": "Paddington 2",
+      "year": 2017,
+      "releaseDate": "2017-11-10",
+      "runtimeMinutes": 108,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "overview": "A polite bear from Peru tries to save a curious antiquarian from a shady plot."
+    },
+    {
+      "slug": "seven-samurai",
+      "kind": "movie",
+      "title": "Seven Samurai",
+      "year": 1954,
+      "releaseDate": "1954-04-26",
+      "runtimeMinutes": 207,
+      "language": "ja",
+      "genres": [
+        "Action",
+        "Drama",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "A village hires seven masterless swordsmen to defend it from bandits."
+    },
+    {
+      "slug": "the-godfather",
+      "kind": "movie",
+      "title": "The Godfather",
+      "year": 1972,
+      "releaseDate": "1972-03-14",
+      "runtimeMinutes": 175,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "The youngest son of a New York crime dynasty is drawn into the family business he wanted to avoid."
+    },
+    {
+      "slug": "pulp-fiction",
+      "kind": "movie",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "releaseDate": "1994-10-14",
+      "runtimeMinutes": 154,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "Two hitmen, a boxer and a gangster wife collide across a set of interlocking Los Angeles stories."
+    },
+    {
+      "slug": "goodfellas",
+      "kind": "movie",
+      "title": "Goodfellas",
+      "year": 1990,
+      "releaseDate": "1990-09-19",
+      "runtimeMinutes": 145,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A Brooklyn kid works his way into the mob and spends thirty years paying for it."
+    },
+    {
+      "slug": "se7en",
+      "kind": "movie",
+      "title": "Se7en",
+      "year": 1995,
+      "releaseDate": "1995-09-22",
+      "runtimeMinutes": 127,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "Two detectives hunt a murderer who stages his killings around the seven deadly sins."
+    },
+    {
+      "slug": "the-silence-of-the-lambs",
+      "kind": "movie",
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "releaseDate": "1991-02-14",
+      "runtimeMinutes": 118,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Horror"
+      ],
+      "categories": [],
+      "overview": "A trainee FBI agent bargains with an imprisoned psychiatrist to catch a serial killer."
+    },
+    {
+      "slug": "heat",
+      "kind": "movie",
+      "title": "Heat",
+      "year": 1995,
+      "releaseDate": "1995-12-15",
+      "runtimeMinutes": 170,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A career thief and the detective chasing him circle each other through one endless night."
+    },
+    {
+      "slug": "zodiac",
+      "kind": "movie",
+      "title": "Zodiac",
+      "year": 2007,
+      "releaseDate": "2007-03-02",
+      "runtimeMinutes": 157,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A newspaper cartoonist becomes obsessed with a serial killer who taunts the San Francisco Bay Area."
+    },
+    {
+      "slug": "sicario",
+      "kind": "movie",
+      "title": "Sicario",
+      "year": 2015,
+      "releaseDate": "2015-09-25",
+      "runtimeMinutes": 121,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Action",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "An FBI agent is recruited into a shadowy task force along the US-Mexican border.",
+      "adult": true
+    },
+    {
+      "slug": "prisoners",
+      "kind": "movie",
+      "title": "Prisoners",
+      "year": 2013,
+      "releaseDate": "2013-09-20",
+      "runtimeMinutes": 153,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "When his daughter goes missing, a father takes matters into his own hands."
+    },
+    {
+      "slug": "oldboy",
+      "kind": "movie",
+      "title": "Oldboy",
+      "year": 2003,
+      "releaseDate": "2003-11-25",
+      "runtimeMinutes": 120,
+      "language": "ko",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A man imprisoned for fifteen years without explanation is released and given five days to find out why.",
+      "adult": true
+    },
+    {
+      "slug": "parasite",
+      "kind": "movie",
+      "title": "Parasite",
+      "year": 2019,
+      "releaseDate": "2019-05-30",
+      "runtimeMinutes": 132,
+      "language": "ko",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Comedy"
+      ],
+      "categories": [],
+      "overview": "A poor family schemes its way into the household of the very wealthy Parks."
+    },
+    {
+      "slug": "get-out",
+      "kind": "movie",
+      "title": "Get Out",
+      "year": 2017,
+      "releaseDate": "2017-02-24",
+      "runtimeMinutes": 104,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A young photographer visits his girlfriend family estate and uncovers something wrong."
+    },
+    {
+      "slug": "hereditary",
+      "kind": "movie",
+      "title": "Hereditary",
+      "year": 2018,
+      "releaseDate": "2018-06-08",
+      "runtimeMinutes": 127,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A grief-stricken mother discovers a family curse while assembling her daughter history project."
+    },
+    {
+      "slug": "the-conjuring",
+      "kind": "movie",
+      "title": "The Conjuring",
+      "year": 2013,
+      "releaseDate": "2013-06-22",
+      "runtimeMinutes": 112,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A family of five moves into a house with a history of violent hauntings."
+    },
+    {
+      "slug": "psycho",
+      "kind": "movie",
+      "title": "Psycho",
+      "year": 1960,
+      "releaseDate": "1960-06-16",
+      "runtimeMinutes": 109,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A secretary on the run with stolen money checks into a quiet motel run by a young man and his mother."
+    },
+    {
+      "slug": "alien",
+      "kind": "movie",
+      "title": "Alien",
+      "year": 1979,
+      "releaseDate": "1979-05-25",
+      "runtimeMinutes": 117,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "categories": [],
+      "overview": "The crew of a commercial towing ship answers a distress signal and brings something aboard."
+    },
+    {
+      "slug": "the-witch",
+      "kind": "movie",
+      "title": "The Witch",
+      "year": 2015,
+      "releaseDate": "2015-02-13",
+      "runtimeMinutes": 92,
+      "language": "en",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A family exiled to a New England farm believes their youngest child is bewitched.",
+      "adult": true
+    },
+    {
+      "slug": "memento",
+      "kind": "movie",
+      "title": "Memento",
+      "year": 2000,
+      "releaseDate": "2000-11-05",
+      "runtimeMinutes": 113,
+      "language": "en",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A man with no short-term memory hunts his wife killer using tattoos and photographs."
+    },
+    {
+      "slug": "shutter-island",
+      "kind": "movie",
+      "title": "Shutter Island",
+      "year": 2010,
+      "releaseDate": "2010-02-19",
+      "runtimeMinutes": 138,
+      "language": "en",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A U.S. Marshal investigates the disappearance of a patient from a hospital for the criminally insane."
+    },
+    {
+      "slug": "gone-girl",
+      "kind": "movie",
+      "title": "Gone Girl",
+      "year": 2014,
+      "releaseDate": "2014-10-03",
+      "runtimeMinutes": 145,
+      "language": "en",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A husband's account of his missing wife collides with her own, very different, story."
+    },
+    {
+      "slug": "knives-out",
+      "kind": "movie",
+      "title": "Knives Out",
+      "year": 2019,
+      "releaseDate": "2019-11-27",
+      "runtimeMinutes": 130,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A novelist dies the night after his birthday party and a private detective untangles the family."
+    },
+    {
+      "slug": "la-la-land",
+      "kind": "movie",
+      "title": "La La Land",
+      "year": 2016,
+      "releaseDate": "2016-12-09",
+      "runtimeMinutes": 128,
+      "language": "en",
+      "genres": [
+        "Romance",
+        "Music",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A jazz pianist and an aspiring actress fall in love in Los Angeles while their ambitions pull them apart."
+    },
+    {
+      "slug": "titanic",
+      "kind": "movie",
+      "title": "Titanic",
+      "year": 1997,
+      "releaseDate": "1997-12-19",
+      "runtimeMinutes": 194,
+      "language": "en",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A first-class passenger and a penniless artist fall in love aboard the maiden voyage of the Titanic."
+    },
+    {
+      "slug": "before-sunrise",
+      "kind": "movie",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "releaseDate": "1995-06-02",
+      "runtimeMinutes": 101,
+      "language": "en",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "Two strangers meet on a train to Vienna and spend one night talking about everything."
+    },
+    {
+      "slug": "portrait-of-a-lady-on-fire",
+      "kind": "movie",
+      "title": "Portrait of a Lady on Fire",
+      "year": 2019,
+      "releaseDate": "2019-09-18",
+      "runtimeMinutes": 122,
+      "language": "fr",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A painter is commissioned to secretly create a wedding portrait of a woman who refuses to sit."
+    },
+    {
+      "slug": "amelie",
+      "kind": "movie",
+      "title": "Amelie",
+      "year": 2001,
+      "releaseDate": "2001-04-25",
+      "runtimeMinutes": 122,
+      "language": "fr",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "categories": [],
+      "overview": "A shy Montmartre waitress starts secretly orchestrating small moments of happiness for the people around her."
+    },
+    {
+      "slug": "call-me-by-your-name",
+      "kind": "movie",
+      "title": "Call Me by Your Name",
+      "year": 2017,
+      "releaseDate": "2017-11-24",
+      "runtimeMinutes": 132,
+      "language": "en",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A summer in the Italian countryside changes two lives over one sunlit holiday."
+    },
+    {
+      "slug": "in-the-mood-for-love",
+      "kind": "movie",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "releaseDate": "2000-09-08",
+      "runtimeMinutes": 98,
+      "language": "zh",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "Two neighbours in 1962 Hong Kong realise their spouses are having an affair, and begin a restrained courtship of their own."
+    },
+    {
+      "slug": "everything-everywhere",
+      "kind": "movie",
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "releaseDate": "2022-03-25",
+      "runtimeMinutes": 139,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Action"
+      ],
+      "categories": [],
+      "overview": "A laundromat owner auditing taxes discovers she must connect with parallel versions of herself to save the universe."
+    },
+    {
+      "slug": "the-grand-budapest-hotel",
+      "kind": "movie",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "releaseDate": "2014-03-07",
+      "runtimeMinutes": 100,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A legendary concierge and his lobby boy are framed for murder amid the collapse of an empire."
+    },
+    {
+      "slug": "1917",
+      "kind": "movie",
+      "title": "1917",
+      "year": 2019,
+      "releaseDate": "2019-12-25",
+      "runtimeMinutes": 119,
+      "language": "en",
+      "genres": [
+        "War",
+        "Drama",
+        "Action"
+      ],
+      "categories": [],
+      "overview": "Two young soldiers are sent across no man land to deliver a message that could stop 1,600 men walking into a trap."
+    },
+    {
+      "slug": "saving-private-ryan",
+      "kind": "movie",
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "releaseDate": "1998-07-24",
+      "runtimeMinutes": 169,
+      "language": "en",
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "After Normandy, a squad crosses France behind enemy lines to find a missing paratrooper."
+    },
+    {
+      "slug": "all-quiet-on-the-western-front",
+      "kind": "movie",
+      "title": "All Quiet on the Western Front",
+      "year": 2022,
+      "releaseDate": "2022-10-28",
+      "runtimeMinutes": 148,
+      "language": "de",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A German schoolboy volunteers for the First World War and is broken by it.",
+      "adult": true
+    },
+    {
+      "slug": "schindlers-list",
+      "kind": "movie",
+      "title": "Schindler List",
+      "year": 1993,
+      "releaseDate": "1993-12-15",
+      "runtimeMinutes": 195,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A German industrialist spends his fortune and his nerve saving more than a thousand Jewish refugees."
+    },
+    {
+      "slug": "the-kings-speech",
+      "kind": "movie",
+      "title": "The Kings Speech",
+      "year": 2010,
+      "releaseDate": "2010-12-24",
+      "runtimeMinutes": 118,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "categories": [],
+      "overview": "A stammering prince is helped by a speech therapist before leading his country through a war."
+    },
+    {
+      "slug": "the-imitation-game",
+      "kind": "movie",
+      "title": "The Imitation Game",
+      "year": 2014,
+      "releaseDate": "2014-12-05",
+      "runtimeMinutes": 116,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A mathematician and his team break the Enigma cipher, with help from a clerk at Bletchley Park."
+    },
+    {
+      "slug": "oppenheimer",
+      "kind": "movie",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "releaseDate": "2023-07-21",
+      "runtimeMinutes": 180,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "The physicist who led the Manhattan Project is celebrated, questioned and finally ruined by the era he created."
+    },
+    {
+      "slug": "green-book",
+      "kind": "movie",
+      "title": "Green Book",
+      "year": 2018,
+      "releaseDate": "2018-11-16",
+      "runtimeMinutes": 130,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "categories": [],
+      "overview": "A rough-hewn bouncer drives an elegant pianist through the segregated American South in 1962."
+    },
+    {
+      "slug": "little-women",
+      "kind": "movie",
+      "title": "Little Women",
+      "year": 2019,
+      "releaseDate": "2019-12-25",
+      "runtimeMinutes": 135,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "Four sisters come of age across the Civil War and the decades that follow."
+    },
+    {
+      "slug": "marriage-story",
+      "kind": "movie",
+      "title": "Marriage Story",
+      "year": 2019,
+      "releaseDate": "2019-11-27",
+      "runtimeMinutes": 137,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A New York theatre director and an actress try to divorce without tearing their family apart."
+    },
+    {
+      "slug": "trainspotting",
+      "kind": "movie",
+      "title": "Trainspotting",
+      "year": 1996,
+      "releaseDate": "1996-02-23",
+      "runtimeMinutes": 94,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "categories": [],
+      "overview": "A group of friends in Edinburgh sinks into heroin, crime and recovery."
+    },
+    {
+      "slug": "whiplash",
+      "kind": "movie",
+      "title": "Whiplash",
+      "year": 2014,
+      "releaseDate": "2014-10-10",
+      "runtimeMinutes": 106,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "categories": [],
+      "overview": "A young jazz drummer is pushed towards perfection, and ruin, by a conductor who believes cruelty is pedagogy."
+    },
+    {
+      "slug": "rocky",
+      "kind": "movie",
+      "title": "Rocky",
+      "year": 1976,
+      "releaseDate": "1976-11-21",
+      "runtimeMinutes": 120,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "A small-time Philadelphia boxer gets one impossible shot at the heavyweight title."
+    },
+    {
+      "slug": "raging-bull",
+      "kind": "movie",
+      "title": "Raging Bull",
+      "year": 1980,
+      "releaseDate": "1980-11-07",
+      "runtimeMinutes": 129,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "A middleweight boxer talent destroys him as surely as his jealousy does."
+    },
+    {
+      "slug": "ford-v-ferrari",
+      "kind": "movie",
+      "title": "Ford v Ferrari",
+      "year": 2019,
+      "releaseDate": "2019-11-15",
+      "runtimeMinutes": 152,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "A car designer and a hot-headed driver try to beat Ferrari at Le Mans in 1966."
+    },
+    {
+      "slug": "a-beautiful-mind",
+      "kind": "movie",
+      "title": "A Beautiful Mind",
+      "year": 2001,
+      "releaseDate": "2001-03-23",
+      "runtimeMinutes": 135,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A brilliant mathematician career is undone and rebuilt around his struggle with schizophrenia."
+    },
+    {
+      "slug": "the-social-network",
+      "kind": "movie",
+      "title": "The Social Network",
+      "year": 2010,
+      "releaseDate": "2010-09-24",
+      "runtimeMinutes": 120,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "categories": [],
+      "overview": "The founding of Facebook told through lawsuits, friendships betrayed and code."
+    },
+    {
+      "slug": "cinema-paradiso",
+      "kind": "movie",
+      "title": "Cinema Paradiso",
+      "year": 1988,
+      "releaseDate": "1988-11-17",
+      "runtimeMinutes": 155,
+      "language": "it",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A famous director remembers the village projectionist who taught him to love film."
+    },
+    {
+      "slug": "a-taxi-driver",
+      "kind": "movie",
+      "title": "A Taxi Driver",
+      "year": 2017,
+      "releaseDate": "2017-05-19",
+      "runtimeMinutes": 114,
+      "language": "ko",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "categories": [],
+      "overview": "A taxi driver offers a journalist a lift to Gwangju as the uprising begins."
+    },
+    {
+      "slug": "lawrence-of-arabia",
+      "kind": "movie",
+      "title": "Lawrence of Arabia",
+      "year": 1962,
+      "releaseDate": "1962-11-10",
+      "runtimeMinutes": 228,
+      "language": "en",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "History",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A British officer's life in the Arabian desert turns the Arab Revolt on its axis."
+    },
+    {
+      "slug": "barry-lyndon",
+      "kind": "movie",
+      "title": "Barry Lyndon",
+      "year": 1975,
+      "releaseDate": "1975-11-26",
+      "runtimeMinutes": 185,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "categories": [],
+      "overview": "An Irish opportunist climbs into the orbit of an 18th-century Prussian prince and out again."
+    },
+    {
+      "slug": "jojo-rabbit",
+      "kind": "movie",
+      "title": "Jojo Rabbit",
+      "year": 2019,
+      "releaseDate": "2019-10-18",
+      "runtimeMinutes": 108,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A Hitler Youth leader and his imaginary friend search the Reich for a Jewish girl.",
+      "adult": true
+    },
+    {
+      "slug": "pans-labyrinth",
+      "kind": "movie",
+      "title": "Pans Labyrinth",
+      "year": 2006,
+      "releaseDate": "2006-10-11",
+      "runtimeMinutes": 118,
+      "language": "es",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "War"
+      ],
+      "categories": [],
+      "overview": "In 1944 Spain a girl slips into an underground fantasy world while a brutal officer hunts her."
+    },
+    {
+      "slug": "casablanca",
+      "kind": "movie",
+      "title": "Casablanca",
+      "year": 1942,
+      "releaseDate": "1942-11-26",
+      "runtimeMinutes": 102,
+      "language": "en",
+      "genres": [
+        "Romance",
+        "Drama",
+        "War"
+      ],
+      "categories": [],
+      "overview": "A cynical American club owner in wartime Morocco must choose between the woman he loves and the cause."
+    },
+    {
+      "slug": "fellowship-of-the-ring",
+      "kind": "movie",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "releaseDate": "2001-12-19",
+      "runtimeMinutes": 178,
+      "language": "en",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "A hobbit inherits a ring of terrible power and sets out to destroy it."
+    },
+    {
+      "slug": "the-two-towers",
+      "kind": "movie",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "releaseDate": "2002-12-18",
+      "runtimeMinutes": 179,
+      "language": "en",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Action"
+      ],
+      "categories": [],
+      "overview": "As the Fellowship breaks, the race to destroy the One Ring continues across three fronts."
+    },
+    {
+      "slug": "harry-potter-1",
+      "kind": "movie",
+      "title": "Harry Potter and the Sorcerers Stone",
+      "year": 2001,
+      "releaseDate": "2001-11-16",
+      "runtimeMinutes": 152,
+      "language": "en",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "overview": "A boy discovers he is a wizard and begins his first year at Hogwarts."
+    },
+    {
+      "slug": "the-shape-of-water",
+      "kind": "movie",
+      "title": "The Shape of Water",
+      "year": 2017,
+      "releaseDate": "2017-12-22",
+      "runtimeMinutes": 123,
+      "language": "en",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A mute cleaning woman forms a bond with an amphibious creature held in a Cold War laboratory."
+    },
+    {
+      "slug": "amadeus",
+      "kind": "movie",
+      "title": "Amadeus",
+      "year": 1984,
+      "releaseDate": "1984-11-02",
+      "runtimeMinutes": 158,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "Music"
+      ],
+      "categories": [],
+      "overview": "Salieri, mediocre by his own account, narrates how an obscure nobody out-composed him."
+    },
+    {
+      "slug": "a-star-is-born",
+      "kind": "movie",
+      "title": "A Star Is Born",
+      "year": 2018,
+      "releaseDate": "2018-10-03",
+      "runtimeMinutes": 136,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A struggling musician discovers and mentors a singer whose fame threatens their relationship."
+    },
+    {
+      "slug": "the-truman-show",
+      "kind": "movie",
+      "title": "The Truman Show",
+      "year": 1998,
+      "releaseDate": "1998-06-05",
+      "runtimeMinutes": 103,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Science Fiction"
+      ],
+      "categories": [],
+      "overview": "A man discovers his entire hometown exists inside a television set."
+    },
+    {
+      "slug": "groundhog-day",
+      "kind": "movie",
+      "title": "Groundhog Day",
+      "year": 1993,
+      "releaseDate": "1993-02-12",
+      "runtimeMinutes": 101,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Fantasy"
+      ],
+      "categories": [],
+      "overview": "A weatherman is stuck reliving the same day until he changes how he lives it."
+    },
+    {
+      "slug": "monty-python-holy-grail",
+      "kind": "movie",
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "releaseDate": "1975-04-09",
+      "runtimeMinutes": 91,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "Medieval knights and their very stupid quest for the Holy Grail."
+    },
+    {
+      "slug": "free-solo",
+      "kind": "movie",
+      "title": "Free Solo",
+      "year": 2018,
+      "releaseDate": "2018-03-02",
+      "runtimeMinutes": 93,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "A climber ascends a three-thousand-foot granite wall without a rope."
+    },
+    {
+      "slug": "icarus",
+      "kind": "movie",
+      "title": "Icarus",
+      "year": 2017,
+      "releaseDate": "2017-08-04",
+      "runtimeMinutes": 121,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "An amateur cyclist doping experiment is swallowed by the machinery of international sport."
+    },
+    {
+      "slug": "amy",
+      "kind": "movie",
+      "title": "Amy",
+      "year": 2015,
+      "releaseDate": "2015-06-19",
+      "runtimeMinutes": 128,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "categories": [],
+      "overview": "The life of singer-songwriter Amy Winehouse, told largely in her own voice."
+    },
+    {
+      "slug": "man-on-wire",
+      "kind": "movie",
+      "title": "Man on Wire",
+      "year": 2008,
+      "releaseDate": "2008-08-01",
+      "runtimeMinutes": 94,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "categories": [],
+      "overview": "Philippe Petit walks a wire between the Twin Towers in 1974, and the film replays the planning."
+    },
+    {
+      "slug": "searching-for-sugar-man",
+      "kind": "movie",
+      "title": "Searching for Sugar Man",
+      "year": 2012,
+      "releaseDate": "2012-01-20",
+      "runtimeMinutes": 86,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "categories": [],
+      "overview": "Two South African fans trace the disappearance of a Detroit folk musician who was huge without ever knowing it."
+    },
+    {
+      "slug": "wont-you-be-my-neighbour",
+      "kind": "movie",
+      "title": "Won’t You Be My Neighbor?",
+      "year": 2018,
+      "releaseDate": "2018-12-14",
+      "runtimeMinutes": 94,
+      "language": "en",
+      "genres": [
+        "Documentary"
+      ],
+      "categories": [],
+      "overview": "Fred Rogers builds an argument, thirty minutes at a time, for how children should be treated."
+    },
+    {
+      "slug": "breaking-bad",
+      "kind": "series",
+      "title": "Breaking Bad",
+      "year": 2008,
+      "releaseDate": "2008-01-20",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A chemistry teacher with a terminal diagnosis starts cooking methamphetamine, and keeps escalating."
+    },
+    {
+      "slug": "better-call-saul",
+      "kind": "series",
+      "title": "Better Call Saul",
+      "year": 2015,
+      "releaseDate": "2015-02-08",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A lawyer with a broken heart drifts into the world he once defended against."
+    },
+    {
+      "slug": "the-wire",
+      "kind": "series",
+      "title": "The Wire",
+      "year": 2002,
+      "releaseDate": "2002-06-02",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "Five Baltimore institutions, one city, examined one institution at a time."
+    },
+    {
+      "slug": "true-detective",
+      "kind": "series",
+      "title": "True Detective",
+      "year": 2014,
+      "releaseDate": "2014-01-12",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "Anthology seasons follow detectives whose cases reshape them."
+    },
+    {
+      "slug": "mindhunter",
+      "kind": "series",
+      "title": "Mindhunter",
+      "year": 2017,
+      "releaseDate": "2017-10-13",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "FBI agents build a behavioural science by interviewing imprisoned serial killers."
+    },
+    {
+      "slug": "chernobyl",
+      "kind": "series",
+      "title": "Chernobyl",
+      "year": 2019,
+      "releaseDate": "2019-05-06",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "categories": [
+        "miniseries"
+      ],
+      "overview": "The 1986 nuclear disaster and the cost of the official lie told around it."
+    },
+    {
+      "slug": "the-queens-gambit",
+      "kind": "series",
+      "title": "The Queens Gambit",
+      "year": 2020,
+      "releaseDate": "2020-10-25",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama"
+      ],
+      "categories": [
+        "miniseries"
+      ],
+      "overview": "A Soviet orphan becomes a chess prodigy in 1970s America."
+    },
+    {
+      "slug": "bandersnatch",
+      "kind": "series",
+      "title": "Bandersnatch",
+      "year": 2018,
+      "releaseDate": "2018-12-28",
+      "runtimeMinutes": 90,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "categories": [
+        "miniseries"
+      ],
+      "overview": "An interactive film in which a man's choices rewrite the next thirty minutes."
+    },
+    {
+      "slug": "dark",
+      "kind": "series",
+      "title": "Dark",
+      "year": 2017,
+      "releaseDate": "2017-12-01",
+      "runtimeMinutes": null,
+      "language": "de",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A small German town missing-child case turns up connections across four generations."
+    },
+    {
+      "slug": "stranger-things",
+      "kind": "series",
+      "title": "Stranger Things",
+      "year": 2016,
+      "releaseDate": "2016-07-15",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Fantasy"
+      ],
+      "categories": [],
+      "overview": "A boy disappears in 1983 Indiana and his friends search for him in a world with monsters in the dark."
+    },
+    {
+      "slug": "severance",
+      "kind": "series",
+      "title": "Severance",
+      "year": 2022,
+      "releaseDate": "2022-02-18",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "Employees at a biotech firm undergo surgery that splits their work and home memories."
+    },
+    {
+      "slug": "game-of-thrones",
+      "kind": "series",
+      "title": "Game of Thrones",
+      "year": 2011,
+      "releaseDate": "2011-04-17",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Action"
+      ],
+      "categories": [],
+      "overview": "Noble families fight for an iron throne while an ancient threat wakes in the north."
+    },
+    {
+      "slug": "the-mandalorian",
+      "kind": "series",
+      "title": "The Mandalorian",
+      "year": 2019,
+      "releaseDate": "2019-11-12",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "A lone bounty hunter in the outer rim is entrusted with a child of unknown origin."
+    },
+    {
+      "slug": "andor",
+      "kind": "series",
+      "title": "Andor",
+      "year": 2022,
+      "releaseDate": "2022-09-06",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "How an ordinary thief ends up helping build the opposition to an empire."
+    },
+    {
+      "slug": "the-last-of-us",
+      "kind": "series",
+      "title": "The Last of Us",
+      "year": 2023,
+      "releaseDate": "2023-01-15",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Action",
+        "Adventure"
+      ],
+      "categories": [],
+      "overview": "Twenty years after a fungal pandemic, a smuggler escorts a teenager who may hold a cure."
+    },
+    {
+      "slug": "squid-game",
+      "kind": "series",
+      "title": "Squid Game",
+      "year": 2021,
+      "releaseDate": "2021-09-17",
+      "runtimeMinutes": null,
+      "language": "ko",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "categories": [
+        "kdrama"
+      ],
+      "overview": "Debt-ridden contestants play children games for a cash prize."
+    },
+    {
+      "slug": "crash-landing-on-you",
+      "kind": "series",
+      "title": "Crash Landing on You",
+      "year": 2020,
+      "releaseDate": "2020-02-20",
+      "runtimeMinutes": null,
+      "language": "ko",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "categories": [
+        "kdrama"
+      ],
+      "overview": "A South Korean heiress lands by paraglider in a North Korean soldier field."
+    },
+    {
+      "slug": "money-heist",
+      "kind": "series",
+      "title": "Money Heist",
+      "year": 2017,
+      "releaseDate": "2017-04-04",
+      "runtimeMinutes": null,
+      "language": "es",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [],
+      "overview": "A crew plans the biggest heist in Spanish history: the Royal Mint of Spain."
+    },
+    {
+      "slug": "narcos",
+      "kind": "series",
+      "title": "Narcos",
+      "year": 2015,
+      "releaseDate": "2015-08-21",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "The rise and fall of the Colombian narco-trafficking cartels."
+    },
+    {
+      "slug": "the-office",
+      "kind": "series",
+      "title": "The Office",
+      "year": 2005,
+      "releaseDate": "2005-03-24",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Comedy"
+      ],
+      "categories": [],
+      "overview": "A mockumentary about a paper company where nobody quite does their job."
+    },
+    {
+      "slug": "parks-and-recreation",
+      "kind": "series",
+      "title": "Parks and Recreation",
+      "year": 2009,
+      "releaseDate": "2009-04-14",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A parks department in a fictional mid-sized Indiana town, run entirely on optimism."
+    },
+    {
+      "slug": "the-bear",
+      "kind": "series",
+      "title": "The Bear",
+      "year": 2022,
+      "releaseDate": "2022-06-23",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A fine-dining chef inherits a run-down Chicago sandwich shop and his team chaos."
+    },
+    {
+      "slug": "fleabag",
+      "kind": "series",
+      "title": "Fleabag",
+      "year": 2016,
+      "releaseDate": "2016-04-06",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "categories": [
+        "miniseries"
+      ],
+      "overview": "A woman narrates her own life directly to camera, until she stops."
+    },
+    {
+      "slug": "ted-lasso",
+      "kind": "series",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "releaseDate": "2020-08-14",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "An American football coach is hired to manage an English soccer club."
+    },
+    {
+      "slug": "succession",
+      "kind": "series",
+      "title": "Succession",
+      "year": 2018,
+      "releaseDate": "2018-06-03",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "The children of a media patriarch circle the throne as their father's health fails."
+    },
+    {
+      "slug": "the-crown",
+      "kind": "series",
+      "title": "The Crown",
+      "year": 2016,
+      "releaseDate": "2016-11-04",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "categories": [],
+      "overview": "The private and public life of the British monarchy across the twentieth century."
+    },
+    {
+      "slug": "sherlock",
+      "kind": "series",
+      "title": "Sherlock",
+      "year": 2010,
+      "releaseDate": "2010-01-25",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ],
+      "categories": [],
+      "overview": "A modern-day update of the consulting detective and his flatmate."
+    },
+    {
+      "slug": "planet-earth-ii",
+      "kind": "series",
+      "title": "Planet Earth II",
+      "year": 2016,
+      "releaseDate": "2016-03-13",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Documentary"
+      ],
+      "categories": [],
+      "overview": "Six episodes on the habitats and animals of the planet great biomes."
+    },
+    {
+      "slug": "our-planet",
+      "kind": "series",
+      "title": "Our Planet",
+      "year": 2019,
+      "releaseDate": "2019-04-05",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Documentary"
+      ],
+      "categories": [],
+      "overview": "The threats facing the world wild places, told with rare access."
+    },
+    {
+      "slug": "the-last-dance",
+      "kind": "series",
+      "title": "The Last Dance",
+      "year": 2020,
+      "releaseDate": "2020-05-10",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Documentary",
+        "Sports"
+      ],
+      "categories": [],
+      "overview": "The 1997-98 Chicago Bulls, with rare access to the players and the family."
+    },
+    {
+      "slug": "chefs-table",
+      "kind": "series",
+      "title": "Chefs Table",
+      "year": 2015,
+      "releaseDate": "2015-04-06",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Documentary"
+      ],
+      "categories": [],
+      "overview": "One chef per episode, filmed at the restaurant rather than the kitchen."
+    },
+    {
+      "slug": "cowboy-bebop",
+      "kind": "series",
+      "title": "Cowboy Bebop",
+      "year": 1998,
+      "releaseDate": "1998-04-03",
+      "runtimeMinutes": null,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "Three bounty hunters chase missing people across a solar system that has moved on."
+    },
+    {
+      "slug": "fullmetal-alchemist",
+      "kind": "series",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "year": 2009,
+      "releaseDate": "2009-04-05",
+      "runtimeMinutes": null,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "Two brothers who broke alchemy try to restore what they took."
+    },
+    {
+      "slug": "attack-on-titan",
+      "kind": "series",
+      "title": "Attack on Titan",
+      "year": 2013,
+      "releaseDate": "2013-04-07",
+      "runtimeMinutes": null,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "Humanity survives behind walls until the walls are no longer enough."
+    },
+    {
+      "slug": "death-note",
+      "kind": "series",
+      "title": "Death Note",
+      "year": 2006,
+      "releaseDate": "2006-10-06",
+      "runtimeMinutes": null,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Thriller",
+        "Mystery"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A notebook that kills anyone whose name is written in it sets a student and a detective against each other.",
+      "adult": true
+    },
+    {
+      "slug": "demon-slayer",
+      "kind": "series",
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "year": 2019,
+      "releaseDate": "2019-04-06",
+      "runtimeMinutes": null,
+      "language": "ja",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "categories": [
+        "anime",
+        "animation"
+      ],
+      "overview": "A boy becomes a demon slayer to avenge his family."
+    },
+    {
+      "slug": "cinexa-demo-the-quiet-signal",
+      "kind": "series",
+      "title": "CINEXA Demo: The Quiet Signal",
+      "year": 2025,
+      "releaseDate": "2025-03-14",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Drama"
+      ],
+      "categories": [],
+      "overview": "A demo production made for this deployment. A radio astronomer hears a repeating signal that should not exist, and the only person who believes her has been dead for six years.",
+      "episodes": [
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 1,
+          "name": "Carrier Wave",
+          "overview": "Mara logs a pulse at 1420 MHz. The observatory software insists the array was offline.",
+          "runtimeMinutes": 42,
+          "airDate": "2025-03-14",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s1e1.svg"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 2,
+          "name": "Six Years",
+          "overview": "A name in the signal archive belongs to a colleague who died before Mara joined the project.",
+          "runtimeMinutes": 45,
+          "airDate": "2025-03-21",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s1e2.svg"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 3,
+          "name": "The Array",
+          "overview": "Mara drives to the decommissioned dishes and finds one of them turning to face her.",
+          "runtimeMinutes": 48,
+          "airDate": "2025-03-28",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s1e3.svg"
+        },
+        {
+          "seasonNumber": 2,
+          "episodeNumber": 1,
+          "name": "Static",
+          "overview": "The signal stops, and the silence is worse. A second array begins transmitting the same pattern.",
+          "runtimeMinutes": 44,
+          "airDate": "2026-01-09",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s2e1.svg"
+        },
+        {
+          "seasonNumber": 2,
+          "episodeNumber": 2,
+          "name": "Return Path",
+          "overview": "Mara answers the signal and receives a recording of her own voice from the following week.",
+          "runtimeMinutes": 47,
+          "airDate": "2026-01-16",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s2e2.svg"
+        },
+        {
+          "seasonNumber": 2,
+          "episodeNumber": 3,
+          "name": "Quiet",
+          "overview": "The source resolves to somewhere inside the observatory. Mara decides what to do with the truth.",
+          "runtimeMinutes": 51,
+          "airDate": "2026-01-23",
+          "stillPath": "/art/stills/cinexa-demo-the-quiet-signal-s2e3.svg"
+        }
+      ]
+    },
+    {
+      "slug": "cinexa-demo-small-hours",
+      "kind": "series",
+      "title": "CINEXA Demo: Small Hours",
+      "year": 2024,
+      "releaseDate": "2024-11-08",
+      "runtimeMinutes": null,
+      "language": "en",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "categories": [],
+      "overview": "A demo production made for this deployment. Two night-shift workers at a twenty-four-hour laundrette keep meeting at 3 a.m. and keep pretending it is a coincidence.",
+      "episodes": [
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 1,
+          "name": "Spin Cycle",
+          "overview": "Nadia takes the night shift. A stranger keeps feeding the same machine quarters.",
+          "runtimeMinutes": 29,
+          "airDate": "2024-11-08",
+          "stillPath": "/art/stills/cinexa-demo-small-hours-s1e1.svg"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 2,
+          "name": "Lost and Found",
+          "overview": "A coat left behind becomes an excuse for both of them to stay a little longer.",
+          "runtimeMinutes": 31,
+          "airDate": "2024-11-15",
+          "stillPath": "/art/stills/cinexa-demo-small-hours-s1e2.svg"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 3,
+          "name": "Last Load",
+          "overview": "The laundrette is sold. Nadia and Ellis have one shift left to say the thing out loud.",
+          "runtimeMinutes": 34,
+          "airDate": "2024-11-22",
+          "stillPath": "/art/stills/cinexa-demo-small-hours-s1e3.svg"
+        },
+        {
+          "seasonNumber": 1,
+          "episodeNumber": 4,
+          "name": "Open All Night",
+          "overview": "Six months later, a new laundrette opens across town under an unfamiliar name.",
+          "runtimeMinutes": 33,
+          "airDate": "2024-11-29",
+          "stillPath": "/art/stills/cinexa-demo-small-hours-s1e4.svg"
+        }
+      ]
+    }
+  ]
+}

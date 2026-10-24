@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Marriage Story">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="225" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="309.9" cy="252.7" rx="323.8" ry="291.5" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(10.7 250 0)"><rect x="50.0" y="-150.0" width="26.7" height="1050.0" fill="#43617f" opacity="0.21"/><rect x="170.0" y="-150.0" width="31.7" height="1050.0" fill="#c3d7e8" opacity="0.15"/><rect x="290.0" y="-150.0" width="38.8" height="1050.0" fill="#43617f" opacity="0.13"/><rect x="410.0" y="-150.0" width="47.1" height="1050.0" fill="#c3d7e8" opacity="0.18"/></g><circle cx="444.1" cy="174.8" r="1.4" fill="#c3d7e8" opacity="0.42"/><circle cx="55.4" cy="271.0" r="2.8" fill="#c3d7e8" opacity="0.33"/><circle cx="333.4" cy="71.5" r="2.6" fill="#c3d7e8" opacity="0.42"/><circle cx="131.0" cy="359.1" r="1.1" fill="#c3d7e8" opacity="0.45"/><circle cx="143.0" cy="305.2" r="1.4" fill="#c3d7e8" opacity="0.47"/><circle cx="286.6" cy="101.2" r="3.1" fill="#c3d7e8" opacity="0.17"/><circle cx="457.7" cy="234.0" r="2.9" fill="#c3d7e8" opacity="0.53"/><circle cx="385.4" cy="250.7" r="3.4" fill="#c3d7e8" opacity="0.22"/><circle cx="191.4" cy="191.2" r="2.5" fill="#c3d7e8" opacity="0.28"/><circle cx="78.3" cy="140.3" r="3.0" fill="#c3d7e8" opacity="0.59"/><circle cx="466.8" cy="519.2" r="2.9" fill="#c3d7e8" opacity="0.47"/><circle cx="310.1" cy="465.7" r="2.9" fill="#c3d7e8" opacity="0.59"/><circle cx="177.8" cy="81.6" r="2.0" fill="#c3d7e8" opacity="0.26"/><circle cx="144.4" cy="228.5" r="1.5" fill="#c3d7e8" opacity="0.58"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">MARRIAGE</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">STORY</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">2019  ·  DRAMA</text><rect x="44" y="524.3" width="58" height="3" fill="#c3d7e8" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="The Matrix">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="582" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1186.3" cy="219.1" rx="1599.4" ry="1439.4" fill="url(#glow)" opacity="0.75"/><g><circle cx="1207.4" cy="216.0" r="134.4" fill="url(#glow)"/><path d="M0,1080 L0,626.4 L309.0,487.8 L549.0,626.4 L720.8,442.7 L960.8,626.4 L1244.6,229.7 L1484.6,626.4 L1622.8,364.2 L1862.8,626.4 L1920,1080 Z" fill="#0b1f45" opacity="0.96"/><path d="M0,1080 L0,777.6 L201.8,575.3 L441.8,777.6 L799.5,603.9 L1039.5,777.6 L1208.3,536.4 L1448.3,777.6 L1766.1,577.7 L2006.1,777.6 L1920,1080 Z" fill="#050b1a" opacity="0.88"/><path d="M0,1080 L0,928.8 L247.6,643.3 L567.6,928.8 L953.7,603.6 L1273.7,928.8 L1513.1,705.7 L1833.1,928.8 L1920,1080 Z" fill="#050b1a" opacity="0.80"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">THE MATRIX</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#8fd4ff" opacity="0.9">1999  ·  SCIENCE FICTION</text></svg>

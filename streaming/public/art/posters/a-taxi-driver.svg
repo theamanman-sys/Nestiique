@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="A Taxi Driver">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#1b2431"/>
+      <stop offset="0.55" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c3d7e8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#43617f" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#43617f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="408" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="212.3" cy="176.5" rx="361.1" ry="325.0" fill="url(#glow)" opacity="0.75"/><g><circle cx="335.0" cy="280.0" r="63.0" fill="url(#glow)"/><path d="M0.0,387.6 L55.6,340.8 L111.1,381.2 L166.7,347.5 L222.2,346.9 L277.8,377.4 L333.3,343.0 L388.9,384.5 L444.4,343.0 L500.0,366.4 L500,750 L0,750 Z" fill="#1b2431" opacity="0.95"/><path d="M0.0,418.6 L55.6,435.6 L111.1,393.1 L166.7,468.3 L222.2,400.3 L277.8,430.4 L333.3,429.5 L388.9,401.6 L444.4,454.8 L500.0,392.4 L500,750 L0,750 Z" fill="#07090d" opacity="0.83"/><path d="M0.0,458.0 L55.6,495.8 L111.1,494.9 L166.7,462.0 L222.2,532.0 L277.8,454.8 L333.3,516.1 L388.9,463.2 L444.4,473.2 L500.0,527.5 L500,750 L0,750 Z" fill="#07090d" opacity="0.71"/><path d="M0.0,595.9 L55.6,532.1 L111.1,592.2 L166.7,555.3 L222.2,568.0 L277.8,604.7 L333.3,533.4 L388.9,626.4 L444.4,545.0 L500.0,588.5 L500,750 L0,750 Z" fill="#07090d" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">A TAXI</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">DRIVER</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#c3d7e8" opacity="0.92">2017  ·  DRAMA</text><rect x="44" y="524.3" width="58" height="3" fill="#c3d7e8" opacity="0.9"/></svg>

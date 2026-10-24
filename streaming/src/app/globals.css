@@ -1,0 +1,300 @@
+/* ------------------------------------------------------------------------- */
+/*  Design system                                                            */
+/*  Two ramps: a neutral ramp (constant per theme) and an accent ramp that is */
+/*  re-pointed at runtime by Settings › Appearance.                          */
+/* ------------------------------------------------------------------------- */
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-chrome: var(--chrome);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-positive: var(--positive);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-ui);
+  --font-display: var(--font-display);
+
+  --radius-card: 0.5rem;
+
+  --shadow-lift: 0 18px 40px -20px rgb(0 0 0 / 0.85), 0 2px 8px -4px rgb(0 0 0 / 0.6);
+  --shadow-pop: 0 32px 80px -32px rgb(0 0 0 / 0.9), 0 4px 16px -8px rgb(0 0 0 / 0.7);
+
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-rise: rise 0.5s var(--ease-cinema) both;
+  --animate-fade: fade 0.35s ease both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+}
+
+:root {
+  --font-ui: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-display: var(--font-ui);
+
+  /* accent ramp — replaced wholesale by [data-accent] */
+  --accent: #e50914;
+  --accent-hover: #f6121d;
+  --accent-ink: #ffffff;
+  --accent-soft: rgb(229 9 20 / 0.16);
+
+  --positive: #46d369;
+  --warning: #ffa00a;
+  --danger: #e50914;
+
+  --sidebar-w: 16.5rem;
+  --sidebar-w-collapsed: 4.75rem;
+  --header-h: 4rem;
+}
+
+/* --- Dark (default) ------------------------------------------------------ */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --ground: #141414;
+  --surface: #181818;
+  --elevated: #232323;
+  --chrome: #141414;
+  --fg: #ffffff;
+  --muted: #b3b3b3;
+  --faint: #808080;
+  --line: rgb(255 255 255 / 0.12);
+  --line-strong: rgb(255 255 255 / 0.25);
+  --backdrop: rgb(20 20 20 / 0.8);
+  --grain-opacity: 0.02;
+}
+
+/* --- Light --------------------------------------------------------------- */
+[data-theme='light'] {
+  color-scheme: light;
+  --ground: #f6f6f8;
+  --surface: #ffffff;
+  --elevated: #ffffff;
+  --chrome: #ffffff;
+  --fg: #0d0d12;
+  --muted: #5b5b68;
+  --faint: #8b8b98;
+  --line: rgb(13 13 18 / 0.1);
+  --line-strong: rgb(13 13 18 / 0.2);
+  --backdrop: rgb(246 246 248 / 0.75);
+  --grain-opacity: 0.02;
+}
+
+/* --- High contrast ------------------------------------------------------- */
+[data-contrast='high'] {
+  --muted: var(--fg);
+  --faint: var(--fg);
+  --line: var(--line-strong);
+  --line-strong: var(--fg);
+}
+
+/* The default accent. Netflix Red is the brand colour; the others are opt-in. */
+[data-accent='netflix'] {
+  --accent: #e50914;
+  --accent-hover: #f6121d;
+  --accent-ink: #ffffff;
+  --accent-soft: rgb(229 9 20 / 0.2);
+}
+[data-accent='rose'] {
+  --accent: #ff2e4d;
+  --accent-hover: #ff5a72;
+  --accent-ink: #1c0006;
+  --accent-soft: rgb(255 46 77 / 0.18);
+}
+[data-accent='ember'] {
+  --accent: #ff6a2b;
+  --accent-hover: #ff8a55;
+  --accent-ink: #180800;
+  --accent-soft: rgb(255 106 43 / 0.18);
+}
+[data-accent='volt'] {
+  --accent: #c6f432;
+  --accent-hover: #d8ff6b;
+  --accent-ink: #141a00;
+  --accent-soft: rgb(198 244 50 / 0.18);
+}
+[data-accent='azure'] {
+  --accent: #3da5ff;
+  --accent-hover: #6fbcff;
+  --accent-ink: #001426;
+  --accent-soft: rgb(61 165 255 / 0.18);
+}
+[data-accent='orchid'] {
+  --accent: #b47cff;
+  --accent-hover: #c9a4ff;
+  --accent-ink: #160033;
+  --accent-soft: rgb(180 124 255 / 0.18);
+}
+
+/* --- Density ------------------------------------------------------------- */
+[data-density='compact'] {
+  --card-min: 132px;
+  --row-gap: 1.5rem;
+  --pad-x: 1rem;
+}
+:root {
+  --card-min: 158px;
+  --row-gap: 2.5rem;
+  --pad-x: clamp(1rem, 3.2vw, 4.5rem);
+}
+[data-density='compact'] {
+  --row-gap: 1.75rem;
+}
+
+/* ------------------------------------------------------------------------- */
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  /* No global `scroll-behavior: smooth`: Next.js no longer overrides it during
+     SPA navigation, so route changes would animate a long scroll to the top.
+     Smooth scrolling is requested explicitly where it is wanted. */
+  scroll-behavior: auto;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--ground);
+  color: var(--fg);
+  font-family: var(--font-ui);
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Visible, brand-tinted scrollbars on desktop. Never `display:none`. */
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--faint);
+    background-clip: content-box;
+  }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+
+  .mask-fade-r {
+    mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  }
+
+  .no-motion * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: -160% 0;
+  }
+  to {
+    background-position: 260% 0;
+  }
+}
+
+.skeleton {
+  background-image: linear-gradient(
+    100deg,
+    var(--surface) 20%,
+    var(--elevated) 42%,
+    var(--surface) 64%
+  );
+  background-size: 260% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* Poster / backdrop placeholders: designed, never a broken-image glyph. */
+.artwork-fallback {
+  background-image: linear-gradient(160deg, var(--fb-a, #26262f), var(--fb-b, #0d0d12) 78%);
+}

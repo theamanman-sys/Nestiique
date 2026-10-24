@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Monty Python and the Holy Grail">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#5c3a06"/>
+      <stop offset="0.55" stop-color="#1a1204"/>
+      <stop offset="1" stop-color="#1a1204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd88a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#e08a1e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e08a1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="928" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1376.0" cy="249.3" rx="1310.5" ry="1179.5" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="96.3" width="77.2" height="703.4" fill="#ffd88a" opacity="0.14"/><rect x="137.1" y="89.1" width="61.5" height="886.3" fill="#e08a1e" opacity="0.29"/><rect x="274.3" y="84.1" width="42.8" height="955.3" fill="#e08a1e" opacity="0.13"/><rect x="411.4" y="105.8" width="84.5" height="846.2" fill="#ffd88a" opacity="0.25"/><rect x="548.6" y="128.6" width="56.4" height="651.1" fill="#e08a1e" opacity="0.27"/><rect x="685.7" y="23.8" width="51.7" height="1015.1" fill="#e08a1e" opacity="0.10"/><rect x="822.9" y="94.5" width="71.8" height="952.4" fill="#ffd88a" opacity="0.17"/><rect x="960.0" y="164.2" width="69.1" height="853.3" fill="#e08a1e" opacity="0.09"/><rect x="1097.1" y="97.4" width="84.2" height="694.4" fill="#e08a1e" opacity="0.16"/><rect x="1234.3" y="78.2" width="47.4" height="860.4" fill="#ffd88a" opacity="0.31"/><rect x="1371.4" y="47.7" width="56.7" height="790.9" fill="#e08a1e" opacity="0.20"/><rect x="1508.6" y="5.9" width="79.2" height="788.9" fill="#e08a1e" opacity="0.25"/><rect x="1645.7" y="115.6" width="49.8" height="782.6" fill="#ffd88a" opacity="0.28"/><rect x="1782.9" y="16.4" width="43.7" height="847.1" fill="#e08a1e" opacity="0.22"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="587.7" font-size="64" font-weight="800" letter-spacing="-1">MONTY PYTHON AND THE</text><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">HOLY GRAIL</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ffd88a" opacity="0.9">1975  ·  COMEDY</text></svg>

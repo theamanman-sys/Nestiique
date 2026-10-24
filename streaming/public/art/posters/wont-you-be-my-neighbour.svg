@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Won’t You Be My Neighbor?">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2d3018"/>
+      <stop offset="0.55" stop-color="#0b0b07"/>
+      <stop offset="1" stop-color="#0b0b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e2ecab" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d8434" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d8434" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="62" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="287.7" cy="135.7" rx="373.9" ry="336.5" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(31.0 250 0)"><rect x="50.0" y="-150.0" width="54.8" height="1050.0" fill="#7d8434" opacity="0.20"/><rect x="170.0" y="-150.0" width="33.8" height="1050.0" fill="#e2ecab" opacity="0.08"/><rect x="290.0" y="-150.0" width="23.8" height="1050.0" fill="#7d8434" opacity="0.10"/><rect x="410.0" y="-150.0" width="31.6" height="1050.0" fill="#e2ecab" opacity="0.16"/></g><circle cx="187.9" cy="150.3" r="1.9" fill="#e2ecab" opacity="0.42"/><circle cx="431.4" cy="65.7" r="3.0" fill="#e2ecab" opacity="0.54"/><circle cx="472.5" cy="142.7" r="2.1" fill="#e2ecab" opacity="0.59"/><circle cx="31.0" cy="197.1" r="1.0" fill="#e2ecab" opacity="0.37"/><circle cx="131.9" cy="386.5" r="2.8" fill="#e2ecab" opacity="0.38"/><circle cx="274.7" cy="293.7" r="3.0" fill="#e2ecab" opacity="0.18"/><circle cx="375.1" cy="232.3" r="2.2" fill="#e2ecab" opacity="0.58"/><circle cx="257.1" cy="141.9" r="2.8" fill="#e2ecab" opacity="0.47"/><circle cx="217.8" cy="306.8" r="2.7" fill="#e2ecab" opacity="0.16"/><circle cx="300.1" cy="363.5" r="1.2" fill="#e2ecab" opacity="0.50"/><circle cx="293.9" cy="303.3" r="1.2" fill="#e2ecab" opacity="0.31"/><circle cx="163.6" cy="366.2" r="1.8" fill="#e2ecab" opacity="0.42"/><circle cx="320.4" cy="499.3" r="1.5" fill="#e2ecab" opacity="0.46"/><circle cx="369.3" cy="195.7" r="3.1" fill="#e2ecab" opacity="0.52"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">WON’T</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">YOU BE MY</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">NEIGHBOR?</text></g><text x="44" y="476.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e2ecab" opacity="0.92">2018  ·  DOCUMENTARY</text><rect x="44" y="456.5" width="58" height="3" fill="#e2ecab" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Icarus">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2d3018"/>
+      <stop offset="0.55" stop-color="#0b0b07"/>
+      <stop offset="1" stop-color="#0b0b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e2ecab" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d8434" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d8434" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="106" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="356.3" cy="194.0" rx="268.2" ry="241.4" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="112.3" width="15.8" height="590.5" fill="#e2ecab" opacity="0.20"/><rect x="45.5" y="87.3" width="13.9" height="614.7" fill="#7d8434" opacity="0.31"/><rect x="90.9" y="51.5" width="22.2" height="525.1" fill="#7d8434" opacity="0.19"/><rect x="136.4" y="86.2" width="29.0" height="652.6" fill="#e2ecab" opacity="0.32"/><rect x="181.8" y="73.5" width="15.7" height="654.1" fill="#7d8434" opacity="0.10"/><rect x="227.3" y="101.6" width="17.2" height="560.9" fill="#7d8434" opacity="0.23"/><rect x="272.7" y="95.7" width="16.7" height="488.7" fill="#e2ecab" opacity="0.24"/><rect x="318.2" y="28.1" width="23.1" height="536.6" fill="#7d8434" opacity="0.09"/><rect x="363.6" y="45.8" width="14.5" height="701.4" fill="#7d8434" opacity="0.13"/><rect x="409.1" y="61.4" width="20.4" height="523.3" fill="#e2ecab" opacity="0.31"/><rect x="454.5" y="32.7" width="13.2" height="706.6" fill="#7d8434" opacity="0.22"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">ICARUS</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e2ecab" opacity="0.92">2017  ·  DOCUMENTARY</text><rect x="44" y="592.2" width="58" height="3" fill="#e2ecab" opacity="0.9"/></svg>

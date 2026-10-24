@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Alien">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2a0710"/>
+      <stop offset="0.55" stop-color="#0a0407"/>
+      <stop offset="1" stop-color="#0a0407"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6b7f" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8c1027" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8c1027" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="76" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1039.4" cy="309.5" rx="1123.3" ry="1010.9" fill="url(#glow)" opacity="0.75"/><g><path d="M0,216.0 L192.0,243.6 L384.0,250.3 L576.0,231.0 L768.0,200.4 L960.0,181.6 L1152.0,188.8 L1344.0,216.6 L1536.0,243.9 L1728.0,250.1 L1920.0,230.5" fill="none" stroke="#ff6b7f" stroke-width="2.7" opacity="0.23"/><path d="M0,297.0 L192.0,338.9 L384.0,322.1 L576.0,286.3 L768.0,258.6 L960.0,259.9 L1152.0,289.4 L1344.0,324.6 L1536.0,338.9 L1728.0,321.5 L1920.0,285.6" fill="none" stroke="#8c1027" stroke-width="2.7" opacity="0.28"/><path d="M0,378.0 L192.0,394.0 L384.0,376.7 L576.0,360.4 L768.0,357.4 L960.0,370.0 L1152.0,388.6 L1344.0,399.3 L1536.0,393.8 L1728.0,376.4 L1920.0,360.2" fill="none" stroke="#8c1027" stroke-width="3.0" opacity="0.35"/><path d="M0,459.0 L192.0,463.6 L384.0,436.8 L576.0,426.8 L768.0,441.2 L960.0,469.1 L1152.0,489.3 L1344.0,486.6 L1536.0,463.0 L1728.0,436.4 L1920.0,426.9" fill="none" stroke="#ff6b7f" stroke-width="2.8" opacity="0.29"/><path d="M0,540.0 L192.0,527.3 L384.0,516.2 L576.0,523.1 L768.0,542.8 L960.0,560.4 L1152.0,562.6 L1344.0,547.7 L1536.0,527.0 L1728.0,516.1 L1920.0,523.4" fill="none" stroke="#8c1027" stroke-width="1.0" opacity="0.40"/><path d="M0,621.0 L192.0,602.5 L384.0,604.8 L576.0,619.4 L768.0,635.2 L960.0,640.3 L1152.0,630.8 L1344.0,613.9 L1536.0,602.4 L1728.0,605.0 L1920.0,619.7" fill="none" stroke="#8c1027" stroke-width="2.1" opacity="0.32"/><path d="M0,702.0 L192.0,666.0 L384.0,691.1 L576.0,724.5 L768.0,740.8 L960.0,727.8 L1152.0,695.2 L1344.0,667.8 L1536.0,666.3 L1728.0,691.8 L1920.0,725.0" fill="none" stroke="#ff6b7f" stroke-width="2.6" opacity="0.30"/><path d="M0,783.0 L192.0,773.4 L384.0,791.3 L576.0,802.9 L768.0,799.4 L960.0,783.5 L1152.0,767.2 L1344.0,762.8 L1536.0,773.7 L1728.0,791.6 L1920.0,803.0" fill="none" stroke="#8c1027" stroke-width="2.2" opacity="0.38"/><path d="M0,864.0 L192.0,867.1 L384.0,876.8 L576.0,876.9 L768.0,867.2 L960.0,855.1 L1152.0,849.7 L1344.0,855.2 L1536.0,867.3 L1728.0,876.9 L1920.0,876.8" fill="none" stroke="#8c1027" stroke-width="2.8" opacity="0.18"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">ALIEN</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ff6b7f" opacity="0.9">1979  ·  HORROR</text></svg>

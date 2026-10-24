@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="Oldboy">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#4a0d0d"/>
+      <stop offset="0.55" stop-color="#170404"/>
+      <stop offset="1" stop-color="#170404"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb36b" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#c92a1e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c92a1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="832" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1920" height="1080" fill="url(#sky)"/><ellipse cx="1067.5" cy="333.1" rx="1273.4" ry="1146.0" fill="url(#glow)" opacity="0.75"/><g><g transform="rotate(-11.4 960 0)"><rect x="192.0" y="-216.0" width="87.6" height="1512.0" fill="#c92a1e" opacity="0.16"/><rect x="652.8" y="-216.0" width="198.5" height="1512.0" fill="#ffb36b" opacity="0.08"/><rect x="1113.6" y="-216.0" width="86.0" height="1512.0" fill="#c92a1e" opacity="0.07"/><rect x="1574.4" y="-216.0" width="136.6" height="1512.0" fill="#ffb36b" opacity="0.20"/></g><circle cx="504.0" cy="526.9" r="3.2" fill="#ffb36b" opacity="0.31"/><circle cx="19.1" cy="306.0" r="3.1" fill="#ffb36b" opacity="0.16"/><circle cx="950.3" cy="286.5" r="3.1" fill="#ffb36b" opacity="0.54"/><circle cx="1067.8" cy="38.0" r="1.2" fill="#ffb36b" opacity="0.59"/><circle cx="1733.4" cy="235.7" r="2.7" fill="#ffb36b" opacity="0.52"/><circle cx="457.0" cy="751.0" r="2.1" fill="#ffb36b" opacity="0.59"/><circle cx="813.8" cy="517.2" r="1.5" fill="#ffb36b" opacity="0.41"/><circle cx="1620.8" cy="99.7" r="3.3" fill="#ffb36b" opacity="0.38"/><circle cx="1917.3" cy="670.1" r="2.1" fill="#ffb36b" opacity="0.27"/><circle cx="1481.1" cy="127.1" r="3.2" fill="#ffb36b" opacity="0.47"/><circle cx="1206.9" cy="291.6" r="2.1" fill="#ffb36b" opacity="0.46"/><circle cx="343.2" cy="492.5" r="1.1" fill="#ffb36b" opacity="0.49"/><circle cx="135.1" cy="193.9" r="2.7" fill="#ffb36b" opacity="0.52"/><circle cx="933.1" cy="733.1" r="2.4" fill="#ffb36b" opacity="0.18"/></g><rect width="1920" height="1080" fill="url(#vignette)"/><rect width="1920" height="1080" fill="url(#scrim)"/><rect width="1920" height="1080" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff" text-anchor="middle"><text x="643.2" y="654.2" font-size="64" font-weight="800" letter-spacing="-1">OLDBOY</text></g><text x="643.2" y="703.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="7" fill="#ffb36b" opacity="0.9">2003  ·  ACTION</text></svg>

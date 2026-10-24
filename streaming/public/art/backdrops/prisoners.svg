@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Prisoners">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#26262c"/>
+      <stop offset="0.55" stop-color="#0a0a0c"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e6c98a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8a6f34" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8a6f34" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="238" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="1600" height="900" fill="url(#sky)"/><ellipse cx="448.3" cy="155.5" rx="1052.1" ry="946.9" fill="url(#glow)" opacity="0.75"/><g><circle cx="715.3" cy="381.0" r="192.0" fill="none" stroke="#8a6f34" stroke-width="4.5" opacity="0.44"/><circle cx="715.3" cy="381.0" r="314.1" fill="none" stroke="#e6c98a" stroke-width="3.4" opacity="0.46"/><circle cx="715.3" cy="381.0" r="439.0" fill="none" stroke="#8a6f34" stroke-width="5.5" opacity="0.37"/><circle cx="715.3" cy="381.0" r="559.1" fill="none" stroke="#e6c98a" stroke-width="5.4" opacity="0.16"/><circle cx="715.3" cy="381.0" r="672.1" fill="none" stroke="#8a6f34" stroke-width="6.3" opacity="0.36"/><circle cx="715.3" cy="381.0" r="795.6" fill="none" stroke="#e6c98a" stroke-width="4.8" opacity="0.32"/><circle cx="715.3" cy="381.0" r="916.1" fill="none" stroke="#8a6f34" stroke-width="2.2" opacity="0.20"/><circle cx="715.3" cy="381.0" r="112.0" fill="url(#glow)"/></g><rect width="1600" height="900" fill="url(#vignette)"/><rect width="1600" height="900" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/></svg>

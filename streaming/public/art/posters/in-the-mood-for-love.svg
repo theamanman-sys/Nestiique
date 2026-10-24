@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="In the Mood for Love">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#46122f"/>
+      <stop offset="0.55" stop-color="#15060f"/>
+      <stop offset="1" stop-color="#15060f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb6d5" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#b23a72" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#b23a72" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="241" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="169.8" cy="294.2" rx="387.7" ry="348.9" fill="url(#glow)" opacity="0.75"/><g><circle cx="407.1" cy="150.0" r="35.0" fill="url(#glow)"/><path d="M0,750 L0,435.0 L138.7,212.3 L263.7,435.0 L392.3,208.7 L517.3,435.0 L500,750 Z" fill="#46122f" opacity="0.96"/><path d="M0,750 L0,540.0 L82.8,448.4 L166.1,540.0 L236.0,386.3 L319.4,540.0 L406.3,395.3 L489.6,540.0 L500,750 Z" fill="#15060f" opacity="0.88"/><path d="M0,750 L0,645.0 L66.8,453.2 L150.1,645.0 L259.2,417.1 L342.5,645.0 L416.3,536.4 L499.6,645.0 L500,750 Z" fill="#15060f" opacity="0.80"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="555.0" font-size="64" font-weight="800" letter-spacing="-0.5">IN THE</text><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">MOOD FOR</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">LOVE</text></g><text x="44" y="476.5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#ffb6d5" opacity="0.92">2000  ·  ROMANCE</text><rect x="44" y="456.5" width="58" height="3" fill="#ffb6d5" opacity="0.9"/></svg>

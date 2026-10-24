@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="La La Land">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#46122f"/>
+      <stop offset="0.55" stop-color="#15060f"/>
+      <stop offset="1" stop-color="#15060f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb6d5" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#b23a72" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#b23a72" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="860" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="259.2" cy="266.0" rx="285.1" ry="256.6" fill="url(#glow)" opacity="0.75"/><g><circle cx="197.7" cy="285.9" r="60.4" fill="none" stroke="#b23a72" stroke-width="4.3" opacity="0.53"/><circle cx="197.7" cy="285.9" r="99.9" fill="none" stroke="#ffb6d5" stroke-width="2.3" opacity="0.26"/><circle cx="197.7" cy="285.9" r="142.6" fill="none" stroke="#b23a72" stroke-width="4.4" opacity="0.47"/><circle cx="197.7" cy="285.9" r="173.4" fill="none" stroke="#ffb6d5" stroke-width="5.3" opacity="0.36"/><circle cx="197.7" cy="285.9" r="215.0" fill="none" stroke="#b23a72" stroke-width="4.4" opacity="0.54"/><circle cx="197.7" cy="285.9" r="252.7" fill="none" stroke="#ffb6d5" stroke-width="6.3" opacity="0.54"/><circle cx="197.7" cy="285.9" r="290.6" fill="none" stroke="#b23a72" stroke-width="5.9" opacity="0.44"/><circle cx="197.7" cy="285.9" r="35.0" fill="url(#glow)"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">LA LA</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">LAND</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#ffb6d5" opacity="0.92">2016  ·  ROMANCE</text><rect x="44" y="524.3" width="58" height="3" fill="#ffb6d5" opacity="0.9"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Andor">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0b1f45"/>
+      <stop offset="0.55" stop-color="#050b1a"/>
+      <stop offset="1" stop-color="#050b1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fd4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#2f6bd8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="75" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="382.2" cy="113.4" rx="413.6" ry="372.2" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="109.5" width="19.4" height="460.8" fill="#8fd4ff" opacity="0.27"/><rect x="35.7" y="11.1" width="18.7" height="554.1" fill="#2f6bd8" opacity="0.18"/><rect x="71.4" y="84.4" width="19.8" height="489.5" fill="#2f6bd8" opacity="0.16"/><rect x="107.1" y="59.7" width="13.3" height="675.7" fill="#8fd4ff" opacity="0.24"/><rect x="142.9" y="96.3" width="12.0" height="636.6" fill="#2f6bd8" opacity="0.31"/><rect x="178.6" y="23.1" width="12.8" height="712.7" fill="#2f6bd8" opacity="0.24"/><rect x="214.3" y="60.2" width="20.3" height="499.2" fill="#8fd4ff" opacity="0.29"/><rect x="250.0" y="34.3" width="9.0" height="635.0" fill="#2f6bd8" opacity="0.18"/><rect x="285.7" y="96.7" width="8.4" height="577.0" fill="#2f6bd8" opacity="0.27"/><rect x="321.4" y="6.9" width="18.0" height="624.0" fill="#8fd4ff" opacity="0.29"/><rect x="357.1" y="26.8" width="9.8" height="578.4" fill="#2f6bd8" opacity="0.23"/><rect x="392.9" y="0.8" width="9.3" height="585.0" fill="#2f6bd8" opacity="0.10"/><rect x="428.6" y="17.6" width="16.8" height="590.1" fill="#8fd4ff" opacity="0.11"/><rect x="464.3" y="114.8" width="10.2" height="546.1" fill="#2f6bd8" opacity="0.28"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">ANDOR</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#8fd4ff" opacity="0.92">2022  ·  SCIENCE FICTION</text><rect x="44" y="592.2" width="58" height="3" fill="#8fd4ff" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>

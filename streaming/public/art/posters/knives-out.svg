@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Knives Out">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#5c3a06"/>
+      <stop offset="0.55" stop-color="#1a1204"/>
+      <stop offset="1" stop-color="#1a1204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd88a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#e08a1e" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e08a1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="262" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="352.5" cy="148.6" rx="323.2" ry="290.9" fill="url(#glow)" opacity="0.75"/><g><rect x="0.0" y="92.2" width="15.1" height="580.1" fill="#ffd88a" opacity="0.31"/><rect x="55.6" y="57.1" width="32.2" height="579.8" fill="#e08a1e" opacity="0.08"/><rect x="111.1" y="35.7" width="13.7" height="684.7" fill="#e08a1e" opacity="0.32"/><rect x="166.7" y="104.9" width="25.5" height="575.9" fill="#ffd88a" opacity="0.25"/><rect x="222.2" y="71.7" width="23.1" height="480.2" fill="#e08a1e" opacity="0.09"/><rect x="277.8" y="89.1" width="23.0" height="486.5" fill="#e08a1e" opacity="0.27"/><rect x="333.3" y="120.0" width="27.0" height="423.3" fill="#ffd88a" opacity="0.26"/><rect x="388.9" y="48.1" width="33.6" height="501.3" fill="#e08a1e" opacity="0.17"/><rect x="444.4" y="51.7" width="16.3" height="610.2" fill="#e08a1e" opacity="0.28"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">KNIVES</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">OUT</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#ffd88a" opacity="0.92">2019  ·  COMEDY</text><rect x="44" y="524.3" width="58" height="3" fill="#ffd88a" opacity="0.9"/></svg>

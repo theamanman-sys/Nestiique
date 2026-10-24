@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Get Out">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2a0710"/>
+      <stop offset="0.55" stop-color="#0a0407"/>
+      <stop offset="1" stop-color="#0a0407"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6b7f" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#8c1027" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8c1027" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="882" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="263.2" cy="300.2" rx="300.5" ry="270.4" fill="url(#glow)" opacity="0.75"/><g><path d="M0,150.0 L50.0,171.5 L100.0,176.8 L150.0,161.7 L200.0,137.8 L250.0,123.1 L300.0,128.8 L350.0,150.5 L400.0,171.8 L450.0,176.7 L500.0,161.3" fill="none" stroke="#ff6b7f" stroke-width="2.3" opacity="0.41"/><path d="M0,206.3 L50.0,234.0 L100.0,222.9 L150.0,199.1 L200.0,180.8 L250.0,181.7 L300.0,201.2 L350.0,224.5 L400.0,234.0 L450.0,222.5 L500.0,198.7" fill="none" stroke="#8c1027" stroke-width="1.7" opacity="0.43"/><path d="M0,262.5 L50.0,284.3 L100.0,260.8 L150.0,238.6 L200.0,234.5 L250.0,251.6 L300.0,276.9 L350.0,291.4 L400.0,284.0 L450.0,260.3 L500.0,238.3" fill="none" stroke="#8c1027" stroke-width="3.0" opacity="0.24"/><path d="M0,318.8 L50.0,321.3 L100.0,306.5 L150.0,301.0 L200.0,309.0 L250.0,324.3 L300.0,335.4 L350.0,333.9 L400.0,321.0 L450.0,306.3 L500.0,301.1" fill="none" stroke="#ff6b7f" stroke-width="2.0" opacity="0.37"/><path d="M0,375.0 L50.0,364.6 L100.0,355.6 L150.0,361.2 L200.0,377.3 L250.0,391.6 L300.0,393.4 L350.0,381.2 L400.0,364.4 L450.0,355.5 L500.0,361.4" fill="none" stroke="#8c1027" stroke-width="1.7" opacity="0.22"/><path d="M0,431.2 L50.0,418.6 L100.0,420.2 L150.0,430.1 L200.0,441.0 L250.0,444.4 L300.0,437.9 L350.0,426.4 L400.0,418.5 L450.0,420.3 L500.0,430.4" fill="none" stroke="#8c1027" stroke-width="3.1" opacity="0.40"/><path d="M0,487.5 L50.0,461.5 L100.0,479.6 L150.0,503.8 L200.0,515.6 L250.0,506.1 L300.0,482.6 L350.0,462.8 L400.0,461.6 L450.0,480.1 L500.0,504.2" fill="none" stroke="#ff6b7f" stroke-width="1.9" opacity="0.25"/><path d="M0,543.8 L50.0,532.7 L100.0,553.4 L150.0,566.8 L200.0,562.7 L250.0,544.3 L300.0,525.5 L350.0,520.5 L400.0,533.1 L450.0,553.7 L500.0,566.9" fill="none" stroke="#8c1027" stroke-width="3.1" opacity="0.39"/><path d="M0,600.0 L50.0,606.1 L100.0,625.6 L150.0,625.7 L200.0,606.4 L250.0,582.2 L300.0,571.5 L350.0,582.4 L400.0,606.6 L450.0,625.8 L500.0,625.5" fill="none" stroke="#8c1027" stroke-width="1.5" opacity="0.20"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">GET OUT</text></g><text x="44" y="612.2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#ff6b7f" opacity="0.92">2017  ·  HORROR</text><rect x="44" y="592.2" width="58" height="3" fill="#ff6b7f" opacity="0.9"/></svg>

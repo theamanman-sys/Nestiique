@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750" width="500" height="750" role="img" aria-label="Game of Thrones">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#331059"/>
+      <stop offset="0.55" stop-color="#0d0618"/>
+      <stop offset="1" stop-color="#0d0618"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e3c2ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#7d3fd1" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7d3fd1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+    </radialGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.3" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="813" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+    </filter>
+  </defs><rect width="500" height="750" fill="url(#sky)"/><ellipse cx="177.8" cy="99.4" rx="419.1" ry="377.2" fill="url(#glow)" opacity="0.75"/><g><circle cx="217.8" cy="177.1" r="65.7" fill="url(#glow)"/><path d="M0.0,389.0 L55.6,339.0 L111.1,368.5 L166.7,344.7 L222.2,346.4 L277.8,375.8 L333.3,338.9 L388.9,386.0 L444.4,342.2 L500.0,364.7 L500,750 L0,750 Z" fill="#331059" opacity="0.95"/><path d="M0.0,436.2 L55.6,443.3 L111.1,420.9 L166.7,466.5 L222.2,427.7 L277.8,436.7 L333.3,440.9 L388.9,425.4 L444.4,468.8 L500.0,420.9 L500,750 L0,750 Z" fill="#0d0618" opacity="0.83"/><path d="M0.0,493.1 L55.6,530.0 L111.1,521.7 L166.7,502.8 L222.2,534.6 L277.8,492.0 L333.3,538.6 L388.9,506.7 L444.4,506.9 L500.0,528.7 L500,750 L0,750 Z" fill="#0d0618" opacity="0.71"/><path d="M0.0,618.8 L55.6,544.5 L111.1,619.5 L166.7,566.3 L222.2,570.7 L277.8,589.6 L333.3,544.3 L388.9,634.7 L444.4,550.1 L500.0,568.7 L500,750 L0,750 Z" fill="#0d0618" opacity="0.59"/></g><rect width="500" height="750" fill="url(#vignette)"/><rect width="500" height="750" fill="url(#scrim)"/><rect width="500" height="750" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:overlay"/><g font-family="Arial, Helvetica, sans-serif" fill="#ffffff"><text x="44" y="622.8" font-size="64" font-weight="800" letter-spacing="-0.5">GAME OF</text><text x="44" y="690.6" font-size="64" font-weight="800" letter-spacing="-0.5">THRONES</text></g><text x="44" y="544.3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4.2" fill="#e3c2ff" opacity="0.92">2011  ·  FANTASY</text><rect x="44" y="524.3" width="58" height="3" fill="#e3c2ff" opacity="0.9"/><g transform="translate(44 712)"><rect width="72" height="26" rx="4" fill="#ffffff" opacity="0.14"/><text x="12" y="18" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#ffffff" opacity="0.92">SERIES</text></g></svg>
