@@ -392,6 +392,14 @@ function ProfileMenu({ profile }: { profile: HeaderProfile }) {
           </div>
           <div className="p-1.5">
             <Link
+              href="/account"
+              onClick={close}
+              className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-[13px] text-fg transition-colors hover:bg-white/8"
+            >
+              <IconUser size={16} className="text-muted" />
+              Account
+            </Link>
+            <Link
               href="/profiles"
               onClick={close}
               className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-[13px] text-fg transition-colors hover:bg-white/8"
@@ -405,7 +413,7 @@ function ProfileMenu({ profile }: { profile: HeaderProfile }) {
               className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-[13px] text-fg transition-colors hover:bg-white/8"
             >
               <IconSettings size={16} className="text-muted" />
-              Account settings
+              Settings
             </Link>
             <Link
               href="/downloads"
