@@ -52,7 +52,7 @@ It has its own documentation: [`streaming/README.md`](streaming/README.md) and
 | `market.html` | Collection & Market — filters, products, working cart | light |
 | `about.html` | The Mechanics of Intent (manifesto) | light |
 | `account.html` | Concierge portal + contact, map, socials | light |
-| `menu.html` | The full 101-item menu, seven tabs | dark |
+| `menu.html` | Nestiique Café & Nestiique Fried Chicken — 88 items, ten tabs | dark |
 
 ---
 
@@ -106,13 +106,15 @@ system. The only external request is the Google Fonts stylesheet.
 
 ## Editing content
 
-- **Menu** — `menu.html`, the `.menu-panel` lists. Seven tabs: Breakfast,
-  Healthy & Fasting, Snacks & Extras, Meals & Sandwiches, Fresh Pressed
-  Juices, Coffee & Tea, Refresh & Pastry. Long panels use
-  `<h3 class="menu-group">` headings (e.g. *Hot*, *Teas*, *Herbal*, *Cold*).
-  Deep links work: `menu.html#juices` opens that tab.
+- **Menu** — `menu.html`, the `.menu-panel` lists. Ten tabs: Hot Drinks,
+  Cold Drinks, Breakfast, Fried Chicken Meals, Chicken Burger, Burger Wraps &
+  Sandwiches, Pizza, Fish & Salad, Extras, Takeaway Box (88 items total). Every
+  panel uses an `<h3 class="menu-group">` heading. Dual prices show
+  `small / large` as an `<em>` under the item name. Deep links work, e.g.
+  `menu.html#cold` opens Cold Drinks. The pricing note reads exactly as
+  supplied: *All Price are VAT Inclusive & Service Charge*.
 - **Contact details** — search any page for `concierge@nestiique.com`,
-  `+251992013589` or `Ayat, Next to Noah Real Estate`.
+  `+251908545032` or `Ayat, Next to Noah Real Estate`.
 - **Products** — `market.html`, the `.product` cards. Each carries
   `data-id`, `data-name`, `data-price`, `data-category`; the cart reads those.
 - **Imagery** — swap any `.svg` for a photo (`.jpg`/`.webp`); the layout uses

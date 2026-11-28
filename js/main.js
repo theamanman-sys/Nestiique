@@ -386,7 +386,7 @@
           const li = document.createElement("li");
           li.innerHTML =
             '<span class="cart__name"></span>' +
-            '<span class="cart__price">' + item.price.toLocaleString("en-US") + " Br</span>" +
+            '<span class="cart__price">' + item.price.toLocaleString("en-US") + " Birr</span>" +
             '<span class="cart__qty">' +
               '<button type="button" data-dec aria-label="Decrease quantity">&minus;</button>' +
               '<span>' + item.qty + "</span>" +
@@ -400,7 +400,7 @@
           itemsEl.appendChild(li);
         });
       }
-      totalEl.textContent = total().toLocaleString("en-US") + " Br";
+      totalEl.textContent = total().toLocaleString("en-US") + " Birr";
       countEl.textContent = String(count());
     }
 

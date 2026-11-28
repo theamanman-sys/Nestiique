@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Full Menu — NESTIIQUE</title>
-<meta name="description" content="The complete NESTIIQUE menu: breakfast, healthy meals, fasting, snacks, set meals, sandwiches, fresh pressed juices, coffee, tea, refreshments and pastry. Prices in Ethiopian Birr." />
+<meta name="description" content="The Nestiique Café & Nestiique Fried Chicken menu: hot and cold drinks, breakfast, fried chicken meals, burgers, wraps, pizza, fish and salad, extras and takeaway. Prices in Ethiopian Birr." />
 <meta name="theme-color" content="#0B0B0B" />
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -63,7 +63,7 @@
     </ul>
     <a class="btn btn--primary js-reserve" href="#main">Reserve a Table</a>
     <p class="mobile-menu__contact">
-      <a href="tel:+251992013589">+251 99 201 3589</a><br />
+      <a href="tel:+251908545032">+251 908 54 6032</a><br />
       Ayat, Next to Noah Real Estate, Addis Ababa, Ethiopia
     </p>
   </nav>
@@ -74,11 +74,12 @@
   <section class="pagehero">
     <div class="pagehero__bg"><img src="assets/img/hero.svg" alt="" /></div>
     <div class="wrap pagehero__inner">
-      <span class="eyebrow">Every Card, In One Place</span>
+      <span class="eyebrow">Nestiique Café &amp; Nestiique Fried Chicken</span>
       <h1 class="display display--lg">The Full Menu</h1>
       <p class="lead">
-        One hundred and one items across breakfast, the Chicken House, fresh pressed juices, coffee,
-        tea and pastry. Priced in Ethiopian Birr and inclusive of VAT &amp; service charge.
+        Eighty-eight items across ten sections — hot and cold drinks, breakfast, fried chicken
+        meals, burgers, wraps, pizza, fish and salad, extras and takeaway. All Price are VAT
+        Inclusive &amp; Service Charge.
       </p>
       <div class="pagehero__meta">
         <span>Mon – Sun</span>
@@ -90,190 +91,171 @@
 
   <section class="section">
     <div class="wrap">
-          <div class="menu-tabs" role="tablist" aria-label="Menu sections">
-            <button class="menu-tab is-active" role="tab" aria-selected="true" data-menu="breakfast" id="tab-breakfast" aria-controls="panel-breakfast">Breakfast</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="healthy" id="tab-healthy" aria-controls="panel-healthy">Healthy &amp; Fasting</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="snacks" id="tab-snacks" aria-controls="panel-snacks">Snacks &amp; Extras</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="meals" id="tab-meals" aria-controls="panel-meals">Meals &amp; Sandwiches</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="juices" id="tab-juices" aria-controls="panel-juices">Fresh Pressed Juices</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="coffee" id="tab-coffee" aria-controls="panel-coffee">Coffee &amp; Tea</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-menu="refresh" id="tab-refresh" aria-controls="panel-refresh">Refresh &amp; Pastry</button>
-          </div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu sections">
+        <button class="menu-tab is-active" role="tab" aria-selected="true" data-menu="hot" id="tab-hot" aria-controls="panel-hot" tabindex="0">Hot Drinks</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="cold" id="tab-cold" aria-controls="panel-cold" tabindex="-1">Cold Drinks</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="breakfast" id="tab-breakfast" aria-controls="panel-breakfast" tabindex="-1">Breakfast</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="meals" id="tab-meals" aria-controls="panel-meals" tabindex="-1">Fried Chicken Meals</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="burger" id="tab-burger" aria-controls="panel-burger" tabindex="-1">Chicken Burger</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="wraps" id="tab-wraps" aria-controls="panel-wraps" tabindex="-1">Burger, Wraps &amp; Sandwiches</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="pizza" id="tab-pizza" aria-controls="panel-pizza" tabindex="-1">Pizza</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="fish" id="tab-fish" aria-controls="panel-fish" tabindex="-1">Fish &amp; Salad</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="extras" id="tab-extras" aria-controls="panel-extras" tabindex="-1">Extras</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-menu="takeaway" id="tab-takeaway" aria-controls="panel-takeaway" tabindex="-1">Takeaway Box</button>
+      </div>
 
-          <div class="menu-panels">
-            <div class="menu-panel is-active" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" tabindex="0">
-              <ul>
-                <li><span class="menu-item">Scrambled Eggs</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Omelette</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Belilan Waffle</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Special Chreesula</span><span class="menu-price">250 Br</span></li>
-                <li><span class="menu-item">Smoothie Bowl</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Special Ful</span><span class="menu-price">350 Br</span></li>
-              </ul>
-            </div>
+      <div class="menu-panels">
+        <div class="menu-panel is-active" id="panel-hot" role="tabpanel" aria-labelledby="tab-hot" tabindex="0">
+          <h3 class="menu-group">Hot Drinks</h3>
+          <ul>
+            <li><span class="menu-item">Espresso</span><span class="menu-price">150 Birr</span></li>
+            <li><span class="menu-item">Macchiato</span><span class="menu-price">120 Birr</span></li>
+            <li><span class="menu-item">Fasting Macchiato</span><span class="menu-price">170 Birr</span></li>
+            <li><span class="menu-item">Caramel Macchiato</span><span class="menu-price">130 Birr</span></li>
+            <li><span class="menu-item">Cafe Latte</span><span class="menu-price">160 Birr</span></li>
+            <li><span class="menu-item">Cappuccino</span><span class="menu-price">240 Birr</span></li>
+            <li><span class="menu-item">Coffee With Milk</span><span class="menu-price">160 Birr</span></li>
+            <li><span class="menu-item">Coffee</span><span class="menu-price">110 Birr</span></li>
+            <li><span class="menu-item">Coffee &amp; Tea Blend</span><span class="menu-price">100 Birr</span></li>
+            <li><span class="menu-item">Hot Chocolate</span><span class="menu-price">240 Birr</span></li>
+            <li><span class="menu-item">Special Tea</span><span class="menu-price">240 Birr</span></li>
+            <li><span class="menu-item">Kerkede Tea (Hibiscus)</span><span class="menu-price">90 Birr</span></li>
+            <li><span class="menu-item">Mint Tea</span><span class="menu-price">70 Birr</span></li>
+            <li><span class="menu-item">Ginger With Honey</span><span class="menu-price">100 Birr</span></li>
+            <li><span class="menu-item">Lemon Tea</span><span class="menu-price">80 Birr</span></li>
+            <li><span class="menu-item">Ginger Tea</span><span class="menu-price">70 Birr</span></li>
+            <li><span class="menu-item">Flavor Tea</span><span class="menu-price">70 Birr</span></li>
+            <li><span class="menu-item">Milk With Tea</span><span class="menu-price">150 Birr</span></li>
+            <li><span class="menu-item">Milk</span><span class="menu-price">90 Birr</span></li>
+            <li><span class="menu-item">Tea</span><span class="menu-price">60 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-healthy" role="tabpanel" aria-labelledby="tab-healthy" tabindex="0" hidden>
-              <h3 class="menu-group">Healthy Meal</h3>
-              <ul>
-                <li><span class="menu-item">Braised Chicken</span><span class="menu-price">550 Br</span></li>
-                <li><span class="menu-item">Grilled Chicken Bowl</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Grilled Fish</span><span class="menu-price">550 Br</span></li>
-                <li><span class="menu-item">Codon Belu</span><span class="menu-price">650 Br</span></li>
-                <li><span class="menu-item">Veggie Wrap</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Chicken Cutlet / Grilled Wrap</span><span class="menu-price">350 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Fasting</h3>
-              <ul>
-                <li><span class="menu-item">Chickbekba</span><span class="menu-price">600 Br</span></li>
-                <li><span class="menu-item">Avocado Toast</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Vegetable Salad</span><span class="menu-price">250 Br</span></li>
-              </ul>
-            </div>
+        <div class="menu-panel" id="panel-cold" role="tabpanel" aria-labelledby="tab-cold" tabindex="0" hidden>
+          <h3 class="menu-group">Cold Drinks</h3>
+          <ul>
+            <li><span class="menu-item">Ice Tea</span><span class="menu-price">80 Birr</span></li>
+            <li><span class="menu-item">Ice Coffee</span><span class="menu-price">150 Birr</span></li>
+            <li><span class="menu-item">Ice Latte</span><span class="menu-price">160 Birr</span></li>
+            <li><span class="menu-item">Ice Mocha</span><span class="menu-price">260 Birr</span></li>
+            <li><span class="menu-item">Soft Drink (500ml)</span><span class="menu-price">90 Birr</span></li>
+            <li><span class="menu-item">Soft Drink (300ml)</span><span class="menu-price">80 Birr</span></li>
+            <li><span class="menu-item">Water (500 ml)</span><span class="menu-price">50 Birr</span></li>
+            <li><span class="menu-item">Novida</span><span class="menu-price">80 Birr</span></li>
+            <li><span class="menu-item">Ambo Flavour</span><span class="menu-price">90 Birr</span></li>
+            <li><span class="menu-item">Ambo Water</span><span class="menu-price">90 Birr</span></li>
+            <li><span class="menu-item">Mojito</span><span class="menu-price">250 Birr</span></li>
+            <li><span class="menu-item">Smoothies</span><span class="menu-price">360 Birr</span></li>
+            <li><span class="menu-item">Milk Shakes</span><span class="menu-price">390 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-snacks" role="tabpanel" aria-labelledby="tab-snacks" tabindex="0" hidden>
-              <h3 class="menu-group">Snacks</h3>
-              <ul>
-                <li><span class="menu-item">French Fries</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Samosa with Fries</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Chicken Wings</span><span class="menu-price">400 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Take Away</h3>
-              <ul>
-                <li><span class="menu-item">Take Away Boxes</span><span class="menu-price">50 Br</span></li>
-                <li><span class="menu-item">Take Away Cups</span><span class="menu-price">50 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Extras</h3>
-              <ul>
-                <li><span class="menu-item">Mayonnaise / Spice / Ita</span><span class="menu-price">15 Br</span></li>
-                <li><span class="menu-item">Ketchup</span><span class="menu-price">15 Br</span></li>
-              </ul>
-            </div>
+        <div class="menu-panel" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" tabindex="0" hidden>
+          <h3 class="menu-group">Breakfast</h3>
+          <ul>
+            <li><span class="menu-item">Egg Scrambled</span><span class="menu-price">500 Birr</span></li>
+            <li><span class="menu-item">Normal Foul</span><span class="menu-price">490 Birr</span></li>
+            <li><span class="menu-item">Special Foul</span><span class="menu-price">510 Birr</span></li>
+            <li><span class="menu-item">Chechebsa</span><span class="menu-price">370 Birr</span></li>
+            <li><span class="menu-item">Cheesy Garlic Bread</span><span class="menu-price">450 Birr</span></li>
+            <li><span class="menu-item">Egg Sandwich</span><span class="menu-price">500 Birr</span></li>
+            <li><span class="menu-item">Garlic Bread</span><span class="menu-price">400 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-meals" role="tabpanel" aria-labelledby="tab-meals" tabindex="0" hidden>
-              <h3 class="menu-group">Meals</h3>
-              <ul>
-                <li><span class="menu-item">450 Meal</span><span class="menu-price">450 Br</span></li>
-                <li><span class="menu-item">370 Meal</span><span class="menu-price">370 Br</span></li>
-                <li><span class="menu-item">1100 Meal</span><span class="menu-price">1,100 Br</span></li>
-                <li><span class="menu-item">1500 Meal</span><span class="menu-price">1,500 Br</span></li>
-                <li><span class="menu-item">350 Meal</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Original Chicken</span><span class="menu-price">150 Br</span></li>
-                <li><span class="menu-item">2000 Meal</span><span class="menu-price">2,000 Br</span></li>
-                <li><span class="menu-item">Happy Family Meal</span><span class="menu-price">1,800 Br</span></li>
-                <li><span class="menu-item">250 Meal</span><span class="menu-price">250 Br</span></li>
-                <li><span class="menu-item">400 Meal</span><span class="menu-price">400 Br</span></li>
-                <li><span class="menu-item">Chicken Shawarma</span><span class="menu-price">550 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Chicken Sandwiches</h3>
-              <ul>
-                <li><span class="menu-item">Classic</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Zinger</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Chicken Fillet</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Twister</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Double Mighty</span><span class="menu-price">400 Br</span></li>
-                <li><span class="menu-item">Super Spicy</span><span class="menu-price">350 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Fish Sandwiches</h3>
-              <ul>
-                <li><span class="menu-item">Fish Fillet</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Hot Fish Twister</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Fish Combo Fillet</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Fish Twister</span><span class="menu-price">300 Br</span></li>
-              </ul>
-            </div>
+        <div class="menu-panel" id="panel-meals" role="tabpanel" aria-labelledby="tab-meals" tabindex="0" hidden>
+          <h3 class="menu-group">Nestiique Fried Chicken Meals</h3>
+          <ul>
+            <li><span class="menu-item">Dinner Meal</span><span class="menu-price">1,110 Birr</span></li>
+            <li><span class="menu-item">Crispy Meal</span><span class="menu-price">1,030 Birr</span></li>
+            <li><span class="menu-item">Meal for 3</span><span class="menu-price">3,280 Birr</span></li>
+            <li><span class="menu-item">Economy Meal</span><span class="menu-price">4,390 Birr</span></li>
+            <li><span class="menu-item">Crispy Family Meal</span><span class="menu-price">5,090 Birr</span></li>
+            <li><span class="menu-item">Kids Meal</span><span class="menu-price">570 Birr</span></li>
+            <li><span class="menu-item">Additional Meal (1 Chicken Piece)</span><span class="menu-price">360 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-juices" role="tabpanel" aria-labelledby="tab-juices" tabindex="0" hidden>
-              <ul>
-                <li><span class="menu-item">Carrot Boost</span><span class="menu-price">280 Br</span></li>
-                <li><span class="menu-item">Avocado Detox Blend</span><span class="menu-price">300 Br</span></li>
-                <li><span class="menu-item">Mint Cooler</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Watermelon Mint</span><span class="menu-price">230 Br</span></li>
-                <li><span class="menu-item">Avocado for Detox Blend</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Pineapple Ginger</span><span class="menu-price">250 Br</span></li>
-                <li><span class="menu-item">Lemon Detox</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Pineapple Detox</span><span class="menu-price">250 Br</span></li>
-                <li><span class="menu-item">Avocado for Energy</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Fresh Avocado</span><span class="menu-price">220 Br</span></li>
-                <li><span class="menu-item">Green Date Juice</span><span class="menu-price">350 Br</span></li>
-                <li><span class="menu-item">Avocado</span><span class="menu-price">230 Br</span></li>
-                <li><span class="menu-item">Cold Plate Chicken</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Carrot Day Drink</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Fresh Juice with Lemon, Watermelon</span><span class="menu-price">250 Br</span></li>
-                <li><span class="menu-item">Mixed Avocado Fresh Juice</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Papaya</span><span class="menu-price">220 Br</span></li>
-                <li><span class="menu-item">Watermelon</span><span class="menu-price">220 Br</span></li>
-                <li><span class="menu-item">Pineapple Carrot</span><span class="menu-price">220 Br</span></li>
-              </ul>
-            </div>
+        <div class="menu-panel" id="panel-burger" role="tabpanel" aria-labelledby="tab-burger" tabindex="0" hidden>
+          <h3 class="menu-group">Chicken Burger</h3>
+          <ul>
+            <li><span class="menu-item">Extreme Meal</span><span class="menu-price">1,210 Birr</span></li>
+            <li><span class="menu-item">Twister</span><span class="menu-price">1,030 Birr</span></li>
+            <li><span class="menu-item">Super Spicy</span><span class="menu-price">1,140 Birr</span></li>
+            <li><span class="menu-item">Chicken Fillet</span><span class="menu-price">1,070 Birr</span></li>
+            <li><span class="menu-item">Double Mighty</span><span class="menu-price">1,220 Birr</span></li>
+            <li><span class="menu-item">Zinger</span><span class="menu-price">1,100 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee" tabindex="0" hidden>
-              <h3 class="menu-group">Hot</h3>
-              <ul>
-                <li><span class="menu-item">Espresso / Double</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Latte</span><span class="menu-price">120 Br</span></li>
-                <li><span class="menu-item">Americano</span><span class="menu-price">80 Br</span></li>
-                <li><span class="menu-item">Spiris</span><span class="menu-price">65 Br</span></li>
-                <li><span class="menu-item">Macchiato</span><span class="menu-price">95 Br</span></li>
-                <li><span class="menu-item">Cappuccino</span><span class="menu-price">120 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Teas</h3>
-              <ul>
-                <li><span class="menu-item">Black Tea</span><span class="menu-price">50 Br</span></li>
-                <li><span class="menu-item">Green Tea</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Matcha Tea</span><span class="menu-price">100 Br</span></li>
-                <li><span class="menu-item">Chai Latte</span><span class="menu-price">150 Br</span></li>
-                <li><span class="menu-item">Peanut Tea</span><span class="menu-price">120 Br</span></li>
-                <li><span class="menu-item">Special Tea</span><span class="menu-price">150 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Herbal</h3>
-              <ul>
-                <li><span class="menu-item">Chamomile</span><span class="menu-price">80 Br</span></li>
-                <li><span class="menu-item">Peppermint</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Hibiscus</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Ginger Lemon</span><span class="menu-price">70 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Cold</h3>
-              <ul>
-                <li><span class="menu-item">Iced Tea</span><span class="menu-price">100 Br</span></li>
-                <li><span class="menu-item">Iced Espresso</span><span class="menu-price">110 Br</span></li>
-                <li><span class="menu-item">Iced Latte</span><span class="menu-price">170 Br</span></li>
-                <li><span class="menu-item">Iced Macchiato</span><span class="menu-price">150 Br</span></li>
-                <li><span class="menu-item">Iced Cappuccino</span><span class="menu-price">180 Br</span></li>
-                <li><span class="menu-item">Iced Chocolate</span><span class="menu-price">180 Br</span></li>
-              </ul>
-            </div>
+        <div class="menu-panel" id="panel-wraps" role="tabpanel" aria-labelledby="tab-wraps" tabindex="0" hidden>
+          <h3 class="menu-group">Burger, Wraps &amp; Sandwiches</h3>
+          <ul>
+            <li><span class="menu-item">Chicken Wrap</span><span class="menu-price">790 Birr</span></li>
+            <li><span class="menu-item">Beef Wrap</span><span class="menu-price">650 Birr</span></li>
+            <li><span class="menu-item">Veggie Wrap</span><span class="menu-price">500 Birr</span></li>
+            <li><span class="menu-item">Nestiique Special Burger</span><span class="menu-price">1,060 Birr</span></li>
+            <li><span class="menu-item">Cheese Burger</span><span class="menu-price">1,200 Birr</span></li>
+            <li><span class="menu-item">Club Sandwich</span><span class="menu-price">1,090 Birr</span></li>
+          </ul>
+        </div>
 
-            <div class="menu-panel" id="panel-refresh" role="tabpanel" aria-labelledby="tab-refresh" tabindex="0" hidden>
-              <h3 class="menu-group">Refresh</h3>
-              <ul>
-                <li><span class="menu-item">Classic Mojito</span><span class="menu-price">190 Br</span></li>
-                <li><span class="menu-item">Mint Lime Mojito</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Watermelon Mojito</span><span class="menu-price">220 Br</span></li>
-                <li><span class="menu-item">Pineapple Ginger Mojito</span><span class="menu-price">220 Br</span></li>
-                <li><span class="menu-item">Virgin Pina Colada</span><span class="menu-price">200 Br</span></li>
-                <li><span class="menu-item">Classic Lemonade</span><span class="menu-price">200 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Soft Drinks</h3>
-              <ul>
-                <li><span class="menu-item">Coca-Cola / Sprite</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Mirinda / Pepsi</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Novida</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Alcohol Free Drinks</span><span class="menu-price">110 Br</span></li>
-                <li><span class="menu-item">Ambo Mineral Water</span><span class="menu-price">70 Br</span></li>
-                <li><span class="menu-item">Bottled Water</span><span class="menu-price">60 Br</span></li>
-                <li><span class="menu-item">Soda, Litchi</span><span class="menu-price">70 Br</span></li>
-              </ul>
-              <h3 class="menu-group">Pastry</h3>
-              <ul>
-                <li><span class="menu-item">Tosta / Pyramid</span><span class="menu-price">2,500 Br</span></li>
-                <li><span class="menu-item">English Cake</span><span class="menu-price">140 Br</span></li>
-                <li><span class="menu-item">Cookies</span><span class="menu-price">100 Br</span></li>
-                <li><span class="menu-item">Cream Puff</span><span class="menu-price">130 Br</span></li>
-              </ul>
-            </div>
-          </div>
+        <div class="menu-panel" id="panel-pizza" role="tabpanel" aria-labelledby="tab-pizza" tabindex="0" hidden>
+          <h3 class="menu-group">Pizza</h3>
+          <ul>
+            <li><span class="menu-item">Chicken Pizza<em>small / large</em></span><span class="menu-price">670 / 1,050 Birr</span></li>
+            <li><span class="menu-item">Supreme</span><span class="menu-price">1,400 Birr</span></li>
+            <li><span class="menu-item">Vegetarian</span><span class="menu-price">660 Birr</span></li>
+            <li><span class="menu-item">Tuna Pizza<em>small / large</em></span><span class="menu-price">890 / 1,390 Birr</span></li>
+            <li><span class="menu-item">Stuffed Margherita</span><span class="menu-price">1,110 Birr</span></li>
+            <li><span class="menu-item">Fasting Vegetable Pizza<em>small / large</em></span><span class="menu-price">440 / 610 Birr</span></li>
+            <li><span class="menu-item">Fasting Tuna Pizza<em>small / large</em></span><span class="menu-price">720 / 1,060 Birr</span></li>
+            <li><span class="menu-item">Family Pizza</span><span class="menu-price menu-price--long">Price partially covered (unchanged)</span></li>
+          </ul>
+        </div>
 
-          <p class="menu__note">All prices are in Ethiopian Birr (Br) and are inclusive of VAT &amp; service charge.</p>
+        <div class="menu-panel" id="panel-fish" role="tabpanel" aria-labelledby="tab-fish" tabindex="0" hidden>
+          <h3 class="menu-group">Fish &amp; Salad</h3>
+          <ul>
+            <li><span class="menu-item">Tuna Salad</span><span class="menu-price">590 Birr</span></li>
+            <li><span class="menu-item">Chicken Salad</span><span class="menu-price">570 Birr</span></li>
+            <li><span class="menu-item">Mixed Salad</span><span class="menu-price">420 Birr</span></li>
+            <li><span class="menu-item">Fish Crispy</span><span class="menu-price">1,280 Birr</span></li>
+            <li><span class="menu-item">Fish Twister</span><span class="menu-price">1,200 Birr</span></li>
+            <li><span class="menu-item">Fish Classic</span><span class="menu-price">1,200 Birr</span></li>
+            <li><span class="menu-item">Chicken Nuggets</span><span class="menu-price">840 Birr</span></li>
+            <li><span class="menu-item">French Fries</span><span class="menu-price">370 Birr</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-extras" role="tabpanel" aria-labelledby="tab-extras" tabindex="0" hidden>
+          <h3 class="menu-group">Extras</h3>
+          <ul>
+            <li><span class="menu-item">Extra Hot Spicy</span><span class="menu-price">80 Birr</span></li>
+            <li><span class="menu-item">Extra Burger Bread</span><span class="menu-price">15 Birr</span></li>
+            <li><span class="menu-item">Extra Olive</span><span class="menu-price">30 Birr</span></li>
+            <li><span class="menu-item">Extra Vegetable</span><span class="menu-price">50 Birr</span></li>
+            <li><span class="menu-item">Extra Ketchup</span><span class="menu-price">60 Birr</span></li>
+            <li><span class="menu-item">Extra Cheese for Pizza</span><span class="menu-price">50 Birr</span></li>
+            <li><span class="menu-item">Extra Cream Sauce</span><span class="menu-price">70 Birr</span></li>
+            <li><span class="menu-item">Extra Pita</span><span class="menu-price">50 Birr</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="panel-takeaway" role="tabpanel" aria-labelledby="tab-takeaway" tabindex="0" hidden>
+          <h3 class="menu-group">Takeaway Box</h3>
+          <ul>
+            <li><span class="menu-item">Burger Takeaway Box<em>small / large</em></span><span class="menu-price">60 / 80 Birr</span></li>
+            <li><span class="menu-item">Pizza Takeaway Box<em>small / large</em></span><span class="menu-price">60 / 80 Birr</span></li>
+            <li><span class="menu-item">Pasta Aluminum Box<em>small / large</em></span><span class="menu-price">50 / 60 Birr</span></li>
+            <li><span class="menu-item">Aluminum Foil</span><span class="menu-price">50 Birr</span></li>
+            <li><span class="menu-item">Disposable Cup<em>small / large</em></span><span class="menu-price">30 / 40 Birr</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="menu__note">All Price are VAT Inclusive &amp; Service Charge</p>
+
 
     </div>
   </section>
@@ -282,7 +264,7 @@
     <div class="wrap">
       <div class="quote reveal">
         <span class="quote__mark" aria-hidden="true">&ldquo;</span>
-        <p class="quote__text">All prices are inclusive of VAT &amp; service charge.</p>
+        <p class="quote__text">All Price are VAT Inclusive &amp; Service Charge.</p>
         <p class="field__hint" style="text-align:center;max-width:60ch;margin:20px auto 0">
           Allergen information is available at the counter on request. Please tell your server about
           any allergy before ordering — several of our fasting dishes are prepared in a dedicated
@@ -344,7 +326,7 @@
         <address>
           Ayat, Next to Noah Real Estate<br />
           Addis Ababa, Ethiopia<br /><br />
-          <a href="tel:+251992013589">+251 99 201 3589</a><br />
+          <a href="tel:+251908545032">+251 908 54 6032</a><br />
           <a href="mailto:concierge@nestiique.com">concierge@nestiique.com</a><br /><br />
           Mon – Sun &middot; 08:00 – 21:00
         </address>
