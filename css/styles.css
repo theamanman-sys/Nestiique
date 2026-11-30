@@ -60,6 +60,25 @@ body.theme-light {
   --chip-bg:   rgba(11, 11, 11, .05);
 }
 
+/* Beige pages keep dark cards/panels. Their contents must stay light so they
+   don't inherit the page's black text colour and disappear. */
+body.theme-light .card:not(.card--light) .body-text,
+body.theme-light .card:not(.card--light) .lead,
+body.theme-light .qr-panel .body-text,
+body.theme-light .qr-panel .lead,
+body.theme-light dialog.modal .body-text,
+body.theme-light dialog.modal .lead,
+body.theme-light .cart__empty {
+  color: rgba(230, 225, 220, .7);
+}
+body.theme-light .card:not(.card--light) .btn--outline,
+body.theme-light .qr-panel .btn--outline,
+body.theme-light dialog.modal .btn--outline,
+body.theme-light .cart .btn--outline {
+  color: var(--beige);
+  border-color: rgba(197, 160, 89, .5);
+}
+
 /* --------------------------------------------------------------------------
    2. Base
    -------------------------------------------------------------------------- */
@@ -202,6 +221,9 @@ body.is-locked .site-header {
 }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--page-fg); }
 .nav a:hover::after, .nav a[aria-current="page"]::after { transform: scaleX(1); }
+/* Buttons in the header sit on burgundy, not on the page background */
+.site-header .nav a.btn { color: var(--beige); }
+.site-header .nav a.btn:hover { color: var(--beige); }
 
 .nav-toggle {
   display: none; width: 40px; height: 40px; background: none;
@@ -280,6 +302,13 @@ body.is-locked .nav-toggle span:nth-child(3) { transform: translateY(-5px) rotat
   background:
     radial-gradient(120% 90% at 50% 45%, rgba(11,11,11,.35) 0%, rgba(11,11,11,.82) 62%, rgba(11,11,11,.96) 100%),
     linear-gradient(180deg, rgba(11,11,11,.7) 0%, rgba(11,11,11,.2) 40%, rgba(11,11,11,.9) 100%);
+}
+/* Beige pages keep the landing hero in the same palette as the rest of the site */
+body.theme-light .hero__bg img { opacity: .22; }
+body.theme-light .hero__scrim {
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgba(230,225,220,.55) 0%, rgba(230,225,220,.86) 62%, rgba(230,225,220,.96) 100%),
+    linear-gradient(180deg, rgba(230,225,220,.75) 0%, rgba(230,225,220,.42) 40%, rgba(230,225,220,.9) 100%);
 }
 .hero__inner { position: relative; z-index: 2; width: 100%; }
 .hero__est {
@@ -551,7 +580,7 @@ dialog.cart::backdrop { background: rgba(0, 0, 0, .74); backdrop-filter: blur(3p
 /* --------------------------------------------------------------------------
    12. Portal (page 10)
    -------------------------------------------------------------------------- */
-.portal { border: 1px solid var(--card-line); background: var(--card-bg); }
+.portal { border: 1px solid var(--card-line); background: var(--card-bg); color: var(--card-fg); }
 .portal__tabs { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 1px solid var(--card-line); }
 .portal__tab {
   flex: 1 1 auto; background: none; border: 0; cursor: pointer;

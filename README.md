@@ -42,17 +42,20 @@ It has its own documentation: [`streaming/README.md`](streaming/README.md) and
 
 | File | Page | Theme |
 | --- | --- | --- |
-| `index.html` | Landing — hero, brand pillars, four-houses overview | dark |
+| `index.html` | Landing — hero, brand pillars, four-houses overview | light |
 | `coffee.html` | Coffee House & Bakery | light |
-| `cakes.html` | Personalized Cakes + cake inquiry form (image upload) | dark |
+| `cakes.html` | Personalized Cakes + cake inquiry form (image upload) | light |
 | `chicken.html` | The Chicken House + set meals | light |
-| `organics.html` | NESTIIQUE Organics + juice board | dark |
-| `events.html` | Catering & Private Events + inquiry form | dark |
-| `scan.html` | Table-side QR scan & shop | dark |
+| `organics.html` | NESTIIQUE Organics + cold drinks board | light |
+| `events.html` | Catering & Private Events + inquiry form | light |
+| `scan.html` | Table-side QR scan & shop | light |
 | `market.html` | Collection & Market — filters, products, working cart | light |
 | `about.html` | The Mechanics of Intent (manifesto) | light |
 | `account.html` | Concierge portal + contact, map, socials | light |
-| `menu.html` | Nestiique Café & Nestiique Fried Chicken — 88 items, ten tabs | dark |
+| `menu.html` | Nestiique Café & Nestiique Fried Chicken — 88 items, ten tabs | light |
+
+Every page uses the beige ground. Cards, panels, modals and the footer stay matte
+black for contrast.
 
 ---
 
@@ -88,16 +91,17 @@ All colours and type live at the top of `css/styles.css`.
 
 | Token | Value | Role |
 | --- | --- | --- |
-| `--black` | `#0B0B0B` | matte black page ground |
+| `--black` | `#0B0B0B` | cards, panels, modals, footer |
 | `--gold` | `#C5A059` | structural lines, eyebrows, prices |
 | `--burgundy` | `#6B1426` | primary buttons, category tags, accents |
-| `--beige` | `#E6E1DC` | warm light ground, dark-theme text |
+| `--beige` | `#E6E1DC` | warm light page ground, text on dark panels |
 | `--intro-bg` | `#CCC1A5` | sampled from the intro clip's own border |
 
-**Themes.** Each page sets `theme-dark` or `theme-light` on `<body>`. That flips
-the semantic variables (`--page-bg`, `--page-fg`, `--muted`, `--line`,
-`--card-bg`, `--chrome-bg`), so every component re-skins automatically without
-page-level overrides.
+**Themes.** Every page sets `theme-light` on `<body>`: beige ground, black text,
+black cards. The semantic variables (`--page-bg`, `--page-fg`, `--muted`,
+`--line`, `--card-bg`, `--chrome-bg`) still flip if you set `theme-dark` on a
+page that needs a black ground. Text inside dark cards/panels is pinned to beige
+by the `body.theme-light` overrides near the top of the stylesheet.
 
 Display type is *Cormorant Garamond* → Didot → Georgia; UI type is *Inter* →
 system. The only external request is the Google Fonts stylesheet.
