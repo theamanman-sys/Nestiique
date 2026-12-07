@@ -29,7 +29,7 @@
   --maxw: 1360px;
   --gutter: clamp(20px, 5vw, 72px);
   --section-y: clamp(64px, 9vw, 140px);
-  --headerH: 74px;
+  --headerH: 88px;
   --ease: cubic-bezier(.22, 1, .36, 1);
 
   --display: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
@@ -200,8 +200,16 @@ body.is-locked .site-header {
   padding: 0 var(--gutter);
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
 }
-.brand { display: flex; align-items: center; gap: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
 .brand__mark { width: 30px; height: 30px; color: var(--gold); flex: none; }
+.brand__logo {
+  display: block;
+  height: 52px;
+  width: auto;
+  max-width: min(220px, 42vw);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
 .brand__word {
   font-family: var(--display); font-size: 21px;
   letter-spacing: .3em; text-transform: uppercase; white-space: nowrap;
