@@ -1,6 +1,6 @@
 # NESTIIQUE
 
-**Living Signatures.** A coffee house, bakery, chicken house, organic provisions
+**Culinary House.** A coffee house, bakery, chicken house, organic provisions
 line and event-production studio — built as one static, multi-page site with no
 build step and no third-party JavaScript.
 
