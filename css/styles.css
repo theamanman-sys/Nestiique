@@ -1,6 +1,6 @@
 /* ==========================================================================
    NESTIIQUE — Living Signatures
-   Palette: matte black #0B0B0B / warm beige #E6E1DC / gold #C5A059 / burgundy #6B1426
+   Palette: matte black #0B0B0B / warm beige #F4E4CC / gold #C5A059 / burgundy #6B1426
    Type: Cormorant Garamond (display) / Inter (UI)
    Pages set a theme on <body>: theme-dark (default) or theme-light.
    ========================================================================== */
@@ -19,7 +19,7 @@
   --gold-soft:  rgba(197, 160, 89, .28);
   --burgundy:   #6B1426;
   --burgundy-d: #54101E;
-  --beige:      #E6E1DC;
+  --beige:      #F4E4CC;
   --beige-dim:  #BDB5AC;
 
   /* Sampled from the flat border of assets/video/intro.mp4 */
@@ -40,7 +40,7 @@
 body.theme-dark {
   --page-bg:   var(--black);
   --page-fg:   var(--beige);
-  --muted:     rgba(230, 225, 220, .62);
+  --muted:     rgba(244, 228, 204, .62);
   --line:      var(--gold-soft);
   --card-bg:   var(--black-700);
   --card-fg:   var(--beige);
@@ -56,7 +56,7 @@ body.theme-light {
   --card-bg:   var(--black);
   --card-fg:   var(--beige);
   --card-line: rgba(197, 160, 89, .45);
-  --chrome-bg: rgba(230, 225, 220, .86);
+  --chrome-bg: rgba(244, 228, 204, .86);
   --chip-bg:   rgba(11, 11, 11, .05);
 }
 
@@ -69,7 +69,7 @@ body.theme-light .qr-panel .lead,
 body.theme-light dialog.modal .body-text,
 body.theme-light dialog.modal .lead,
 body.theme-light .cart__empty {
-  color: rgba(230, 225, 220, .7);
+  color: rgba(244, 228, 204, .7);
 }
 body.theme-light .card:not(.card--light) .btn--outline,
 body.theme-light .qr-panel .btn--outline,
@@ -206,9 +206,12 @@ body.is-locked .site-header {
   display: block;
   height: 52px;
   width: auto;
-  max-width: min(220px, 42vw);
+  max-width: min(260px, 46vw);
   object-fit: contain;
   mix-blend-mode: multiply;
+}
+@media (max-width: 520px) {
+  .brand__logo { height: 40px; max-width: min(210px, 54vw); }
 }
 .brand__word {
   font-family: var(--display); font-size: 21px;
@@ -315,8 +318,33 @@ body.is-locked .nav-toggle span:nth-child(3) { transform: translateY(-5px) rotat
 body.theme-light .hero__bg img { opacity: .22; }
 body.theme-light .hero__scrim {
   background:
-    radial-gradient(120% 90% at 50% 45%, rgba(230,225,220,.55) 0%, rgba(230,225,220,.86) 62%, rgba(230,225,220,.96) 100%),
-    linear-gradient(180deg, rgba(230,225,220,.75) 0%, rgba(230,225,220,.42) 40%, rgba(230,225,220,.9) 100%);
+    radial-gradient(120% 90% at 50% 45%, rgba(244,228,204,.55) 0%, rgba(244,228,204,.86) 62%, rgba(244,228,204,.96) 100%),
+    linear-gradient(180deg, rgba(244,228,204,.75) 0%, rgba(244,228,204,.42) 40%, rgba(244,228,204,.9) 100%);
+}
+/* Emblem hero: emblem + buttons only */
+.hero--emblem { align-items: flex-end; }
+body.theme-light .hero--emblem .hero__bg img {
+  object-fit: contain;
+  object-position: center 42%;
+  opacity: 1;
+  padding: clamp(92px, 8vw, 130px) 0 clamp(150px, 15vw, 220px);
+  mix-blend-mode: normal;
+  filter: none;
+}
+body.theme-light .hero--emblem .hero__scrim {
+  background: none;
+}
+.hero--emblem .hero__inner--emblem {
+  position: relative; z-index: 2; width: 100%;
+  padding-bottom: clamp(72px, 9vw, 110px);
+}
+.hero--emblem .hero__inner--emblem .btn-row { margin-top: 0; justify-content: center; }
+@media (max-width: 700px) {
+  body.theme-light .hero--emblem .hero__bg img {
+    object-position: center 40%;
+    padding: 96px 0 210px;
+  }
+  .hero--emblem .hero__inner--emblem { padding-bottom: 86px; }
 }
 .hero__inner { position: relative; z-index: 2; width: 100%; }
 .hero__est {
@@ -393,7 +421,7 @@ body.theme-light .hero__scrim {
   font-family: var(--display); font-size: 15px; letter-spacing: .2em; color: var(--gold);
 }
 .card__title { font-family: var(--display); font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.15; }
-.card__text { color: rgba(230, 225, 220, .68); font-size: 14.5px; line-height: 1.75; }
+.card__text { color: rgba(244, 228, 204, .68); font-size: 14.5px; line-height: 1.75; }
 .card .btn { align-self: flex-start; margin-top: auto; }
 
 .card--light {
@@ -402,7 +430,7 @@ body.theme-light .hero__scrim {
 }
 .card--light .card__text { color: var(--muted); }
 .card--burgundy { background: var(--burgundy); border-color: var(--burgundy); }
-.card--burgundy .card__text { color: rgba(230, 225, 220, .82); }
+.card--burgundy .card__text { color: rgba(244, 228, 204, .82); }
 
 /* Split (image + copy) */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
@@ -442,7 +470,7 @@ body.theme-light .hero__scrim {
   color: var(--gold); line-height: 1;
 }
 .step__title { font-family: var(--display); font-size: 1.45rem; }
-.step p { color: rgba(230, 225, 220, .68); font-size: 14.5px; }
+.step p { color: rgba(244, 228, 204, .68); font-size: 14.5px; }
 
 /* Marquee strip */
 .strip {
@@ -529,7 +557,7 @@ body.theme-light .strip { background: var(--black); color: var(--beige); }
   font-size: 9.5px; letter-spacing: .2em; text-transform: uppercase; padding: 5px 11px;
 }
 .product__title { font-family: var(--display); font-size: 1.28rem; line-height: 1.2; }
-.product__desc { color: rgba(230, 225, 220, .66); font-size: 14px; flex: 1; }
+.product__desc { color: rgba(244, 228, 204, .66); font-size: 14px; flex: 1; }
 .product__foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 6px; }
 .product__price { font-family: var(--display); font-size: 1.25rem; color: var(--gold); }
 
@@ -578,7 +606,7 @@ dialog.cart::backdrop { background: rgba(0, 0, 0, .74); backdrop-filter: blur(3p
 }
 .cart__qty button:hover { border-color: var(--gold); color: var(--gold); }
 .cart__qty span { font-size: 13px; min-width: 20px; text-align: center; }
-.cart__remove { background: none; border: 0; color: rgba(230,225,220,.5); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; text-decoration: underline; }
+.cart__remove { background: none; border: 0; color: rgba(244,228,204,.5); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; text-decoration: underline; }
 .cart__remove:hover { color: var(--burgundy-500, #c26a7d); }
 .cart__empty { padding: 50px 0; text-align: center; color: var(--muted); }
 .cart__foot { padding: 22px var(--gutter) 28px; border-top: 1px solid var(--gold-soft); }
@@ -592,7 +620,7 @@ dialog.cart::backdrop { background: rgba(0, 0, 0, .74); backdrop-filter: blur(3p
 .portal__tabs { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 1px solid var(--card-line); }
 .portal__tab {
   flex: 1 1 auto; background: none; border: 0; cursor: pointer;
-  padding: 18px 22px; color: rgba(230, 225, 220, .6);
+  padding: 18px 22px; color: rgba(244, 228, 204, .6);
   font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
   border-bottom: 2px solid transparent; margin-bottom: -1px;
   transition: color .25s, border-color .25s;
@@ -601,7 +629,7 @@ dialog.cart::backdrop { background: rgba(0, 0, 0, .74); backdrop-filter: blur(3p
 .portal__tab.is-active { color: var(--gold); border-bottom-color: var(--gold); }
 .portal__panel { display: none; padding: clamp(24px, 3vw, 40px); }
 .portal__panel.is-active { display: block; animation: fadeIn .35s var(--ease); }
-.portal__empty { color: rgba(230,225,220,.6); padding: 30px 0; }
+.portal__empty { color: rgba(244,228,204,.6); padding: 30px 0; }
 .portal__row {
   display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
   padding: 18px 0; border-bottom: 1px solid rgba(197, 160, 89, .16);
@@ -635,8 +663,8 @@ body.theme-light .field textarea {
 }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold); outline: none; }
 .field textarea { resize: vertical; min-height: 118px; }
-.field select option { background: #121212; color: #E6E1DC; }
-.field__hint { font-size: 11.5px; color: rgba(230, 225, 220, .5); }
+.field select option { background: #121212; color: #F4E4CC; }
+.field__hint { font-size: 11.5px; color: rgba(244, 228, 204, .5); }
 
 .file-drop {
   border: 1px dashed rgba(197, 160, 89, .45); padding: 24px; text-align: center;
@@ -732,14 +760,14 @@ body.theme-light .map iframe { filter: grayscale(.3); }
 .site-footer__tag { color: var(--gold); font-style: italic; font-family: var(--display); font-size: 1.1rem; }
 .site-footer h3 { font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
 .site-footer ul { display: grid; gap: 9px; }
-.site-footer li a, .site-footer address a { color: rgba(230, 225, 220, .68); font-size: 14px; transition: color .25s; }
+.site-footer li a, .site-footer address a { color: rgba(244, 228, 204, .68); font-size: 14px; transition: color .25s; }
 .site-footer li a:hover, .site-footer address a:hover { color: var(--gold); }
-.site-footer address { font-style: normal; font-size: 14px; color: rgba(230, 225, 220, .68); line-height: 1.9; }
+.site-footer address { font-style: normal; font-size: 14px; color: rgba(244, 228, 204, .68); line-height: 1.9; }
 .site-footer__bar {
   margin-top: clamp(40px, 5vw, 72px); border-top: 1px solid var(--gold-soft);
   padding: 22px 0; display: flex; flex-wrap: wrap; gap: 12px 24px;
   align-items: center; justify-content: space-between;
-  font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(230, 225, 220, .5);
+  font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(244, 228, 204, .5);
 }
 
 /* --------------------------------------------------------------------------
