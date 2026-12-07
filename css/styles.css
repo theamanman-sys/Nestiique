@@ -38,30 +38,29 @@
 
 /* Semantic colours flip per page theme */
 body.theme-dark {
-  --page-bg:   var(--black);
+  --page-bg:   var(--burgundy);
   --page-fg:   var(--beige);
-  --muted:     rgba(244, 228, 204, .62);
-  --line:      var(--gold-soft);
-  --card-bg:   var(--black-700);
+  --muted:     rgba(244, 228, 204, .72);
+  --line:      rgba(197, 160, 89, .35);
+  --card-bg:   #4A0E1A;
   --card-fg:   var(--beige);
-  --card-line: rgba(197, 160, 89, .22);
-  --chrome-bg: rgba(11, 11, 11, .82);
-  --chip-bg:   rgba(197, 160, 89, .08);
+  --card-line: rgba(197, 160, 89, .28);
+  --chrome-bg: rgba(74, 14, 26, .9);
+  --chip-bg:   rgba(197, 160, 89, .1);
 }
 body.theme-light {
   --page-bg:   var(--beige);
-  --page-fg:   var(--black);
-  --muted:     rgba(11, 11, 11, .62);
-  --line:      rgba(11, 11, 11, .16);
-  --card-bg:   var(--black);
+  --page-fg:   #1A120E;
+  --muted:     rgba(26, 18, 14, .68);
+  --line:      rgba(107, 20, 38, .18);
+  --card-bg:   var(--burgundy);
   --card-fg:   var(--beige);
-  --card-line: rgba(197, 160, 89, .45);
-  --chrome-bg: rgba(244, 228, 204, .86);
-  --chip-bg:   rgba(11, 11, 11, .05);
+  --card-line: rgba(197, 160, 89, .35);
+  --chrome-bg: rgba(244, 228, 204, .9);
+  --chip-bg:   rgba(107, 20, 38, .06);
 }
 
-/* Beige pages keep dark cards/panels. Their contents must stay light so they
-   don't inherit the page's black text colour and disappear. */
+/* Beige pages keep burgundy cards/panels. Their contents must stay light. */
 body.theme-light .card:not(.card--light) .body-text,
 body.theme-light .card:not(.card--light) .lead,
 body.theme-light .qr-panel .body-text,
@@ -69,7 +68,7 @@ body.theme-light .qr-panel .lead,
 body.theme-light dialog.modal .body-text,
 body.theme-light dialog.modal .lead,
 body.theme-light .cart__empty {
-  color: rgba(244, 228, 204, .7);
+  color: rgba(244, 228, 204, .76);
 }
 body.theme-light .card:not(.card--light) .btn--outline,
 body.theme-light .qr-panel .btn--outline,
@@ -169,7 +168,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn--primary:hover { background: var(--burgundy-d); }
 .btn--outline { background: transparent; color: var(--page-fg); border-color: var(--gold-soft); }
 .btn--outline:hover { border-color: var(--gold); color: var(--gold); }
-.btn--gold { background: var(--gold); color: var(--black); border-color: var(--gold); }
+.btn--gold { background: var(--gold); color: #2A0810; border-color: var(--gold); }
 .btn--gold:hover { background: var(--gold-dim); border-color: var(--gold-dim); }
 .btn--sm { padding: 11px 20px; font-size: 10px; }
 .btn--block { width: 100%; }
@@ -311,8 +310,8 @@ body.is-locked .nav-toggle span:nth-child(3) { transform: translateY(-5px) rotat
 .hero__scrim {
   position: absolute; inset: 0; z-index: 1;
   background:
-    radial-gradient(120% 90% at 50% 45%, rgba(11,11,11,.35) 0%, rgba(11,11,11,.82) 62%, rgba(11,11,11,.96) 100%),
-    linear-gradient(180deg, rgba(11,11,11,.7) 0%, rgba(11,11,11,.2) 40%, rgba(11,11,11,.9) 100%);
+    radial-gradient(120% 90% at 50% 45%, rgba(74,14,26,.35) 0%, rgba(74,14,26,.82) 62%, rgba(74,14,26,.96) 100%),
+    linear-gradient(180deg, rgba(74,14,26,.7) 0%, rgba(74,14,26,.2) 40%, rgba(74,14,26,.9) 100%);
 }
 /* Beige pages keep the landing hero in the same palette as the rest of the site */
 body.theme-light .hero__bg img { opacity: .22; }
@@ -425,8 +424,8 @@ body.theme-light .hero--emblem .hero__scrim {
 .card .btn { align-self: flex-start; margin-top: auto; }
 
 .card--light {
-  background: rgba(11, 11, 11, .04); color: var(--page-fg);
-  border-color: rgba(11, 11, 11, .14);
+  background: rgba(107, 20, 38, .04); color: var(--page-fg);
+  border-color: rgba(107, 20, 38, .2);
 }
 .card--light .card__text { color: var(--muted); }
 .card--burgundy { background: var(--burgundy); border-color: var(--burgundy); }
@@ -434,7 +433,7 @@ body.theme-light .hero--emblem .hero__scrim {
 
 /* Split (image + copy) */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
-.split__media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--black-700); border: 1px solid var(--card-line); }
+.split__media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #4A0E1A; border: 1px solid var(--card-line); }
 .split__media img { width: 100%; height: 100%; object-fit: cover; }
 .split--reverse .split__media { order: 2; }
 
@@ -476,10 +475,10 @@ body.theme-light .hero--emblem .hero__scrim {
 .strip {
   border-block: 1px solid var(--line);
   padding: 22px 0; overflow: hidden;
-  background: var(--black);
+  background: var(--burgundy);
   color: var(--beige);
 }
-body.theme-light .strip { background: var(--black); color: var(--beige); }
+body.theme-light .strip { background: var(--burgundy); color: var(--beige); }
 .strip__track { display: flex; gap: 56px; justify-content: center; flex-wrap: wrap; }
 .strip__item {
   font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold);
@@ -549,7 +548,7 @@ body.theme-light .strip { background: var(--black); color: var(--beige); }
 }
 .product:hover { border-color: var(--gold); }
 .product[hidden] { display: none !important; }
-.product__media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--black-800); }
+.product__media { aspect-ratio: 4 / 3; overflow: hidden; background: #3D0C16; }
 .product__media img { width: 100%; height: 100%; object-fit: cover; }
 .product__body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .product__tag {
@@ -571,7 +570,7 @@ body.theme-light .strip { background: var(--black); color: var(--beige); }
 .cart-toggle:hover { background: var(--burgundy-d); }
 .cart-toggle .count {
   display: inline-grid; place-items: center; min-width: 21px; height: 21px;
-  background: var(--gold); color: var(--black); border-radius: 50%;
+  background: var(--gold); color: #2A0810; border-radius: 50%;
   font-size: 11px; letter-spacing: 0; margin-left: 8px; padding: 0 5px;
 }
 
@@ -580,7 +579,7 @@ dialog.cart {
   width: min(420px, 100vw); max-width: 100vw; max-height: 100vh;
   margin: 0; padding: 0; border: 0;
   border-left: 1px solid var(--gold-soft);
-  background: var(--black); color: var(--beige);
+  background: #4A0E1A; color: var(--beige);
   overflow: hidden;
 }
 dialog.cart[open] { display: flex; flex-direction: column; animation: slideIn .4s var(--ease); }
@@ -691,7 +690,7 @@ dialog.modal {
   max-height: calc(100vh - 48px);
   margin: auto; padding: 0; border: 0;
   border: 1px solid var(--gold-soft);
-  background: var(--black); color: var(--beige);
+  background: #4A0E1A; color: var(--beige);
   overflow: auto;
 }
 dialog.modal[open] { animation: modalIn .4s var(--ease); }
@@ -713,7 +712,7 @@ dialog.modal::backdrop { background: rgba(0, 0, 0, .8); backdrop-filter: blur(4p
    -------------------------------------------------------------------------- */
 .map {
   position: relative; aspect-ratio: 16 / 10; overflow: hidden;
-  border: 1px solid var(--card-line); background: var(--black-800);
+  border: 1px solid var(--card-line); background: #3D0C16;
 }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(.55) contrast(1.05); }
 body.theme-light .map iframe { filter: grayscale(.3); }
@@ -730,7 +729,7 @@ body.theme-light .map iframe { filter: grayscale(.3); }
   border: 1px solid var(--gold-soft); color: var(--gold);
   transition: background .3s, border-color .3s, color .3s;
 }
-.socials a:hover { background: var(--gold); border-color: var(--gold); color: var(--black); }
+.socials a:hover { background: var(--gold); border-color: var(--gold); color: #2A0810; }
 .socials svg { width: 18px; height: 18px; }
 
 /* QR block (page 7) */
@@ -750,7 +749,7 @@ body.theme-light .map iframe { filter: grayscale(.3); }
    15. Footer
    -------------------------------------------------------------------------- */
 .site-footer {
-  background: var(--black); color: var(--beige);
+  background: #4A0E1A; color: var(--beige);
   border-top: 1px solid var(--gold-soft);
   padding: clamp(56px, 7vw, 96px) 0 0;
 }
