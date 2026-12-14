@@ -746,6 +746,32 @@ body.theme-light .map iframe { filter: grayscale(.3); }
 .qr-panel__code img { width: 100%; height: 100%; object-fit: contain; }
 
 /* --------------------------------------------------------------------------
+   9b. Image destination tiles (front page)
+   -------------------------------------------------------------------------- */
+.tile-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 42px; }
+.tile {
+  position: relative; display: block; overflow: hidden; min-height: 340px;
+  border: 1px solid var(--card-line); background: #3D0C16; isolation: isolate;
+}
+.tile img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  filter: saturate(.72) brightness(.72); transition: transform .7s var(--ease), filter .5s var(--ease);
+}
+.tile:hover img, .tile:focus-visible img { transform: scale(1.04); filter: saturate(.88) brightness(.82); }
+.tile__shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(42,8,16,.12) 0%, rgba(42,8,16,.18) 35%, rgba(42,8,16,.78) 100%);
+}
+.tile__body {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 24px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.tile__eyebrow { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+.tile__title { font-family: var(--display); font-size: clamp(1.5rem, 2.4vw, 2rem); color: var(--beige); line-height: 1.1; }
+.tile__cta { font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(244,228,204,.82); margin-top: 6px; }
+.tile__cta::after { content: " ->"; color: var(--gold); }
+
+/* --------------------------------------------------------------------------
    15. Footer
    -------------------------------------------------------------------------- */
 .site-footer {
@@ -789,6 +815,7 @@ body.theme-light .map iframe { filter: grayscale(.3); }
 @media (max-width: 1040px) {
   .grid--4, .catalog { grid-template-columns: repeat(2, 1fr); }
   .site-footer__top { grid-template-columns: repeat(2, 1fr); }
+  .tile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -803,7 +830,8 @@ body.theme-light .map iframe { filter: grayscale(.3); }
 }
 
 @media (max-width: 560px) {
-  .catalog, .grid--4, .contact-grid, .site-footer__top { grid-template-columns: 1fr; }
+  .catalog, .grid--4, .contact-grid, .site-footer__top, .tile-grid { grid-template-columns: 1fr; }
+  .tile { min-height: 280px; }
   .btn-row { flex-direction: column; align-items: stretch; }
   .btn { width: 100%; }
   .cart-toggle { left: 0; right: 0; bottom: 0; width: 100%; text-align: center; }
