@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Coffee House &amp; Bakery — NESTIIQUE</title>
-<meta name="description" content="Precision Brews &amp; Artisan Confectionery. Master-planned specialty coffee, fresh morning viennoiserie and daily artisan breads, engineered for the senses." />
-<meta name="theme-color" content="#F4E4CC" />
+<title>House I: Coffee House & Bakery | NESTIIQUE</title>
+<meta name="description" content="Mornings before the city gets loud. Single-origin Ethiopian coffee and naturally leavened bread." />
+<meta name="theme-color" content="#FBF9F4" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="House I: Coffee House & Bakery | NESTIIQUE" />
+<meta property="og:description" content="Mornings before the city gets loud. Single-origin Ethiopian coffee and naturally leavened bread." />
+<meta property="og:image" content="assets/img/hero-emblem.png" />
 <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -17,45 +23,50 @@
 <a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header" id="siteHeader">
+  <div class="header-top">
+    <div class="wrap header-top__inner">
+      <span>Ayat &middot; Addis Ababa</span>
+      <a class="js-reserve" href="reservations.html">Reservations</a>
+    </div>
+  </div>
   <div class="site-header__inner">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
     <a class="brand" href="index.html" aria-label="NESTIIQUE home">
       <img class="brand__logo" src="assets/img/logo.png" alt="NESTIIQUE" width="800" height="800" decoding="async" />
     </a>
-
     <nav class="nav" aria-label="Primary">
-      <a href="index.html">Welcome</a>
-      <a href="coffee.html" aria-current="page">Coffee</a>
-      <a href="cakes.html">Cakes</a>
-      <a href="chicken.html">Chicken House</a>
-      <a href="events.html">Events</a>
-      <a href="market.html">Market</a>
+      <a href="index.html">Home</a>
+      <a href="houses.html">The Houses</a>
+      <a href="menu.html">The Menu</a>
+      <a href="philosophy.html">Our Story</a>
+      <a href="events.html">Private Events</a>
+      <a class="js-reserve" href="reservations.html">Reserve</a>
     </nav>
-
-    <nav class="nav" aria-label="Secondary">
-      <a class="btn btn--sm btn--primary js-reserve" href="#main">Reserve</a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    <a class="header-market" href="market.html">Market &amp; Shop</a>
   </div>
 </header>
-
 <div class="mobile-menu" id="mobileMenu" hidden>
   <nav aria-label="Mobile">
     <ul>
-      <li><a href="index.html">Welcome</a></li>
-      <li><a href="coffee.html">House 1 &mdash; Coffee House &amp; Bakery</a></li>
-      <li><a href="cakes.html">House 2 &mdash; Personalized Cakes</a></li>
-      <li><a href="chicken.html">House 3 &mdash; The Chicken House</a></li>
-      <li><a href="organics.html">House 4 &mdash; Organic Shop</a></li>
-      <li><a href="events.html">House 5 &mdash; Events &amp; Catering</a></li>
+      <li><a href="index.html">01 &mdash; Welcome</a></li>
+      <li><a href="philosophy.html">02 &mdash; Our Philosophy</a></li>
+      <li><a href="houses.html">03 &mdash; Explore the Houses</a></li>
+      <li><a href="coffee.html">04 &mdash; House I: Coffee House &amp; Bakery</a></li>
+      <li><a href="cakes.html">05 &mdash; House II: Personalized Cakes</a></li>
+      <li><a href="chicken.html">06 &mdash; House III: Chicken House</a></li>
+      <li><a href="organics.html">07 &mdash; House IV: Organic Shop</a></li>
+      <li><a href="events.html">08 &mdash; House V: Events &amp; Catering</a></li>
+      <li><a href="reservations.html">09 &mdash; The Inquiry</a></li>
+      <li><a href="visit.html">10 &mdash; Visit &amp; Connect</a></li>
+      <li><a href="menu.html">Full Menu</a></li>
       <li><a href="scan.html">Scan &amp; Shop</a></li>
       <li><a href="market.html">Collection &amp; Market</a></li>
-      <li><a href="menu.html">Full Menu</a></li>
-      <li><a href="about.html">Philosophy</a></li>
-      <li><a href="account.html">Visit &amp; Connect</a></li>
+      <li><a href="about.html">The Blueprint</a></li>
+      <li><a href="account.html">Concierge Portal</a></li>
     </ul>
-    <a class="btn btn--primary js-reserve" href="#main">Reserve a Table</a>
+    <a class="btn btn--primary js-reserve" href="reservations.html">Reserve a Table</a>
     <p class="mobile-menu__contact">
       <a href="tel:+251908545032">+251 908 54 6032</a><br />
       Ayat, Next to Noah Real Estate, Addis Ababa, Ethiopia
@@ -64,89 +75,35 @@
 </div>
 
 <main id="main">
-
-  <section class="pagehero">
-    <div class="pagehero__bg"><img src="assets/img/Backgrounds/coffee1.jpeg" alt="" /></div>
-    <div class="wrap pagehero__inner">
-      <span class="eyebrow">House 1 / Coffee House &amp; Bakery</span>
-      <h1 class="display display--lg">Coffee House &amp; Bakery</h1>
-      <p class="display" style="font-style:italic;color:var(--gold);font-size:clamp(1.15rem,2.4vw,1.7rem);margin-top:14px">Precision Brews &amp; Artisan Confectionery</p>
-      <p class="lead">
-        The heartbeat of the physical space. From master-planned specialty coffee to fresh morning
-        viennoiserie and daily artisan breads, every detail is engineered for the senses.
-      </p>
-      <div class="pagehero__meta">
-        <span>Open daily 08:00 – 21:00</span>
-        <span>Fresh bake from 07:30</span>
-        <span>Single origin, rotating</span>
+<section class="mp-house-page">
+    <div class="mp-house-page__eyebrow">The Houses / House I &mdash; Coffee House &amp; Bakery</div>
+    <div class="mp-house-page__split">
+      <div class="mp-house-page__media">
+        <img src="assets/img/Backgrounds/coffee1.jpeg" alt="Coffee House and Bakery at NESTIIQUE" />
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <span class="eyebrow">Core Offerings</span>
-      <h2 class="display display--md">Two disciplines, one counter.</h2>
-
-      <div class="grid grid--2" style="margin-top:48px">
-        <article class="card reveal">
-          <span class="card__num">01</span>
-          <h3 class="card__title">Specialty Coffee</h3>
-          <p class="card__text">Precision-pulled coffee, signature macchiatos, and botanical elixirs.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__num">02</span>
-          <h3 class="card__title">The Daily Bakery</h3>
-          <p class="card__text">Freshly baked artisanal breads, pastries, and refined sweets.</p>
-        </article>
-      </div>
-
-      <div class="btn-row">
-        <a class="btn btn--primary" href="menu.html">View Coffee &amp; Bakery Menu</a>
-        <a class="btn btn--outline" href="market.html#catalog">Shop Signature Coffee</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tight">
-    <div class="wrap">
-      <div class="split">
-        <div class="reveal">
-          <span class="eyebrow">The Bar</span>
-          <h2 class="display display--md">Signature Counter Selection</h2>
-          <p class="body-text" style="margin-top:18px">
-            All Price are VAT Inclusive &amp; Service Charge. Six from the drinks list — the full
-            hot and cold selection lives in the menu.
-          </p>
-
-          <ul class="feature-list" style="margin-top:30px">
-            <li><span class="tick">01</span><div><h3>Espresso</h3></div><span class="menu-price">150 Birr</span></li>
-            <li><span class="tick">02</span><div><h3>Cappuccino</h3></div><span class="menu-price">240 Birr</span></li>
-            <li><span class="tick">03</span><div><h3>Macchiato</h3></div><span class="menu-price">120 Birr</span></li>
-            <li><span class="tick">04</span><div><h3>Special Tea</h3></div><span class="menu-price">240 Birr</span></li>
-            <li><span class="tick">05</span><div><h3>Fasting Macchiato</h3></div><span class="menu-price">170 Birr</span></li>
-            <li><span class="tick">06</span><div><h3>Ice Latte</h3></div><span class="menu-price">160 Birr</span></li>
-          </ul>
+      <div class="mp-house-page__panel reveal">
+        <span class="mp-house-page__tag">House I</span>
+        <h1 class="mp-house-page__title">Coffee House & Bakery</h1>
+        <p class="mp-house-page__sub">Mornings before the city gets loud.</p>
+        <p class="mp-house-page__body">Our bakery begins before dawn, pulling naturally leavened sourdough, pain au chocolat, and laminated pastries from the stone hearth. Paired with single-origin Ethiopian coffees roasted on-site and brewed with patient precision. A room designed for early thought, warm bread, and the quiet ritual of waking up.</p>
+        
+        <div class="mp-house-page__list">
+          <div class="mp-house-page__item"><div><strong>Ethiopian Single-Origin Pour Over</strong></div></div>
+          <div class="mp-house-page__item"><div><strong>House Sourdough Loaf</strong></div></div>
+          <div class="mp-house-page__item"><div><strong>Croissant au Beurre</strong></div></div>
+          <div class="mp-house-page__item"><div><strong>Pistachio Cardamom Bun</strong></div></div>
+          <div class="mp-house-page__item"><div><strong>Cold Brew &amp; Cardamom Infusion</strong></div></div>
         </div>
-        <div class="split__media reveal">
-          <img src="assets/img/bakery.svg" alt="Fresh artisan bakes from the NESTIIQUE daily bakery" loading="lazy" />
+        <div class="btn-row mp-house-page__actions">
+          <a class="btn btn--primary" href="menu.html#coffee">View Bakery Menu</a>
         </div>
       </div>
     </div>
+    <div class="wrap"><div class="mp__folio">
+        <span>04 / 10 &mdash; House I: Coffee &amp; Bakery</span>
+        <a href="cakes.html">Next: House II &rarr;</a>
+      </div></div>
   </section>
-
-  <section class="section section--tight">
-    <div class="wrap">
-      <div class="quote reveal">
-        <span class="quote__mark" aria-hidden="true">&ldquo;</span>
-        <p class="quote__text">Every bake leaves the oven at seven-thirty.</p>
-        <div class="btn-row" style="justify-content:center">
-          <a class="btn btn--primary" href="menu.html">View Coffee &amp; Bakery Menu</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
@@ -154,40 +111,45 @@
     <div class="site-footer__top">
       <div>
         <h2 class="site-footer__title">Nestiique</h2>
-        <p class="site-footer__tag">Nestiique Cafe & Co.</p>
+        <p class="site-footer__tag">Nestiique Cafe &amp; Co.</p>
         <p style="margin-top:16px;color:rgba(244,228,204,.6);font-size:14px;max-width:34ch">
-          Coffee house, bakery, chicken house and organic provisions — engineered as one system.
+          Coffee house, bakery, chicken house and organic provisions &mdash; engineered as one system.
         </p>
         <div class="socials" aria-label="Social media">
-          <a href="#" aria-label="Instagram (TODO — add your handle)" title="TODO: add Instagram link">
+          <a href="https://www.instagram.com/nestiique" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
           </a>
-          <a href="#" aria-label="TikTok (TODO — add your handle)" title="TODO: add TikTok link">
+          <a href="https://www.tiktok.com/@nestiique" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 6.5c.8 2.2 2.6 3.5 5 3.7"/></svg>
           </a>
-          <a href="#" aria-label="Telegram (TODO — add your handle)" title="TODO: add Telegram link">
+          <a href="https://t.me/nestiique" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 2-4 6 4z"/><path d="M9 13 21 4"/></svg>
           </a>
         </div>
       </div>
       <div>
-        <h3>Explore</h3>
+        <h3>The Ten Pages</h3>
         <ul>
-          <li><a href="coffee.html">House 1 &mdash; Coffee House &amp; Bakery</a></li>
-          <li><a href="cakes.html">House 2 &mdash; Personalized Cakes</a></li>
-          <li><a href="chicken.html">House 3 &mdash; The Chicken House</a></li>
-          <li><a href="organics.html">House 4 &mdash; Organic Shop</a></li>
-          <li><a href="events.html">House 5 &mdash; Events &amp; Catering</a></li>
-          <li><a href="menu.html">Full Menu</a></li>
+          <li><a href="index.html">01 &mdash; Welcome</a></li>
+          <li><a href="philosophy.html">02 &mdash; Our Philosophy</a></li>
+          <li><a href="houses.html">03 &mdash; The Houses</a></li>
+          <li><a href="coffee.html">04 &mdash; Coffee House &amp; Bakery</a></li>
+          <li><a href="cakes.html">05 &mdash; Personalized Cakes</a></li>
+          <li><a href="chicken.html">06 &mdash; Chicken House</a></li>
+          <li><a href="organics.html">07 &mdash; Organic Shop</a></li>
+          <li><a href="events.html">08 &mdash; Events &amp; Catering</a></li>
+          <li><a href="reservations.html">09 &mdash; The Inquiry</a></li>
+          <li><a href="visit.html">10 &mdash; Visit &amp; Connect</a></li>
         </ul>
       </div>
       <div>
         <h3>Experience</h3>
         <ul>
-          <li><a href="scan.html">Scan &amp; Shop</a></li>
+          <li><a href="menu.html">Full Menu (88 items)</a></li>
           <li><a href="market.html">Collection &amp; Market</a></li>
-          <li><a href="about.html">Philosophy</a></li>
-          <li><a href="account.html">Visit &amp; Connect</a></li>
+          <li><a href="scan.html">Scan &amp; Shop</a></li>
+          <li><a href="about.html">The Blueprint</a></li>
+          <li><a href="account.html">Concierge Portal</a></li>
         </ul>
       </div>
       <div>
@@ -197,12 +159,12 @@
           Addis Ababa, Ethiopia<br /><br />
           <a href="tel:+251908545032">+251 908 54 6032</a><br />
           <a href="mailto:concierge@nestiique.com">concierge@nestiique.com</a><br /><br />
-          Mon – Sun &middot; 08:00 – 21:00
+          Mon &ndash; Sun &middot; 08:00 &ndash; 21:00
         </address>
       </div>
     </div>
     <div class="site-footer__bar">
-      <span>© 2026 NESTIIQUE. Nestiique Cafe & Co. All Rights Reserved.</span>
+      <span>&copy; 2026 Nestiique. Nestiique Cafe &amp; Co. All Rights Reserved.</span>
       <span>Ayat, Next to Noah Real Estate, Addis Ababa, Ethiopia</span>
     </div>
   </div>

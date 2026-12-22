@@ -437,4 +437,23 @@
 
     render();
   })();
+
+  /* ======================================================================
+     Reservation prefill from query string (e.g. ?occasion=Custom%20Cake)
+     ====================================================================== */
+  (function prefillReservation() {
+    const params = new URLSearchParams(location.search);
+    const occasion = params.get("occasion");
+    if (!occasion) return;
+    const select = $("#inq-occasion");
+    if (select) {
+      const match = Array.from(select.options).find(function (o) {
+        return o.value.toLowerCase() === occasion.toLowerCase();
+      });
+      if (match) {
+        select.value = match.value;
+        select.scrollIntoView({ block: "center" });
+      }
+    }
+  })();
 })();
