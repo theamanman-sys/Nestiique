@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>NESTIIQUE — Nestiique Cafe & Co</title>
+<title>NESTIIQUE - Nestiique Cafe &amp; Co</title>
 <meta name="description" content="NESTIIQUE is an uncompromising intersection of precision-crafted coffee house culture, artisan baking, organic provisions and integrated digital commerce." />
 <meta name="theme-color" content="#0B0B0B" />
 <meta name="robots" content="index, follow" />
 
 <meta property="og:type" content="website" />
-<meta property="og:title" content="NESTIIQUE — Nestiique Cafe & Co" />
+<meta property="og:title" content="NESTIIQUE - Nestiique Cafe &amp; Co" />
 <meta property="og:description" content="Precision-crafted coffee, artisan baking, organic provisions and integrated digital commerce." />
 <meta property="og:image" content="assets/img/hero.svg" />
 
@@ -36,11 +36,11 @@
     </a>
 
     <nav class="nav" aria-label="Primary">
-      <a href="index.html" aria-current="page">Home</a>
+      <a href="index.html" aria-current="page">Welcome</a>
+      <a href="about.html">Philosophy</a>
       <a href="coffee.html">Coffee</a>
       <a href="cakes.html">Cakes</a>
       <a href="chicken.html">Chicken House</a>
-      <a href="events.html">Events</a>
       <a href="market.html">Market</a>
     </nav>
 
@@ -56,17 +56,17 @@
 <div class="mobile-menu" id="mobileMenu" hidden>
   <nav aria-label="Mobile">
     <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="coffee.html">Coffee House &amp; Bakery</a></li>
-      <li><a href="cakes.html">Personalized Cakes</a></li>
-      <li><a href="chicken.html">The Chicken House</a></li>
-      <li><a href="organics.html">NESTIIQUE Organics</a></li>
-      <li><a href="events.html">Catering &amp; Events</a></li>
-      <li><a href="scan.html">Scan &amp; Shop</a></li>
-      <li><a href="market.html">Collection &amp; Market</a></li>
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="about.html">Philosophy</a></li>
+      <li><a href="coffee.html">House 1 &mdash; Coffee House &amp; Bakery</a></li>
+      <li><a href="cakes.html">House 2 &mdash; Personalized Cakes</a></li>
+      <li><a href="chicken.html">House 3 &mdash; The Chicken House</a></li>
+      <li><a href="organics.html">House 4 &mdash; Organic Shop</a></li>
+      <li><a href="events.html">House 5 &mdash; Events &amp; Catering</a></li>
       <li><a href="menu.html">Full Menu</a></li>
-      <li><a href="about.html">The Blueprint</a></li>
-      <li><a href="account.html">Concierge Portal</a></li>
+      <li><a href="market.html">Collection &amp; Market</a></li>
+      <li><a href="scan.html">Scan &amp; Shop</a></li>
+      <li><a href="account.html">Visit &amp; Connect</a></li>
     </ul>
     <a class="btn btn--primary js-reserve" href="#main">Reserve a Table</a>
     <p class="mobile-menu__contact">
@@ -78,7 +78,7 @@
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
+  <!-- ============ 1. WELCOME / HERO ============ -->
   <section class="hero hero--emblem">
     <div class="hero__bg">
       <img src="assets/img/hero-emblem.png" alt="" />
@@ -86,133 +86,54 @@
     <div class="hero__scrim" aria-hidden="true"></div>
 
     <div class="wrap hero__inner hero__inner--emblem">
+      <h1 class="sr-only">NESTIIQUE &mdash; Nestiique Cafe &amp; Co</h1>
       <div class="btn-row anim-rise anim-rise--4">
-        <a class="btn btn--primary" href="coffee.html">Enter the Ecosystem</a>
-        <a class="btn btn--outline" href="menu.html">Explore the Offerings</a>
+        <a class="btn btn--primary" href="#houses">Explore the Houses</a>
+        <a class="btn btn--outline js-reserve" href="#main">The Inquiry</a>
         <a class="btn btn--gold" href="menu.html">View the Full Menu</a>
       </div>
     </div>
 
-    <a class="hero__scroll" href="#pillars" aria-label="Scroll to the brand pillars">
+    <a class="hero__scroll" href="#philosophy" aria-label="Scroll to philosophy">
       <span class="hero__scroll-line" aria-hidden="true"></span>
       <span class="hero__scroll-text">Scroll</span>
     </a>
   </section>
 
-  <!-- ============ CORE PILLARS ============ -->
-  <section class="section" id="pillars">
-    <div class="wrap">
-      <span class="eyebrow">The Architecture</span>
-      <h2 class="display display--lg">The Architecture of the Brand</h2>
-      <p class="lead" style="margin-top:24px">
-        Three disciplines operate as one continuous system. Each is engineered to the same
-        standard, and each feeds the others.
-      </p>
-
-      <div class="grid grid--3" style="margin-top:56px">
-        <article class="card reveal">
-          <span class="card__num">01</span>
-          <h3 class="card__title">Coffee House &amp; Bakery</h3>
-          <p class="card__text">Precision-brewed coffee and fresh artisan bakes crafted with absolute ingredient standards.</p>
-          <a class="btn btn--outline" href="coffee.html">Explore</a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__num">02</span>
-          <h3 class="card__title">Personalized Cakes &amp; Chicken House</h3>
-          <p class="card__text">Bespoke architectural cakes for milestones and elevated, high-grade fast-casual dining.</p>
-          <div class="btn-row" style="margin-top:auto;gap:10px">
-            <a class="btn btn--outline" href="cakes.html">Cakes</a>
-            <a class="btn btn--outline" href="chicken.html">Chicken</a>
-          </div>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__num">03</span>
-          <h3 class="card__title">Organics, Catering &amp; Events</h3>
-          <p class="card__text">Pure organic provisions, white-glove catering, and full-service private event production.</p>
-          <div class="btn-row" style="margin-top:auto;gap:10px">
-            <a class="btn btn--outline" href="organics.html">Organics</a>
-            <a class="btn btn--outline" href="events.html">Events</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ STRIP ============ -->
-  <div class="strip">
-    <div class="strip__track">
-      <span class="strip__item">Precision Brews</span>
-      <span class="strip__item">Artisan Confectionery</span>
-      <span class="strip__item">Elevated Fast-Casual</span>
-      <span class="strip__item">Organic Provisions</span>
-      <span class="strip__item">White-Glove Catering</span>
-      <span class="strip__item">Scan &amp; Shop</span>
-    </div>
-  </div>
-
-  <!-- ============ FOUR HOUSES ============ -->
-  <section class="section">
+  <!-- ============ 2. PHILOSOPHY ============ -->
+  <section class="section" id="philosophy">
     <div class="wrap">
       <div class="split">
         <div class="split__media reveal">
           <img src="assets/img/Backgrounds/interior1.jpeg" alt="Inside the NESTIIQUE space" loading="lazy" />
         </div>
         <div class="reveal">
-          <span class="eyebrow">Four Houses, One System</span>
-          <h2 class="display display--md">Every discipline is reachable in a single visit.</h2>
+          <span class="eyebrow">02 / Philosophy</span>
+          <h2 class="display display--md">A house built on precision, warmth, and craft.</h2>
           <p class="body-text" style="margin-top:20px">
-            Sit down for coffee and viennoiserie, order from the Chicken House, commission a cake
-            for a milestone, or take a tray of organic provisions home. The table is the only
-            navigation you need.
+            NESTIIQUE brings coffee, baking, food, organics, and celebration into one living system.
+            Every detail is considered &mdash; from the cup in your hand to the table you gather around.
           </p>
-          <ul class="feature-list" style="margin-top:30px">
-            <li>
-              <span class="tick">01</span>
-              <div>
-                <h3>Coffee House &amp; Bakery</h3>
-                <p>Master-planned specialty coffee, fresh morning viennoiserie and daily artisan breads.</p>
-              </div>
-            </li>
-            <li>
-              <span class="tick">02</span>
-              <div>
-                <h3>Personalized Cakes</h3>
-                <p>Architecturally styled custom cakes, designed entirely to order.</p>
-              </div>
-            </li>
-            <li>
-              <span class="tick">03</span>
-              <div>
-                <h3>The Chicken House</h3>
-                <p>Elevated fast-casual execution built on premium, clean ingredients.</p>
-              </div>
-            </li>
-            <li>
-              <span class="tick">04</span>
-              <div>
-                <h3>Organics &amp; Events</h3>
-                <p>Cold-pressed provisions, wellness elixirs and full-service event production.</p>
-              </div>
-            </li>
-          </ul>
+          <p class="body-text">
+            We believe a place can be both elevated and welcoming: a cafe, a kitchen, and a market
+            that feels personal every time you walk in.
+          </p>
           <div class="btn-row">
-            <a class="btn btn--primary" href="menu.html">View the Full Menu</a>
-            <a class="btn btn--outline" href="scan.html">How the Table Works</a>
+            <a class="btn btn--primary" href="about.html">Read the Philosophy</a>
+            <a class="btn btn--outline" href="account.html">Visit &amp; Connect</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ DESTINATIONS ============ -->
-  <section class="section section--tight" id="destinations">
+  <!-- ============ 3. EXPLORE THE HOUSES ============ -->
+  <section class="section section--tight" id="houses">
     <div class="wrap">
-      <span class="eyebrow">Every Part, Reachable</span>
-      <h2 class="display display--lg">Step into every corner of NESTIIQUE.</h2>
+      <span class="eyebrow">03 / Explore the Houses</span>
+      <h2 class="display display--lg">Every house. One destination.</h2>
       <p class="lead" style="margin-top:24px">
-        From the coffee bar to the kitchen, the menu to the market — every part of the house is one tap away.
+        Step into each part of NESTIIQUE &mdash; from the coffee bar to the kitchen, the market, and the table.
       </p>
 
       <div class="tile-grid">
@@ -220,7 +141,7 @@
           <img src="assets/img/Backgrounds/coffee1.jpeg" alt="Coffee House and Bakery at NESTIIQUE" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">01 / Coffee</span>
+            <span class="tile__eyebrow">House 1</span>
             <h3 class="tile__title">Coffee House &amp; Bakery</h3>
             <span class="tile__cta">Explore</span>
           </div>
@@ -230,7 +151,7 @@
           <img src="assets/img/Backgrounds/wallinside.jpeg" alt="Personalized cakes at NESTIIQUE" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">02 / Cakes</span>
+            <span class="tile__eyebrow">House 2</span>
             <h3 class="tile__title">Personalized Cakes</h3>
             <span class="tile__cta">Explore</span>
           </div>
@@ -240,28 +161,28 @@
           <img src="assets/img/Backgrounds/bar2.jpeg" alt="The Chicken House at NESTIIQUE" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">03 / Chicken House</span>
+            <span class="tile__eyebrow">House 3</span>
             <h3 class="tile__title">The Chicken House</h3>
             <span class="tile__cta">Explore</span>
           </div>
         </a>
 
         <a class="tile reveal" href="organics.html">
-          <img src="assets/img/Backgrounds/wall1.jpeg" alt="NESTIIQUE Organics" loading="lazy" />
+          <img src="assets/img/Backgrounds/wall1.jpeg" alt="NESTIIQUE Organic Shop" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">04 / Organics</span>
-            <h3 class="tile__title">NESTIIQUE Organics</h3>
+            <span class="tile__eyebrow">House 4</span>
+            <h3 class="tile__title">Organic Shop</h3>
             <span class="tile__cta">Explore</span>
           </div>
         </a>
 
         <a class="tile reveal" href="events.html">
-          <img src="assets/img/Backgrounds/waiters.jpeg" alt="Catering and events at NESTIIQUE" loading="lazy" />
+          <img src="assets/img/Backgrounds/waiters.jpeg" alt="Events and Catering at NESTIIQUE" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">05 / Events</span>
-            <h3 class="tile__title">Catering &amp; Events</h3>
+            <span class="tile__eyebrow">House 5</span>
+            <h3 class="tile__title">Events &amp; Catering</h3>
             <span class="tile__cta">Explore</span>
           </div>
         </a>
@@ -270,8 +191,8 @@
           <img src="assets/img/Backgrounds/menu.jpeg" alt="The NESTIIQUE menu" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">06 / Menu</span>
-            <h3 class="tile__title">The Full Menu</h3>
+            <span class="tile__eyebrow">The Menu</span>
+            <h3 class="tile__title">Full Menu</h3>
             <span class="tile__cta">View menu</span>
           </div>
         </a>
@@ -280,38 +201,95 @@
           <img src="assets/img/Backgrounds/bar1.jpeg" alt="The NESTIIQUE collection and market" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">07 / Market</span>
-            <h3 class="tile__title">Collection &amp; Market</h3>
+            <span class="tile__eyebrow">The Collection</span>
+            <h3 class="tile__title">Market &amp; Shop</h3>
             <span class="tile__cta">Shop</span>
           </div>
         </a>
 
-        <a class="tile reveal" href="about.html">
-          <img src="assets/img/Backgrounds/interior1.jpeg" alt="The NESTIIQUE blueprint" loading="lazy" />
+        <a class="tile reveal" href="scan.html">
+          <img src="assets/img/Backgrounds/interior1.jpeg" alt="Scan and shop at NESTIIQUE" loading="lazy" />
           <span class="tile__shade" aria-hidden="true"></span>
           <div class="tile__body">
-            <span class="tile__eyebrow">08 / Blueprint</span>
-            <h3 class="tile__title">The NESTIIQUE Story</h3>
-            <span class="tile__cta">Read more</span>
+            <span class="tile__eyebrow">At the Table</span>
+            <h3 class="tile__title">Scan &amp; Shop</h3>
+            <span class="tile__cta">How it works</span>
           </div>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ============ CLOSING ============ -->
-  <section class="section section--tight">
+  <!-- ============ 9. THE INQUIRY / RESERVATION ============ -->
+  <section class="section" id="inquiry">
     <div class="wrap">
-      <div class="quote reveal" style="border:0;padding:0">
-        <span class="quote__mark" aria-hidden="true">&ldquo;</span>
-        <p class="quote__text">Nestiique Cafe & Co.</p>
-        <p class="lead" style="margin:24px auto 0;text-align:center">
-          Reserve a table, or walk in. We are open every day of the week.
-        </p>
-        <div class="btn-row" style="justify-content:center">
-          <a class="btn btn--primary js-reserve" href="#main">Reserve a Table</a>
-          <a class="btn btn--outline" href="about.html">Read the Blueprint</a>
+      <div class="split split--reverse">
+        <div class="split__media reveal">
+          <img src="assets/img/Backgrounds/waiters.jpeg" alt="Reserve a table at NESTIIQUE" loading="lazy" />
         </div>
+        <div class="reveal">
+          <span class="eyebrow">09 / The Inquiry</span>
+          <h2 class="display display--md">Reserve your table.</h2>
+          <p class="body-text" style="margin-top:20px">
+            For a quiet coffee, a family meal, or a celebration &mdash; we&rsquo;ll have your place ready.
+            Reach out and our team will confirm your reservation.
+          </p>
+          <ul class="feature-list" style="margin-top:28px">
+            <li>
+              <span class="tick">01</span>
+              <div>
+                <h3>Table Reservations</h3>
+                <p>Book your visit for coffee, dining, or a gathering.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tick">02</span>
+              <div>
+                <h3>Cakes &amp; Events</h3>
+                <p>Custom orders and private event inquiries, handled with care.</p>
+              </div>
+            </li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn--primary js-reserve" href="#main">Reserve a Table</a>
+            <a class="btn btn--outline" href="events.html">Plan an Event</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10. VISIT & CONNECT ============ -->
+  <section class="section section--tight" id="visit">
+    <div class="wrap">
+      <span class="eyebrow">10 / Visit &amp; Connect</span>
+      <h2 class="display display--lg">Come in. We&rsquo;re open.</h2>
+      <p class="lead" style="margin-top:24px">
+        Find us in Ayat, Addis Ababa. Walk in any day of the week, or reach out &mdash; we&rsquo;d love to hear from you.
+      </p>
+
+      <div class="visit-grid" style="margin-top:48px">
+        <div class="visit-card reveal">
+          <span class="visit-card__label">Location</span>
+          <p class="visit-card__value">Ayat, Next to Noah Real Estate<br />Addis Ababa, Ethiopia</p>
+        </div>
+        <div class="visit-card reveal">
+          <span class="visit-card__label">Hours</span>
+          <p class="visit-card__value">Monday &ndash; Sunday<br />08:00 &ndash; 21:00</p>
+        </div>
+        <div class="visit-card reveal">
+          <span class="visit-card__label">Call</span>
+          <p class="visit-card__value"><a href="tel:+251908545032">+251 908 54 6032</a></p>
+        </div>
+        <div class="visit-card reveal">
+          <span class="visit-card__label">Email</span>
+          <p class="visit-card__value"><a href="mailto:concierge@nestiique.com">concierge@nestiique.com</a></p>
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:36px">
+        <a class="btn btn--primary" href="account.html">Visit &amp; Connect</a>
+        <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Ayat%2C+Next+to+Noah+Real+Estate%2C+Addis+Ababa%2C+Ethiopia" target="_blank" rel="noopener noreferrer">Open in Maps</a>
       </div>
     </div>
   </section>
@@ -324,18 +302,18 @@
     <div class="site-footer__top">
       <div>
         <h2 class="site-footer__title">Nestiique</h2>
-        <p class="site-footer__tag">Nestiique Cafe & Co.</p>
+        <p class="site-footer__tag">Nestiique Cafe &amp; Co.</p>
         <p style="margin-top:16px;color:rgba(244,228,204,.6);font-size:14px;max-width:34ch">
-          Coffee house, bakery, chicken house and organic provisions — engineered as one system.
+          Coffee house, bakery, chicken house and organic provisions &mdash; engineered as one system.
         </p>
         <div class="socials" aria-label="Social media">
-          <a href="#" aria-label="Instagram (TODO — add your handle)" title="TODO: add Instagram link">
+          <a href="#" aria-label="Instagram (TODO - add your handle)" title="TODO: add Instagram link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
           </a>
-          <a href="#" aria-label="TikTok (TODO — add your handle)" title="TODO: add TikTok link">
+          <a href="#" aria-label="TikTok (TODO - add your handle)" title="TODO: add TikTok link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 6.5c.8 2.2 2.6 3.5 5 3.7"/></svg>
           </a>
-          <a href="#" aria-label="Telegram (TODO — add your handle)" title="TODO: add Telegram link">
+          <a href="#" aria-label="Telegram (TODO - add your handle)" title="TODO: add Telegram link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 2-4 6 4z"/><path d="M9 13 21 4"/></svg>
           </a>
         </div>
@@ -344,11 +322,11 @@
       <div>
         <h3>Explore</h3>
         <ul>
-          <li><a href="coffee.html">Coffee House &amp; Bakery</a></li>
-          <li><a href="cakes.html">Personalized Cakes</a></li>
-          <li><a href="chicken.html">The Chicken House</a></li>
-          <li><a href="organics.html">NESTIIQUE Organics</a></li>
-          <li><a href="events.html">Catering &amp; Events</a></li>
+          <li><a href="coffee.html">House 1 &mdash; Coffee House &amp; Bakery</a></li>
+          <li><a href="cakes.html">House 2 &mdash; Personalized Cakes</a></li>
+          <li><a href="chicken.html">House 3 &mdash; The Chicken House</a></li>
+          <li><a href="organics.html">House 4 &mdash; Organic Shop</a></li>
+          <li><a href="events.html">Events &amp; Catering</a></li>
           <li><a href="menu.html">Full Menu</a></li>
         </ul>
       </div>
@@ -358,8 +336,8 @@
         <ul>
           <li><a href="scan.html">Scan &amp; Shop</a></li>
           <li><a href="market.html">Collection &amp; Market</a></li>
-          <li><a href="about.html">The Blueprint</a></li>
-          <li><a href="account.html">Concierge Portal</a></li>
+          <li><a href="about.html">Philosophy</a></li>
+          <li><a href="account.html">Visit &amp; Connect</a></li>
         </ul>
       </div>
 
@@ -370,13 +348,13 @@
           Addis Ababa, Ethiopia<br /><br />
           <a href="tel:+251908545032">+251 908 54 6032</a><br />
           <a href="mailto:concierge@nestiique.com">concierge@nestiique.com</a><br /><br />
-          Mon – Sun &middot; 08:00 – 21:00
+          Mon &ndash; Sun &middot; 08:00 &ndash; 21:00
         </address>
       </div>
     </div>
 
     <div class="site-footer__bar">
-      <span>© 2026 NESTIIQUE. Nestiique Cafe & Co. All Rights Reserved.</span>
+      <span>&copy; 2026 NESTIIQUE. Nestiique Cafe &amp; Co. All Rights Reserved.</span>
       <span>Ayat, Next to Noah Real Estate, Addis Ababa, Ethiopia</span>
     </div>
   </div>
