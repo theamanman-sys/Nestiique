@@ -439,6 +439,24 @@
   })();
 
   /* ======================================================================
+     Keyboard pager for the 10 numbered pages (Left / Right arrows)
+     ====================================================================== */
+  (function pagerKeys() {
+    const prev = $(".mp__folio-prev");
+    const next = $(".mp__folio-next");
+    if (!prev || !next) return;
+    document.addEventListener("keydown", function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      const t = e.target;
+      if (t && (t.closest("input, select, textarea, dialog, [contenteditable]") || t.isContentEditable)) return;
+      if (document.querySelector("dialog[open]")) return;
+      const target = e.key === "ArrowLeft" ? prev : next;
+      if (target && target.href) { e.preventDefault(); location.href = target.href; }
+    });
+  })();
+
+  /* ======================================================================
      Reservation prefill from query string (e.g. ?occasion=Custom%20Cake)
      ====================================================================== */
   (function prefillReservation() {

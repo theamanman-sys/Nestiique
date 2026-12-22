@@ -1110,3 +1110,64 @@ body.page-dark .nav a:hover, body.page-dark .header-market:hover { color: var(--
   .mp-houses__grid { grid-template-columns: 1fr; }
   .mp-house, .mp-house:nth-child(4), .mp-house:nth-child(5), .mp-house:last-child { grid-column: span 1; }
 }
+/* --------------------------------------------------------------------------
+   19b. Folio pager (previous + next) and mockup refinements
+   -------------------------------------------------------------------------- */
+.mp__folio {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  gap: 12px 24px;
+}
+.mp__folio-prev { justify-self: start; }
+.mp__folio-next { justify-self: end; }
+.mp__folio-prev::before { content: "\2190  "; color: var(--gold); }
+.mp__folio-next::after { content: "  \2192"; color: var(--gold); }
+.mp__folio-center { letter-spacing: .24em; }
+.mp__folio a { color: inherit; opacity: .84; transition: opacity .25s, color .25s; }
+.mp__folio a:hover { opacity: 1; color: var(--gold); text-decoration: none; }
+
+/* Welcome photographic band behind full-opacity emblem */
+.mp-welcome__emblem { overflow: hidden; }
+.mp-welcome__emblem::before {
+  content: ""; position: absolute; inset: 4% 0;
+  background: linear-gradient(180deg, rgba(251,249,244,.62), rgba(251,249,244,.35)), url("../assets/img/Backgrounds/interior1.jpeg") center / cover no-repeat;
+  filter: saturate(.55) sepia(.12);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.mp-welcome__emblem img { position: relative; z-index: 1; }
+
+/* Centered emblem mark on dark editorial pages (02, 10) */
+.mp-mark { display: block; width: clamp(180px, 24vw, 280px); margin: 0 auto 22px; filter: brightness(0) invert(1) sepia(.22); opacity: .9; }
+.mp-mark__word { font-size: 10px; letter-spacing: .38em; text-transform: uppercase; color: var(--beige); opacity: .82; margin: -14px auto 22px; }
+
+/* House cards with photo header (03) */
+.mp-house { padding: 0; overflow: hidden; }
+.mp-house__img { display: block; width: 100%; height: 150px; overflow: hidden; border-bottom: 1px solid rgba(107,20,38,.18); }
+.mp-house__img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.65) sepia(.1); transition: transform .6s var(--ease); }
+.mp-house:hover .mp-house__img img { transform: scale(1.05); }
+.mp-house__inner { padding: 22px 24px 26px; display: flex; flex-direction: column; flex: 1; }
+
+/* House split proportions (04-08) */
+.mp-house-page__split { grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); }
+.mp-house-page__media { border-right: 1px solid rgba(185, 151, 104, .32); }
+.mp-house-page__list { max-width: 56ch; }
+
+/* Inquiry underline fields (09) */
+.mp-inquiry__box { border: 0; border-top: 1px solid rgba(107,20,38,.2); background: transparent; padding: 36px 0 0; }
+.mp-inquiry__box .field label { color: var(--burgundy); }
+.mp-inquiry__box .field input,
+.mp-inquiry__box .field select,
+.mp-inquiry__box .field textarea {
+  background: transparent; border: 0; border-bottom: 1px solid rgba(107,20,38,.32);
+  padding: 10px 0; border-radius: 0;
+}
+.mp-inquiry__box .field input:focus,
+.mp-inquiry__box .field select:focus,
+.mp-inquiry__box .field textarea:focus { border-bottom-color: var(--gold); }
+.mp-inquiry__head { max-width: 780px; margin: 0 auto 10px; text-align: left; }
+.mp-inquiry__head h1 { text-align: center; }
+.mp-inquiry__head .mp__subtitle { text-align: left; }
+@media (max-width: 900px) {
+  .mp-house-page__split { grid-template-columns: 1fr; }
+  .mp-house-page__media { border-right: 0; border-bottom: 1px solid rgba(185, 151, 104, .32); min-height: 300px; }
+}
